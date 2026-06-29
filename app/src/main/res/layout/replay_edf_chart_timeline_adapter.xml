@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="adapter"
+            type="com.imedisync.isyncwave.view.resultMenu.replayChart.adapter.ReplayEdfChartTimeLineAdapter" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/timestamp_recycler_container"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:clickable="true"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:gravity="center_horizontal"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_marginLeft="@dimen/iMeisync_DP_012"
+                    android:layout_width="@dimen/iMeisync_DP_010"
+                    android:layout_height="@dimen/iMeisync_DP_010"
+                    android:layout_gravity="center"
+                    android:background="#10CFC9" />
+
+                <TextView
+                    android:id="@+id/timestampLabelText"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:text="Sleep"
+                    android:textColor="#444B52"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/iMeisync_DP_015" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/timestampText"
+                android:layout_width="0dp"
+                android:textFontWeight="600"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="0.5"
+                android:gravity="center"
+                android:text="03:00"
+                android:textColor="#7990A4"
+                android:textSize="@dimen/iMeisync_DP_015" />
+
+            <TextView
+                android:textFontWeight="600"
+                android:id="@+id/timestamp_duration_text"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="0.5"
+                android:gravity="center"
+                android:text="03:00"
+                android:textColor="#7990A4"
+                android:textSize="@dimen/iMeisync_DP_015" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E3ECF8" />
+    </LinearLayout>
+
+</layout>

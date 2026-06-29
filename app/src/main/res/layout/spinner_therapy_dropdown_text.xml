@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<CheckedTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/text1"
+    android:singleLine="true"
+    android:background="@color/transparent"
+    android:textColor="@drawable/therapy_time_color"
+    android:textSize="@dimen/iMeisync_DP_018"
+    android:layout_width="match_parent"
+    android:textAlignment="center"
+    android:layout_gravity="center"
+    android:fontFamily="@font/notoregular"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/iMeisync_DP_010"
+    android:paddingBottom="@dimen/iMeisync_DP_010"
+    android:ellipsize="marquee"/>

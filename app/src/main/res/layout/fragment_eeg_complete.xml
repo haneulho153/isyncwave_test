@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.bluetooth.eeg.complete.BleCompleteFragment" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/eeg_check_bg_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/profile_info_list_devide_color"
+        android:clickable="true">
+
+        <RelativeLayout
+            android:id="@+id/eeg_end_info_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/common_list_line"
+            android:visibility="visible"
+            android:gravity="center"
+            >
+
+            <LinearLayout
+                android:id="@+id/complete_icon_image"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_centerHorizontal="true">
+
+                <ImageView
+                    android:id="@+id/eeg_end_info_imageView"
+                    android:layout_width="@dimen/iMeisync_DP_108"
+                    android:layout_height="@dimen/iMeisync_DP_108"
+                    android:layout_centerHorizontal="true"
+                    android:src="@drawable/ic_ble_check_end" />
+
+                <TextView
+                    android:id="@+id/eeg_end_info_textView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:textColor="@color/eeg_check_end_info_text_color"
+                    android:textSize="@dimen/iMeisync_DP_032"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+%            <TextView
+                android:id="@+id/eeg_end_info_textview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/complete_icon_image"
+                android:layout_marginTop="@dimen/iMeisync_DP_021"
+                android:gravity="center"
+                android:text="@string/isync_eeg_end_info_message"
+                android:fontFamily="@font/notobold"
+                android:textColor="@color/eeg_check_end_info_text_color"
+                android:textSize="@dimen/iMeisync_DP_036" />
+
+            <TextView
+                android:id="@+id/eeg_end_info_description_textview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/eeg_end_info_textview"
+                android:layout_marginTop="@dimen/iMeisync_DP_020"
+                android:fontFamily="@font/notoregular"
+                android:lineSpacingExtra="@dimen/iMeisync_DP_012"
+                android:gravity="center"
+                android:text="@string/isync_eeg_end_description_info_message"
+                android:textColor="@color/eeg_check_end_info_text_color"
+                android:textSize="@dimen/iMeisync_DP_022" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_075"
+                android:layout_below="@+id/eeg_end_info_description_textview"
+                android:orientation="horizontal"
+                android:layout_centerHorizontal="true">
+
+                <TextView
+                    android:id="@+id/eeg_replay_info_button"
+                    android:layout_width="@dimen/iMeisync_DP_267"
+                    android:layout_height="@dimen/iMeisync_DP_067"
+                    android:gravity="center"
+                    android:text="@string/isync_impedance_re_measuring"
+                    android:clickable="true"
+                    android:textColor="@color/white"
+                    android:onClick="@{fragment::startBleEEGCheckFragment}"
+                    android:background="@drawable/selector_popup_view_red_button"
+                    android:textSize="@dimen/iMeisync_SP_032"
+                    android:textStyle="bold"
+                    android:visibility="gone"/>
+
+                <TextView
+                    android:id="@+id/move_eeg_chart"
+                    android:layout_width="@dimen/iMeisync_DP_267"
+                    android:layout_height="@dimen/iMeisync_DP_067"
+                    android:gravity="center"
+                    android:text="@string/move_eeg_chart_button"
+                    android:clickable="true"
+                    android:textColor="@color/white"
+                    android:onClick="@{fragment::startEegChartFragment}"
+                    android:background="@drawable/selector_popup_view_red_button"
+                    android:textSize="@dimen/iMeisync_DP_032"
+                    android:textStyle="bold"
+                    android:layout_marginRight="@dimen/iMeisync_DP_030"
+                    android:visibility="gone"/>
+
+                <TextView
+                    android:id="@+id/eeg_end_info_button"
+                    android:layout_width="@dimen/iMeisync_DP_267"
+                    android:layout_height="@dimen/iMeisync_DP_067"
+                    android:gravity="center"
+                    android:text="@string/start_result_page"
+                    android:clickable="true"
+                    android:onClick="@{fragment::startMainFragment}"
+                    android:textColor="@color/white"
+                    android:background="@drawable/selector_round_button"
+                    android:textSize="@dimen/iMeisync_DP_032"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+</layout>

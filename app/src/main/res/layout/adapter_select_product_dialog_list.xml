@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.bluetooth.product.adapter.SelectProductAdapter" />
+    </data>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/productBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/iMeisync_DP_022"
+        android:layout_marginBottom="@dimen/iMeisync_DP_010"
+        android:minWidth="@dimen/iMeisync_DP_380"
+        android:paddingLeft="@dimen/iMeisync_DP_025"
+        android:paddingRight="@dimen/iMeisync_DP_025">
+
+        <ImageView
+            android:id="@+id/image"
+            android:layout_width="@dimen/iMeisync_DP_020"
+            android:layout_height="@dimen/iMeisync_DP_020"
+            android:background="@drawable/checkbox_select"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="비영리 기관"
+            android:textColor="@color/color_748a9d"
+            android:textSize="@dimen/iMeisync_DP_019"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toRightOf="@+id/image"
+            android:layout_marginLeft="@dimen/iMeisync_DP_010"
+            app:layout_constraintTop_toTopOf="@id/image"
+            app:layout_constraintBottom_toBottomOf="@+id/image"
+            />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

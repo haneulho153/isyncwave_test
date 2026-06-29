@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.agencyTablet.patientMedicalHistory.PatientMedicalHistoryFragment" />
+
+    </data>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/color_3dbbbc"
+            android:orientation="vertical">
+
+            <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+                android:id="@+id/titleBar_Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:id="@+id/constraintLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/titleBar_Layout"
+                android:background="@drawable/selector_list_top_white_bg_disable_main"
+                android:onClick="@{fragment::hideKeyboard}"
+                android:orientation="vertical"
+                android:paddingTop="@dimen/iMeisync_DP_060">
+
+                <TextView
+                    android:id="@+id/searchResultText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_128"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_014"
+                    android:text="@string/setting_result_list_information"
+                    android:textColor="@color/scan_list_title_color"
+                    android:textSize="@dimen/iMeisync_DP_016"
+                    android:visibility="visible"/>
+
+
+                <LinearLayout
+                    android:id="@+id/list_item_title"
+                    android:layout_width="1080dp"
+                    android:layout_height="@dimen/iMeisync_DP_053"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_120"
+                    android:layout_marginRight="@dimen/iMeisync_DP_120"
+                    android:background="@drawable/selector_center_grey_10_button"
+                    android:orientation="horizontal"
+                    android:visibility="visible">
+
+                    <TextView
+                        android:layout_width="@dimen/iMeisync_DP_158"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_date"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:layout_width="@dimen/iMeisync_DP_146"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_checker"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:layout_width="@dimen/iMeisync_DP_155"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_doctor"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:layout_width="@dimen/iMeisync_DP_120"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_divide"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:layout_width="@dimen/iMeisync_DP_130"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_analysis"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:layout_width="@dimen/iMeisync_DP_130"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/result_setting_chart_text"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                    <TextView
+                        android:layout_width="@dimen/iMeisync_DP_143"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_date_eeg_monitoring"
+                        android:visibility="gone"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                    <TextView
+                        android:layout_width="@dimen/iMeisync_DP_200"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_digital_therapy"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/empty_view"
+                    android:orientation="vertical"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_gravity="center">
+
+                    <ImageView
+                        android:layout_marginTop="@dimen/iMeisync_DP_052"
+                        android:src="@drawable/img_empty_view"
+                        android:layout_width="@dimen/iMeisync_DP_075"
+                        android:layout_height="@dimen/iMeisync_DP_075"/>
+                    <TextView
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:id="@+id/search_hint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/notomedium"
+                        android:text="@string/empty_list_title"
+                        android:textColor="@color/color_a6bcd0"
+                        android:textSize="@dimen/iMeisync_DP_016" />
+
+                    <View
+                        android:background="@color/color_dce2ec"
+                        android:layout_marginTop="@dimen/iMeisync_DP_052"
+                        android:layout_width="995dp"
+                        android:layout_height="1dp"/>
+
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/search_list"
+                    style="@style/scrollbar_style"
+                    android:layout_width="1080dp"
+                    android:layout_height="@dimen/iMeisync_DP_441"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_120"
+                    android:layout_marginRight="@dimen/iMeisync_DP_120"
+                    android:scrollbars="vertical"
+                    android:visibility="gone" />
+
+
+
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+</layout>

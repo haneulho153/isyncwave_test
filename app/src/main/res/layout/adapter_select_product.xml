@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.bluetooth.product.adapter.SelectProductAdapter" />
+    </data>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/productBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/iMeisync_DP_024"
+        android:layout_marginRight="@dimen/iMeisync_DP_022"
+        android:background="@drawable/selector_background_round_select_product_gray"
+        android:minWidth="@dimen/iMeisync_DP_380"
+        android:paddingLeft="@dimen/iMeisync_DP_025"
+        android:paddingRight="@dimen/iMeisync_DP_025"
+        android:paddingBottom="@dimen/iMeisync_DP_020">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_025"
+            android:text="비영리 기관"
+            android:textColor="@color/color_748a9d"
+            android:textSize="@dimen/iMeisync_DP_022"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/countLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/color_748a9d"
+            android:paddingLeft="@dimen/iMeisync_DP_012"
+            android:paddingTop="@dimen/iMeisync_DP_003"
+            android:paddingRight="@dimen/iMeisync_DP_012"
+            android:paddingBottom="@dimen/iMeisync_DP_003"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/title"
+            >
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_product_package_type_count_title"
+                android:textColor="@color/white"
+                android:textSize="@dimen/iMeisync_DP_013"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="|"
+                android:textColor="@color/white"
+                android:textSize="@dimen/iMeisync_DP_013"
+                android:textStyle="bold"
+                android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                />
+
+            <TextView
+                android:id="@+id/count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="18462"
+                android:textColor="@color/white"
+                android:textSize="@dimen/iMeisync_DP_013"
+                android:textStyle="bold"
+                android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                />
+
+        </LinearLayout>
+
+
+        <CheckBox
+            android:id="@+id/checkBox"
+            android:layout_width="@dimen/iMeisync_DP_030"
+            android:layout_height="@dimen/iMeisync_DP_030"
+            android:background="@drawable/checkbox_ic_product"
+            android:button="@null"
+            android:checked="false"
+            app:layout_constraintBottom_toBottomOf="@+id/title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/title" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="@dimen/iMeisync_DP_165"
+            android:layout_marginTop="@dimen/iMeisync_DP_015"
+            android:background="@drawable/background_round_select_product_input"
+            android:paddingLeft="@dimen/iMeisync_DP_025"
+            android:paddingTop="@dimen/iMeisync_DP_020"
+            android:paddingRight="@dimen/iMeisync_DP_025"
+            android:paddingBottom="@dimen/iMeisync_DP_020"
+            app:layout_constraintLeft_toLeftOf="@+id/title"
+            app:layout_constraintRight_toRightOf="@+id/checkBox"
+            app:layout_constraintTop_toBottomOf="@+id/countLayout">
+
+            <TextView
+                android:id="@+id/contents"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="7sp"
+                android:text="EEG분석(EEG analysis)/EEGNorm\nEEG 요약지 (EEG summary)"
+                android:textColor="@color/color_748a9d"
+                android:textSize="@dimen/iMeisync_DP_016"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

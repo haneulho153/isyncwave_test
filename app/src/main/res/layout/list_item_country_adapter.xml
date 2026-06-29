@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="adapter"
+            type="com.imedisync.isyncwave.view.patientMenu.createPatientAccount.adapter.CountyAdapter" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/selector_list_list_country">
+
+        <ImageView
+            android:id="@+id/countryImage"
+            android:layout_width="@dimen/iMeisync_DP_020"
+            android:layout_height="@dimen/iMeisync_DP_020"
+            android:layout_marginLeft="@dimen/iMeisync_DP_010"
+            android:layout_marginTop="@dimen/iMeisync_DP_017"
+            android:layout_marginBottom="@dimen/iMeisync_DP_019"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/countryName"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/iMeisync_DP_011"
+            android:layout_marginTop="@dimen/iMeisync_DP_020"
+            android:layout_marginBottom="@dimen/iMeisync_DP_020"
+            android:text="Congo"
+            android:textColor="@color/color_4e5d6a"
+            android:textSize="@dimen/iMeisync_DP_017"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@+id/countryImage"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/countryCode"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/iMeisync_DP_008"
+            android:text="+82"
+            android:textColor="@color/color_4e5d6a"
+            android:textSize="@dimen/iMeisync_DP_017"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@+id/countryName"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>
+

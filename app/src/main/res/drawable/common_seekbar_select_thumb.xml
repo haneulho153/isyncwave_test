@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 원모양의 시크바 컨트롤러 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval"
+    android:useLevel="false"  >
+    <!-- 배경 -->
+    <solid
+        android:color="@color/color_seek_bar_select_thumb_inner"/>
+    <!-- 테두리 -->
+    <stroke
+        android:width="@dimen/iMeisync_SP_004"
+        android:color="@color/color_seek_bar_select_thumb_out" />
+    <!-- 크기 -->
+    <size
+        android:width="@dimen/iMeisync_DP_035"
+        android:height="@dimen/iMeisync_DP_035"/>
+</shape>
+
+<!--<layer-list xmlns:android="http://schemas.android.com/apk/res/android" >-->
+
+<!--    <item>-->
+<!--        <shape>-->
+<!--            <size-->
+<!--                android:height="@dimen/iMeisync_DP_001"-->
+<!--                android:width="@dimen/iMeisync_DP_001" />-->
+
+<!--            <solid android:color="@android:color/transparent" />-->
+<!--        </shape>-->
+<!--    </item>-->
+<!--    <item android:drawable="@drawable/ic_seekbar_thumb"/>-->
+
+<!--</layer-list>-->

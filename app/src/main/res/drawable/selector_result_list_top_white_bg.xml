@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_pressed="false">
+        <shape>
+
+            <solid android:color="@color/common_white"  />
+
+            <corners
+                android:topRightRadius="@dimen/iMeisync_DP_020"
+                android:topLeftRadius="@dimen/iMeisync_DP_020"/>
+        </shape>
+    </item>
+
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="@color/setting_list_press_color" />
+
+            <corners
+                android:topRightRadius="@dimen/iMeisync_DP_020"
+                android:topLeftRadius="@dimen/iMeisync_DP_020"/>
+        </shape>
+    </item>
+</selector>

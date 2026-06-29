@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_selected="false" android:state_enabled="true" android:state_pressed="false">
+        <shape>
+            <stroke android:width="@dimen/iMeisync_DP_003" android:color="@color/color_748a9d" />
+            <corners android:radius="@dimen/iMeisync_DP_030" />
+        </shape>
+    </item>
+
+    <item android:state_selected="false" android:state_enabled="false" android:state_pressed="false">
+        <shape>
+            <solid android:color="@color/color_748a9d" />
+            <corners android:radius="@dimen/iMeisync_DP_030" />
+        </shape>
+    </item>
+
+    <item android:state_selected="false" android:state_enabled="true" android:state_pressed="true">
+        <shape>
+            <stroke android:width="@dimen/iMeisync_DP_003" android:color="@color/color_748a9d" />
+            <corners android:radius="@dimen/iMeisync_DP_030" />
+        </shape>
+    </item>
+
+
+    <item android:state_selected="true" android:state_enabled="true" android:state_pressed="false">
+        <shape>
+            <solid android:color="@color/color_748a9d" />
+            <corners android:radius="@dimen/iMeisync_DP_030" />
+        </shape>
+    </item>
+
+    <item android:state_selected="true" android:state_enabled="true" android:state_pressed="true">
+        <shape>
+            <stroke android:width="@dimen/iMeisync_DP_003" android:color="@color/color_748a9d" />
+            <corners android:radius="@dimen/iMeisync_DP_030" />
+        </shape>
+    </item>
+
+</selector>

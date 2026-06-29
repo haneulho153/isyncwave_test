@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.settingMenu.serviceOfTerms.ServiceOfTermsFragment" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/container_background"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/color_dbe2ed">
+
+        <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+            android:id="@+id/title_bar_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/titleBar_Layout"
+            android:background="@drawable/selector_list_top_white_bg_disable_main"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/iMeisync_DP_170"
+            android:paddingRight="@dimen/iMeisync_DP_148"
+            >
+
+            <WebView
+                android:id="@+id/notice_webView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/iMeisync_DP_040"
+                android:layout_marginBottom="@dimen/iMeisync_DP_040"
+                android:background="@color/common_beige"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:textColor="@color/common_1f1f1f"
+                android:textSize="@dimen/iMeisync_DP_014" />
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_centerInParent="true"
+                android:layout_width="@dimen/iMeisync_DP_100"
+                android:layout_height="@dimen/iMeisync_DP_100"/>
+
+<!--            <com.github.barteksc.pdfviewer.PDFView-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:id="@+id/pdfView"-->
+<!--                android:layout_marginTop="@dimen/iMeisync_DP_040"-->
+<!--                android:layout_marginBottom="@dimen/iMeisync_DP_040"-->
+<!--                android:textColor="@color/scan_list_title_color"-->
+<!--                android:padding="@dimen/iMeisync_DP_010"-->
+<!--                android:background="@color/common_beige"-->
+<!--                android:text=""-->
+<!--                android:scrollbars="vertical"-->
+<!--                android:scrollbarStyle="outsideInset"-->
+<!--                />-->
+
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+</layout>
+

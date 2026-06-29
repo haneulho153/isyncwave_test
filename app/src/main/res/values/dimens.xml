@@ -1,0 +1,273 @@
+<resources>
+
+    <!-- DP -->
+    <dimen name="iMeisync_DP_000_5">0.5dp</dimen>
+    <dimen name="iMeisync_DP_001">1dp</dimen>
+    <dimen name="iMeisync_DP_001_5">1.5dp</dimen>
+    <dimen name="iMeisync_DP_002">2dp</dimen>
+    <dimen name="iMeisync_DP_003">3dp</dimen>
+    <dimen name="iMeisync_DP_004">4dp</dimen>
+    <dimen name="iMeisync_DP_005">5dp</dimen>
+    <dimen name="iMeisync_DP_006">6dp</dimen>
+    <dimen name="iMeisync_DP_007">7dp</dimen>
+    <dimen name="iMeisync_DP_008">8dp</dimen>
+    <dimen name="iMeisync_DP_009">9dp</dimen>
+    <dimen name="iMeisync_DP_010">10dp</dimen>
+
+    <dimen name="iMeisync_DP_011">11dp</dimen>
+    <dimen name="iMeisync_DP_012">12dp</dimen>
+    <dimen name="iMeisync_DP_013">13dp</dimen>
+    <dimen name="iMeisync_DP_014">14dp</dimen>
+    <dimen name="iMeisync_DP_015">15dp</dimen>
+    <dimen name="iMeisync_DP_016">16dp</dimen>
+    <dimen name="iMeisync_DP_017">17dp</dimen>
+    <dimen name="iMeisync_DP_018">18dp</dimen>
+    <dimen name="iMeisync_DP_019">19dp</dimen>
+    <dimen name="iMeisync_DP_020">20dp</dimen>
+
+    <dimen name="iMeisync_DP_021">21dp</dimen>
+    <dimen name="iMeisync_DP_022">22dp</dimen>
+    <dimen name="iMeisync_DP_023">23dp</dimen>
+    <dimen name="iMeisync_DP_024">24dp</dimen>
+    <dimen name="iMeisync_DP_025">25dp</dimen>
+    <dimen name="iMeisync_DP_026">26dp</dimen>
+    <dimen name="iMeisync_DP_027">27dp</dimen>
+    <dimen name="iMeisync_DP_028">28dp</dimen>
+    <dimen name="iMeisync_DP_029">29dp</dimen>
+    <dimen name="iMeisync_DP_030">30dp</dimen>
+
+    <dimen name="iMeisync_DP_031">31dp</dimen>
+    <dimen name="iMeisync_DP_032">32dp</dimen>
+    <dimen name="iMeisync_DP_033">33dp</dimen>
+    <dimen name="iMeisync_DP_034">34dp</dimen>
+    <dimen name="iMeisync_DP_035">35dp</dimen>
+    <dimen name="iMeisync_DP_036">36dp</dimen>
+    <dimen name="iMeisync_DP_037">37dp</dimen>
+    <dimen name="iMeisync_DP_038">38dp</dimen>
+    <dimen name="iMeisync_DP_039">39dp</dimen>
+    <dimen name="iMeisync_DP_040">40dp</dimen>
+
+    <dimen name="iMeisync_DP_042">42dp</dimen>
+    <dimen name="iMeisync_DP_043">43dp</dimen>
+    <dimen name="iMeisync_DP_044">44dp</dimen>
+    <dimen name="iMeisync_DP_045">45dp</dimen>
+    <dimen name="iMeisync_DP_046">46dp</dimen>
+    <dimen name="iMeisync_DP_047">47dp</dimen>
+    <dimen name="iMeisync_DP_048">48dp</dimen>
+    <dimen name="iMeisync_DP_049">49dp</dimen>
+    <dimen name="iMeisync_DP_050">50dp</dimen>
+
+    <dimen name="iMeisync_DP_052">52dp</dimen>
+    <dimen name="iMeisync_DP_053">53dp</dimen>
+    <dimen name="iMeisync_DP_054">54dp</dimen>
+    <dimen name="iMeisync_DP_055">55dp</dimen>
+    <dimen name="iMeisync_DP_056">56dp</dimen>
+    <dimen name="iMeisync_DP_057">57dp</dimen>
+    <dimen name="iMeisync_DP_058">58dp</dimen>
+    <dimen name="iMeisync_DP_060">60dp</dimen>
+
+    <dimen name="iMeisync_DP_063">63dp</dimen>
+    <dimen name="iMeisync_DP_064">64dp</dimen>
+    <dimen name="iMeisync_DP_065">65dp</dimen>
+    <dimen name="iMeisync_DP_066">66dp</dimen>
+    <dimen name="iMeisync_DP_067">67dp</dimen>
+    <dimen name="iMeisync_DP_068">68dp</dimen>
+    <dimen name="iMeisync_DP_069">69dp</dimen>
+    <dimen name="iMeisync_DP_070">70dp</dimen>
+
+    <dimen name="iMeisync_DP_071">71dp</dimen>
+    <dimen name="iMeisync_DP_072">72dp</dimen>
+    <dimen name="iMeisync_DP_074">74dp</dimen>
+    <dimen name="iMeisync_DP_075">75dp</dimen>
+    <dimen name="iMeisync_DP_076">76dp</dimen>
+    <dimen name="iMeisync_DP_077">77dp</dimen>
+    <dimen name="iMeisync_DP_079">79dp</dimen>
+    <dimen name="iMeisync_DP_080">80dp</dimen>
+
+    <dimen name="iMeisync_DP_081">81dp</dimen>
+    <dimen name="iMeisync_DP_082">82dp</dimen>
+    <dimen name="iMeisync_DP_085">85dp</dimen>
+    <dimen name="iMeisync_DP_087">87dp</dimen>
+    <dimen name="iMeisync_DP_088">88dp</dimen>
+    <dimen name="iMeisync_DP_090">90dp</dimen>
+
+    <dimen name="iMeisync_DP_091">91dp</dimen>
+    <dimen name="iMeisync_DP_092">92dp</dimen>
+    <dimen name="iMeisync_DP_093">93dp</dimen>
+    <dimen name="iMeisync_DP_095">95dp</dimen>
+    <dimen name="iMeisync_DP_096">96dp</dimen>
+    <dimen name="iMeisync_DP_097">97dp</dimen>
+    <dimen name="iMeisync_DP_098">98dp</dimen>
+    <dimen name="iMeisync_DP_100">100dp</dimen>
+
+    <dimen name="iMeisync_DP_101">101dp</dimen>
+    <dimen name="iMeisync_DP_103">103dp</dimen>
+    <dimen name="iMeisync_DP_104">104dp</dimen>
+    <dimen name="iMeisync_DP_105">105dp</dimen>
+    <dimen name="iMeisync_DP_106">106dp</dimen>
+    <dimen name="iMeisync_DP_108">108dp</dimen>
+    <dimen name="iMeisync_DP_110">110dp</dimen>
+    <dimen name="iMeisync_DP_111">111dp</dimen>
+
+    <dimen name="iMeisync_DP_115">115dp</dimen>
+    <dimen name="iMeisync_DP_117">117dp</dimen>
+    <dimen name="iMeisync_DP_120">120dp</dimen>
+
+    <dimen name="iMeisync_DP_125">125dp</dimen>
+    <dimen name="iMeisync_DP_126">126dp</dimen>
+    <dimen name="iMeisync_DP_128">128dp</dimen>
+    <dimen name="iMeisync_DP_130">130dp</dimen>
+
+    <dimen name="iMeisync_DP_131">131dp</dimen>
+    <dimen name="iMeisync_DP_132">132dp</dimen>
+    <dimen name="iMeisync_DP_134">134dp</dimen>
+    <dimen name="iMeisync_DP_135">135dp</dimen>
+    <dimen name="iMeisync_DP_138">138dp</dimen>
+    <dimen name="iMeisync_DP_139">139dp</dimen>
+    <dimen name="iMeisync_DP_140">140dp</dimen>
+
+    <dimen name="iMeisync_DP_143">143dp</dimen>
+    <dimen name="iMeisync_DP_144">144dp</dimen>
+    <dimen name="iMeisync_DP_145">145dp</dimen>
+    <dimen name="iMeisync_DP_146">146dp</dimen>
+    <dimen name="iMeisync_DP_147">147dp</dimen>
+    <dimen name="iMeisync_DP_148">148dp</dimen>
+    <dimen name="iMeisync_DP_150">150dp</dimen>
+
+    <dimen name="iMeisync_DP_152">152dp</dimen>
+    <dimen name="iMeisync_DP_155">155dp</dimen>
+    <dimen name="iMeisync_DP_156">156dp</dimen>
+    <dimen name="iMeisync_DP_158">158dp</dimen>
+    <dimen name="iMeisync_DP_159">159dp</dimen>
+    <dimen name="iMeisync_DP_160">160dp</dimen>
+
+    <dimen name="iMeisync_DP_161">161dp</dimen>
+    <dimen name="iMeisync_DP_164">164dp</dimen>
+    <dimen name="iMeisync_DP_165">165dp</dimen>
+    <dimen name="iMeisync_DP_166">166dp</dimen>
+    <dimen name="iMeisync_DP_167">167dp</dimen>
+    <dimen name="iMeisync_DP_168">168dp</dimen>
+    <dimen name="iMeisync_DP_170">170dp</dimen>
+    <dimen name="iMeisync_DP_173">173dp</dimen>
+
+
+    <dimen name="iMeisync_DP_180">180dp</dimen>
+    <dimen name="iMeisync_DP_182">182dp</dimen>
+    <dimen name="iMeisync_DP_183">183dp</dimen>
+    <dimen name="iMeisync_DP_184">184dp</dimen>
+    <dimen name="iMeisync_DP_185">185dp</dimen>
+    <dimen name="iMeisync_DP_188">188dp</dimen>
+    <dimen name="iMeisync_DP_190">190dp</dimen>
+    <dimen name="iMeisync_DP_192">192dp</dimen>
+    <dimen name="iMeisync_DP_193">193dp</dimen>
+    <dimen name="iMeisync_DP_194">194dp</dimen>
+    <dimen name="iMeisync_DP_196">196dp</dimen>
+    <dimen name="iMeisync_DP_198">198dp</dimen>
+
+    <dimen name="iMeisync_DP_200">200dp</dimen>
+    <dimen name="iMeisync_DP_205">205dp</dimen>
+    <dimen name="iMeisync_DP_210">210dp</dimen>
+    <dimen name="iMeisync_DP_211">211dp</dimen>
+    <dimen name="iMeisync_DP_212">212dp</dimen>
+    <dimen name="iMeisync_DP_214">214dp</dimen>
+    <dimen name="iMeisync_DP_215">215dp</dimen>
+    <dimen name="iMeisync_DP_218">218dp</dimen>
+    <dimen name="iMeisync_DP_220">220dp</dimen>
+    <dimen name="iMeisync_DP_223">223dp</dimen>
+    <dimen name="iMeisync_DP_231">231dp</dimen>
+    <dimen name="iMeisync_DP_232">232dp</dimen>
+    <dimen name="iMeisync_DP_233">233dp</dimen>
+    <dimen name="iMeisync_DP_237">237dp</dimen>
+    <dimen name="iMeisync_DP_240">240dp</dimen>
+    <dimen name="iMeisync_DP_250">250dp</dimen>
+    <dimen name="iMeisync_DP_251">251dp</dimen>
+    <dimen name="iMeisync_DP_252">252dp</dimen>
+    <dimen name="iMeisync_DP_253">253dp</dimen>
+    <dimen name="iMeisync_DP_256">256dp</dimen>
+    <dimen name="iMeisync_DP_257">257dp</dimen>
+    <dimen name="iMeisync_DP_260">260dp</dimen>
+    <dimen name="iMeisync_DP_261">261dp</dimen>
+    <dimen name="iMeisync_DP_267">267dp</dimen>
+    <dimen name="iMeisync_DP_268">268dp</dimen>
+    <dimen name="iMeisync_DP_270">270dp</dimen>
+    <dimen name="iMeisync_DP_273">273dp</dimen>
+    <dimen name="iMeisync_DP_278">278dp</dimen>
+    <dimen name="iMeisync_DP_279">279dp</dimen>
+    <dimen name="iMeisync_DP_280">280dp</dimen>
+    <dimen name="iMeisync_DP_288">288dp</dimen>
+    <dimen name="iMeisync_DP_290">290dp</dimen>
+    <dimen name="iMeisync_DP_294">294dp</dimen>
+    <dimen name="iMeisync_DP_300">300dp</dimen>
+    <dimen name="iMeisync_DP_304">304dp</dimen>
+    <dimen name="iMeisync_DP_310">310dp</dimen>
+    <dimen name="iMeisync_DP_315">315dp</dimen>
+    <dimen name="iMeisync_DP_318">318dp</dimen>
+    <dimen name="iMeisync_DP_328">328dp</dimen>
+    <dimen name="iMeisync_DP_334">334dp</dimen>
+    <dimen name="iMeisync_DP_336">336dp</dimen>
+    <dimen name="iMeisync_DP_340">340dp</dimen>
+    <dimen name="iMeisync_DP_350">350dp</dimen>
+    <dimen name="iMeisync_DP_358">358dp</dimen>
+    <dimen name="iMeisync_DP_370">370dp</dimen>
+    <dimen name="iMeisync_DP_380">380dp</dimen>
+    <dimen name="iMeisync_DP_389">389dp</dimen>
+    <dimen name="iMeisync_DP_390">390dp</dimen>
+    <dimen name="iMeisync_DP_400">400dp</dimen>
+    <dimen name="iMeisync_DP_403">403dp</dimen>
+    <dimen name="iMeisync_DP_410">410dp</dimen>
+    <dimen name="iMeisync_DP_420">420dp</dimen>
+    <dimen name="iMeisync_DP_414">414dp</dimen>
+    <dimen name="iMeisync_DP_440">440dp</dimen>
+    <dimen name="iMeisync_DP_441">441dp</dimen>
+    <dimen name="iMeisync_DP_442">442dp</dimen>
+    <dimen name="iMeisync_DP_444">444dp</dimen>
+    <dimen name="iMeisync_DP_445">445dp</dimen>
+    <dimen name="iMeisync_DP_480">480dp</dimen>
+    <dimen name="iMeisync_DP_470">470dp</dimen>
+    <dimen name="iMeisync_DP_483">483dp</dimen>
+    <dimen name="iMeisync_DP_500">500dp</dimen>
+    <dimen name="iMeisync_DP_505">505dp</dimen>
+    <dimen name="iMeisync_DP_550">550dp</dimen>
+    <dimen name="iMeisync_DP_580">580dp</dimen>
+    <dimen name="iMeisync_DP_592">592dp</dimen>
+    <dimen name="iMeisync_DP_600">600dp</dimen>
+    <dimen name="iMeisync_DP_620">620dp</dimen>
+    <dimen name="iMeisync_DP_630">630dp</dimen>
+    <dimen name="iMeisync_DP_640">640dp</dimen>
+    <dimen name="iMeisync_DP_650">650dp</dimen>
+    <dimen name="iMeisync_DP_700">700dp</dimen>
+    <dimen name="iMeisync_DP_706">706dp</dimen>
+    <dimen name="iMeisync_DP_800">800dp</dimen>
+    <dimen name="iMeisync_DP_820">820dp</dimen>
+    <dimen name="iMeisync_DP_850">850dp</dimen>
+    <dimen name="iMeisync_DP_900">900dp</dimen>
+    <dimen name="iMeisync_DP_1000">1000dp</dimen>
+    <dimen name="iMeisync_DP_1020">1020dp</dimen>
+    <dimen name="iMeisync_DP_1037">1037dp</dimen>
+    <dimen name="iMeisync_DP_1350">1350dp</dimen>
+    <dimen name="iMeisync_DP_1300">1300dp</dimen>
+    <dimen name="iMeisync_DP_1420">1420dp</dimen>
+    <dimen name="iMeisync_DP_1180">1180dp</dimen>
+
+    <dimen name="timestamp_button_width_wide">60dp</dimen>
+    <dimen name="timestamp_button_width_narrow">74dp</dimen>
+    <dimen name="eeg_measure_panel_width_wide">225dp</dimen>
+    <dimen name="eeg_measure_panel_width_narrow">101dp</dimen>
+    <dimen name="eeg_measure_panel_stamp_width_wide">54dp</dimen>
+    <dimen name="eeg_measure_panel_stamp_width_narrow">60dp</dimen>
+
+    <!-- SP -->
+    <dimen name="iMeisync_SP_004">4sp</dimen>
+    <dimen name="iMeisync_SP_005">5sp</dimen>
+    <dimen name="iMeisync_SP_006">6sp</dimen>
+
+    <dimen name="iMeisync_SP_011">11sp</dimen>
+    <dimen name="iMeisync_SP_016">16sp</dimen>
+    <dimen name="iMeisync_SP_018">18sp</dimen>
+
+    <dimen name="iMeisync_SP_032">32sp</dimen>
+
+    <!-- PX -->
+    <dimen name="iMeisync_PX_001">1px</dimen>
+
+</resources>

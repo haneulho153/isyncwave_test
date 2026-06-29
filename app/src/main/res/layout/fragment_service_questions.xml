@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.settingMenu.serviceQnA.create.ServiceQnAFragment" />
+    </data>
+
+
+    <ScrollView
+        android:fillViewport="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/keyboard_hide_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/color_dbe2ed"
+            android:orientation="vertical"
+            android:clickable="true"
+            >
+
+            <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+                android:id="@+id/title_bar_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:id="@+id/container_background"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/titleBar_Layout"
+                android:onClick="@{fragment::keyboardHide}"
+                android:background="@drawable/selector_list_top_white_bg_disable_main"
+                android:orientation="horizontal"
+                android:paddingLeft="@dimen/iMeisync_DP_148"
+                android:paddingTop="@dimen/iMeisync_DP_060"
+                android:paddingRight="@dimen/iMeisync_DP_148">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <RelativeLayout
+                        android:id="@+id/select_questions"
+                        android:layout_width="@dimen/iMeisync_DP_250"
+                        android:layout_height="@dimen/iMeisync_DP_053"
+                        android:background="@drawable/selector_center_grey_10_button"
+                        android:clickable="true"
+                        android:onClick="@{fragment::dropDownMenu}"
+                        android:dropDownVerticalOffset="@dimen/iMeisync_DP_053">
+
+                        <TextView
+                            android:id="@+id/text_questions"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_026"
+                            android:background="@null"
+                            android:dropDownWidth="@dimen/iMeisync_DP_100"
+                            android:dropDownVerticalOffset="@dimen/iMeisync_DP_053"
+                            android:gravity="center_vertical"
+                            android:text="@string/service_question_select_hint"
+                            android:fontFamily="@font/notoregular"
+                            android:textColor="@color/color_common_list_title"
+                            android:textSize="@dimen/iMeisync_DP_021" />
+
+                        <ImageView
+                            android:layout_width="@dimen/iMeisync_DP_012"
+                            android:layout_height="@dimen/iMeisync_DP_008"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginRight="@dimen/iMeisync_DP_026"
+                            android:src="@drawable/tablet_drop_down" />
+                    </RelativeLayout>
+
+                    <EditText
+                        android:id="@id/title"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/iMeisync_DP_053"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                        android:layout_toRightOf="@+id/select_questions"
+                        android:background="@drawable/selector_center_grey_10_button"
+                        android:hint="@string/service_questions_fragment_title_hint"
+                        android:fontFamily="@font/notoregular"
+                        android:paddingLeft="@dimen/iMeisync_DP_020"
+                        android:textColor="@color/black"
+                        android:maxLength="50"
+                        android:textColorHint="@color/color_common_list_description"
+                        android:textSize="@dimen/iMeisync_DP_022" />
+
+                    <EditText
+                        android:id="@+id/context_questions"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/iMeisync_DP_300"
+                        android:layout_below="@+id/select_questions"
+                        android:layout_marginTop="@dimen/iMeisync_DP_020"
+                        android:background="@drawable/selector_center_grey_10_button"
+                        android:gravity="top"
+                        android:hint="@string/service_questions_fragment_contents_hint"
+                        android:padding="@dimen/iMeisync_DP_026"
+                        android:maxLength="300"
+                        android:fontFamily="@font/notoregular"
+                        android:paddingLeft="@dimen/iMeisync_DP_020"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/color_common_list_description"
+                        android:textSize="@dimen/iMeisync_DP_022" />
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/context_questions"
+                        android:gravity="center_horizontal">
+
+                        <TextView
+                            android:id="@+id/cancel"
+                            android:layout_width="@dimen/iMeisync_DP_200"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_marginTop="@dimen/iMeisync_DP_040"
+                            android:onClick="@{fragment::cancel}"
+                            android:background="@drawable/selector_square_view_red_button"
+                            android:gravity="center"
+                            android:text="@string/common_0002"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/iMeisync_DP_020"
+                            android:textStyle="bold"
+                            android:clickable="true"
+                            />
+
+                        <TextView
+                            android:id="@+id/comfirm"
+                            android:onClick="@{fragment::confirm}"
+                            android:layout_width="@dimen/iMeisync_DP_200"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                            android:layout_marginTop="@dimen/iMeisync_DP_040"
+                            android:layout_toRightOf="@+id/cancel"
+                            android:background="@drawable/selector_square_button"
+                            android:gravity="center"
+                            android:text="@string/service_question_select_confirm"
+                            android:textColor="@color/white"
+                            android:textSize="@dimen/iMeisync_DP_020"
+                            android:clickable="true"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</layout>

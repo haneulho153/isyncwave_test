@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.bluetooth.scan.BleDeviceScanFragment" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/container_background"
+        android:layout_width="match_parent"
+        android:background="@drawable/ble_device_scan_background"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/back_button"
+            android:padding="@dimen/iMeisync_DP_010"
+            android:layout_marginTop="@dimen/iMeisync_DP_030"
+            android:layout_width="@dimen/iMeisync_DP_080"
+            android:layout_height="@dimen/iMeisync_DP_060"
+            android:layout_marginLeft="@dimen/iMeisync_DP_040"
+            android:clickable="true"
+            android:src="@drawable/ac_btn_white_back" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/ble_scan_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/iMeisync_DP_035">
+
+                <ImageView
+                    android:id="@+id/ble_title_image"
+                    android:layout_width="@dimen/iMeisync_DP_040"
+                    android:layout_height="@dimen/iMeisync_DP_040"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/ic_ble_title" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_013"
+                    android:layout_toRightOf="@+id/ble_title_image"
+                    android:fontFamily="@font/notobold"
+                    android:text="@string/isync_ble_scna_title"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/iMeisync_DP_044" />
+
+
+            </RelativeLayout>
+
+            <TextView
+                android:layout_below="@+id/ble_scan_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_040"
+                android:fontFamily="@font/notobold"
+                android:text="@string/device_connect_message"
+                android:textColor="@color/white"
+                android:textSize="@dimen/iMeisync_DP_025"
+                android:layout_centerHorizontal="true"
+                />
+
+            <RelativeLayout
+                android:id="@+id/button_layout"
+                android:layout_width="@dimen/iMeisync_DP_300"
+                android:layout_height="@dimen/iMeisync_DP_300"
+                android:layout_centerInParent="true">
+
+<!--                <ImageView-->
+<!--                    android:id="@+id/completeBleScanDialog"-->
+<!--                    android:layout_width="@dimen/iMeisync_DP_160"-->
+<!--                    android:layout_height="@dimen/iMeisync_DP_160"-->
+<!--                    android:src="@drawable/ic_ble_contents_complete" />-->
+
+                <ImageView
+                    android:id="@+id/ble_connect_button"
+                    android:layout_width="@dimen/iMeisync_DP_300"
+                    android:layout_height="@dimen/iMeisync_DP_300"
+                    android:src="@drawable/selector_ble_connect_button" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/ble_scan_animation_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/button_layout"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="-40dp"
+                android:fontFamily="@font/notobold"
+                android:src="@drawable/ic_ble_contents"
+                android:text="@string/common_0018"
+                android:textColor="@color/white"
+                android:textSize="@dimen/iMeisync_DP_024" />
+
+            <TextView
+                android:id="@+id/ble_scan_init_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ble_scan_animation_text"
+                android:layout_centerInParent="true"
+                android:layout_marginTop="@dimen/iMeisync_DP_040"
+                android:onClick="@{fragment::initBleConnect}"
+                android:src="@drawable/ic_ble_contents"
+                android:text="@string/clear_connect"
+                android:textColor="@color/white"
+                android:textSize="@dimen/iMeisync_DP_014" />
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/leftBetteryButton_Layout"
+            android:layout_width="@dimen/iMeisync_DP_106"
+            android:layout_height="@dimen/iMeisync_DP_044"
+            android:layout_marginTop="@dimen/iMeisync_DP_020"
+            android:layout_marginLeft="@dimen/iMeisync_DP_080"
+            android:background="@drawable/selector_wave_battery_button_deivce_scan"
+            android:layout_alignParentLeft="true"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="@dimen/iMeisync_DP_029"
+                android:layout_height="@dimen/iMeisync_DP_024"
+                android:layout_gravity="center"
+                android:layout_marginLeft="@dimen/iMeisync_DP_017"
+                android:src="@drawable/ic_titlebar_battery" />
+
+            <TextView
+                android:id="@+id/wave_battery_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center|center_horizontal"
+                android:layout_marginLeft="@dimen/iMeisync_DP_007"
+                android:layout_marginRight="@dimen/iMeisync_DP_007"
+                android:maxLines="1"
+                android:textColor="@color/common_white"
+                android:textSize="@dimen/iMeisync_DP_020" />
+
+        </LinearLayout>
+    </RelativeLayout>
+</layout>

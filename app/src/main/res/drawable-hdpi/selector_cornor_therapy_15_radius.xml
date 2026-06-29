@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_enabled="true">
+        <shape>
+            <solid android:color="@color/white" />
+            <stroke android:width="@dimen/iMeisync_DP_001" android:color="@color/color_dbe2ed" />
+            <corners android:radius="@dimen/iMeisync_DP_015" />
+        </shape>
+    </item>
+
+    <item android:state_enabled="false">
+        <shape>
+            <stroke android:width="@dimen/iMeisync_DP_002" android:color="@color/color_8f88a0b5" />
+            <corners android:radius="@dimen/iMeisync_DP_030" />
+        </shape>
+    </item>
+
+</selector>

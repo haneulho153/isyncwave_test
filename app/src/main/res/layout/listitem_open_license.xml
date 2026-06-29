@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+
+        <variable
+            name="healthCareListItem"
+            type="com.imedisync.isyncwave.view.settingMenu.openLicenseSetting.adapter.ShowOpneLicenseAdapter" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/common_white"
+        android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/health_list_image">
+
+                <TextView
+                    android:id="@+id/license_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_014"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_016"
+                    android:layout_marginRight="@dimen/iMeisync_DP_016"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/scan_list_name_text_color"
+                    android:textSize="@dimen/iMeisync_DP_014"/>
+
+                <TextView
+                    android:id="@+id/license_address"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_014"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_016"
+                    android:layout_marginRight="@dimen/iMeisync_DP_016"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:linksClickable="true"
+                    android:autoLink="web"
+                    android:textColor="@color/scan_list_address_text_color"
+                    android:textSize="@dimen/iMeisync_DP_014"
+                    android:layout_below="@+id/license_title"/>
+
+                <TextView
+                    android:id="@+id/license_title_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_001"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_012"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_016"
+                    android:layout_marginRight="@dimen/iMeisync_DP_016"
+                    android:singleLine="false"
+                    android:textColor="@color/scan_list_address_text_color"
+                    android:textSize="@dimen/iMeisync_DP_012"
+                    android:layout_below="@+id/license_address"/>
+            </RelativeLayout>
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/iMeisync_PX_001"
+            android:layout_alignParentBottom="true"
+            android:background="@color/common_list_line" />
+
+    </LinearLayout>
+
+
+</layout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <size
+        android:width="@dimen/iMeisync_DP_020"
+        android:height="@dimen/iMeisync_DP_020" />
+
+    <solid
+        android:color="@color/common_white" />
+
+    <stroke
+        android:width="@dimen/iMeisync_DP_001"
+        android:color="@color/common_white" />
+
+</shape>

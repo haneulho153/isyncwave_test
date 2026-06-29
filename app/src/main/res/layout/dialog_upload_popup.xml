@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+
+        >
+
+        <RelativeLayout
+            android:layout_width="@dimen/iMeisync_DP_250"
+            android:layout_height="@dimen/iMeisync_DP_170"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/loading_popup_view"
+            >
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                >
+
+                <LinearLayout
+                    android:id="@+id/commonPopupTextContent_Layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <ProgressBar
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_052"
+                        android:layout_gravity="center|center_vertical"/>
+
+                    <TextView
+                        android:id="@+id/dialogMessage_textView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_023"
+                        android:textColor="@color/common_white"
+                        android:textSize="@dimen/iMeisync_DP_014"
+                        android:gravity="center"
+                        android:text="@string/isync_eeg_wait_popup_message"/>
+
+                </LinearLayout>
+
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</layout>

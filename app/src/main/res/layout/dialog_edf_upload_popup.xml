@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+
+        >
+
+        <RelativeLayout
+            android:layout_width="@dimen/iMeisync_DP_250"
+            android:layout_height="@dimen/iMeisync_DP_200"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/selector_background_round_white_10">
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:id="@+id/commonPopupTextContent_Layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <ProgressBar
+                        android:layout_width="@dimen/iMeisync_DP_150"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center|center_vertical"
+                        android:layout_marginTop="@dimen/iMeisync_DP_045"
+                        android:backgroundTint="@color/common_blue" />
+
+                    <TextView
+                        android:id="@+id/dialogMessage_textView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_025"
+                        android:gravity="center"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/iMeisync_DP_016"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</layout>

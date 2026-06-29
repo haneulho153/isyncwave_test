@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.agencyTablet.findEmail.FindEmailFragment" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:background="@color/common_blue"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+            android:id="@+id/titleBar_Layout"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@drawable/selector_list_top_white_bg_disable_main"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/titleBar_Layout">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/layoutInputInfo"
+                android:layout_width="match_parent"
+                android:paddingStart="@dimen/iMeisync_DP_148"
+                android:paddingEnd="@dimen/iMeisync_DP_261"
+                android:paddingTop="@dimen/iMeisync_DP_120"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_height="wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/layoutOwnerName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layout1_1"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_width="0dp"
+                        app:layout_constraintHorizontal_weight="1"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/layout1_2"
+                        android:layout_height="56dp">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="@dimen/iMeisync_DP_148"
+                            android:layout_height="wrap_content"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            android:fontFamily="@font/notobold"
+                            android:textSize="21sp"
+                            android:textColor="#4e5d6a"
+                            android:letterSpacing="-0.03"
+                            android:text="@string/sign_up_Owner_name"/>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layout1_2"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_width="0dp"
+                        app:layout_constraintHorizontal_weight="3"
+                        app:layout_constraintStart_toEndOf="@+id/layout1_1"
+                        app:layout_constraintEnd_toStartOf="@+id/layout1_3"
+                        android:layout_height="93dp">
+
+                        <com.imedisync.isyncwave.common.layout.widget.EmojiEditTextFilter
+                            android:id="@+id/inputTextOwnerFirstName"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_marginEnd="@dimen/iMeisync_DP_022"
+                            app:layout_constraintTop_toTopOf="parent"
+                            android:maxLength="100"
+                            android:background="@drawable/selector_center_grey_10_button"
+                            android:inputType="text"
+                            android:imeOptions="actionNext"
+                            android:lines="1"
+                            android:hint="@string/sign_up_first_name"
+                            android:textColorHint="@color/color_a6bcd0"
+                            android:maxLines="1"
+                            android:paddingLeft="@dimen/iMeisync_DP_026"
+                            android:paddingRight="@dimen/iMeisync_DP_026"
+                            android:textColor="@color/setting_main_text_color"
+                            android:textSize="@dimen/iMeisync_DP_022"
+                            />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layout1_3"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_width="0dp"
+                        app:layout_constraintHorizontal_weight="2"
+                        app:layout_constraintStart_toEndOf="@+id/layout1_2"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        android:layout_height="56dp">
+                        <com.imedisync.isyncwave.common.layout.widget.EmojiEditTextFilter
+                            android:id="@+id/inputTextOwnerLastName"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            app:layout_constraintTop_toTopOf="parent"
+                            android:maxLength="60"
+                            android:background="@drawable/selector_center_grey_10_button"
+                            android:inputType="text"
+                            android:imeOptions="actionNext"
+                            android:lines="1"
+                            android:hint="@string/sign_up_last_name"
+                            android:textColorHint="@color/color_a6bcd0"
+                            android:maxLines="1"
+                            android:paddingLeft="@dimen/iMeisync_DP_026"
+                            android:paddingRight="@dimen/iMeisync_DP_026"
+                            android:textColor="@color/setting_main_text_color"
+                            android:textSize="@dimen/iMeisync_DP_022"
+                            />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/layoutPhoneNumber"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toBottomOf="@+id/layoutOwnerName">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layout2_1"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_width="0dp"
+                        app:layout_constraintHorizontal_weight="1"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/layout2_2"
+                        android:layout_height="@dimen/iMeisync_DP_053">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:paddingEnd="20dp"
+                            android:gravity="center_vertical"
+                            android:fontFamily="@font/notobold"
+                            android:textSize="21sp"
+                            android:textColor="#4e5d6a"
+                            android:letterSpacing="-0.03"
+                            android:text="@string/sign_up_phone_number"/>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layout2_2"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_width="0dp"
+                        app:layout_constraintHorizontal_weight="3.6"
+                        app:layout_constraintStart_toEndOf="@+id/layout2_1"
+                        app:layout_constraintEnd_toStartOf="@+id/layout2_3"
+                        android:layout_height="93dp">
+
+                        <com.imedisync.isyncwave.common.layout.widget.EmojiEditTextFilter
+                            android:id="@+id/inputTextPhoneNumber"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_marginEnd="@dimen/iMeisync_DP_022"
+                            app:layout_constraintTop_toTopOf="parent"
+                            android:maxLength="60"
+                            android:background="@drawable/selector_center_grey_10_button"
+                            android:inputType="number"
+                            android:imeOptions="actionDone"
+                            android:lines="1"
+                            android:hint="@string/sign_up_hint_phone_number"
+                            android:textColorHint="@color/color_a6bcd0"
+                            android:maxLines="1"
+                            android:paddingLeft="@dimen/iMeisync_DP_026"
+                            android:paddingRight="@dimen/iMeisync_DP_026"
+                            android:textColor="@color/setting_main_text_color"
+                            android:textSize="@dimen/iMeisync_DP_022"
+                            />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layout2_3"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_width="0dp"
+                        app:layout_constraintHorizontal_weight="1.4"
+                        app:layout_constraintStart_toEndOf="@+id/layout2_2"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        android:layout_height="56dp">
+                        <RelativeLayout
+                            android:id="@+id/buttonEmailAuthCall"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:background="@drawable/selector_square_button"
+                            android:clickable="true"
+                            android:orientation="horizontal"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintRight_toRightOf="parent"
+                            tools:ignore="MissingConstraints">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_centerInParent="true"
+                                android:gravity="center"
+                                android:text="@string/common_0001"
+                                android:textColor="@color/white"
+                                android:textSize="20sp"
+                                android:textStyle="bold" />
+                        </RelativeLayout>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <View android:id="@+id/divLine"
+                    app:layout_constraintTop_toBottomOf="@+id/layoutPhoneNumber"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/color_dce2ec"/>
+
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/layoutResultEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="85dp"
+                    android:layout_marginTop="@dimen/iMeisync_DP_033"
+                    app:layout_constraintTop_toBottomOf="@+id/divLine">
+
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layout3_1"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_width="0dp"
+                        app:layout_constraintHorizontal_weight="1"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toStartOf="@+id/layout3_2"
+                        android:layout_height="56dp"/>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layout3_2"
+                        app:layout_constraintTop_toTopOf="parent"
+                        android:layout_width="0dp"
+                        app:layout_constraintHorizontal_weight="5"
+                        app:layout_constraintStart_toEndOf="@+id/layout3_1"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        android:layout_height="match_parent">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/textSearchResult"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/selector_center_grey_10_button"
+                            android:gravity="center"
+                            android:fontFamily="@font/notobold"
+                            android:textSize="23sp"
+                            android:textColor="#4e5d6a"
+                            android:letterSpacing="-0.03"
+                            tools:text="abcd12345@gmail.com"/>
+
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/layoutBottomMenu"
+                app:layout_constraintTop_toBottomOf="@+id/layoutInputInfo"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="@dimen/iMeisync_DP_063"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:id="@+id/buttonCancel"
+                    android:layout_width="@dimen/iMeisync_DP_200"
+                    android:layout_height="@dimen/iMeisync_DP_053"
+                    android:layout_marginEnd="@dimen/iMeisync_DP_020"
+                    android:background="@drawable/selector_square_view_red_button"
+                    android:clickable="true"
+                    android:orientation="horizontal"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintEnd_toStartOf="@+id/buttonComplete">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/iMeisync_DP_067"
+                        android:layout_centerHorizontal="true"
+                        android:layout_centerVertical="true"
+                        android:gravity="center"
+                        android:text="@string/common_0002"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/buttonComplete"
+                    android:layout_width="@dimen/iMeisync_DP_200"
+                    android:layout_height="@dimen/iMeisync_DP_053"
+                    android:background="@drawable/selector_square_button"
+                    android:clickable="true"
+                    android:orientation="horizontal"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/buttonCancel">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/iMeisync_DP_067"
+                        android:layout_centerInParent="true"
+                        android:gravity="center"
+                        android:text="@string/login_error_title"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

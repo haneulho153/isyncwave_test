@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<CheckedTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/text1"
+    android:singleLine="true"
+    android:background="@color/transparent"
+    android:textColor="@color/setting_main_text_color"
+    android:textSize="@dimen/iMeisync_DP_021"
+    android:layout_width="match_parent"
+    android:fontFamily="@font/notoregular"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/iMeisync_DP_010"
+    android:paddingBottom="@dimen/iMeisync_DP_010"
+    android:paddingLeft="@dimen/iMeisync_DP_015"
+    android:ellipsize="marquee"/>

@@ -1,0 +1,1559 @@
+<resources>
+
+
+    <string name="measure_bad_quality_text">低品質</string>
+    <string name="measure_bad_quality_ppg">PPG</string>
+    <string name="measure_bad_quality_eeg">EEG</string>
+
+    <!-- Strings related to login -->
+    <string name="login_not_register_user">登録されたアカウントがありません。\n新規クライアントとして登録してください。</string>
+
+    <string name="ble_not_supported">BLEには対応していません</string>
+    <string name="i_no_data">データがありません</string>
+    <string name="scan_connected">接続済み</string>
+    <string name="scan_connecting">接続中…</string>
+    <string name="scan_disconnected">接続が切断されました</string>
+    <string name="scan_searching_service">サービスを取得中…</string>
+    <string name="reconnect_message">iSyncWaveとの接続が失われました。\n再接続しますか？</string>
+    <string name="row_battery_message">バッテリーの残量が少なくなっています。\nデバイスを再充電してから再起動してください。</string>
+    <string name="connection_delay_toast_msg">「iSyncWave」への接続が遅延しています。\n「iSyncWave」の電源の状態を確認してください</string>
+
+    <string name="unknown_device">未知のディバイス</string>
+
+    <!-- isyncme login -->
+    <string name="isync_login_title_uppper">ログイン</string>
+    <string name="isync_logout_title_uppper">ログアウト</string>
+    <string name="i_email">Eメール</string>
+    <string name="i_password">パスワード</string>
+    <string name="isync_login_verify_password_text">パスワードを確認する</string>
+    <string name="i_register">登録する</string>
+    <string name="i_id_find">IDを検索する</string>
+    <string name="i_password_find">パスワードを検索する</string>
+    <string name="i_remember_me">自動ログイン</string>
+    <string name="isync_login_contect_descriptioin_text">ログイン関連の問題については、cs@imedisync.com までお問い合わせください。</string>
+
+    <string name="i_auth_code_send_success">認証コードが送信されました。</string>
+    <string name="isync_confirm_code_send_fail">確認コードの送信に失敗しました。情報を再送信してください。</string>
+
+    <string name="i_auth_code_confirm_success">確認に成功しました。</string>
+    <string name="isync_confirm_code_fail">確認に失敗しました。確認番号をチェックしてください。</string>
+
+    <!-- isyncme checklist -->
+
+    <!-- isyncme status list -->
+
+    <!-- isyncme main -->
+
+    <string name="select_eeg_chart_button">測定の種類</string>
+
+
+
+    <!-- isyncme status -->
+    <string name="isync_main_fail">失敗</string>
+    <string name="isync_token_fail">サーバートークンの有効期限が切れているため、アプリケーションが再起動されます。</string>
+
+
+    <!-- isyncme create account -->
+    <string name="isync_create_account_confirm_code_text">確認コードを入力してください</string>
+    <string name="i_auth_code_send">確認コードが送信されました</string>
+    <string name="isync_create_account_get_re_create_account_text">確認コードを再送信してください</string>
+    <string name="i_email_incorrect">Eメール形式不可。</string>
+
+    <string name="i_chart_no_required">チャート番号を入力してください。</string>
+    <string name="i_tel_required">電話番号を入力してください。</string>
+    <string name="isync_create_input_country_error">国番号を入力してください。</string>
+    <!-- isyncme forgot password -->
+    <string name="isync_forgot_password_title_text">パスワードを忘れましたか？</string>
+    <string name="i_email_required">Eメール情報を入力してください。</string>
+    <string name="i_password_reset">パスワードの再設定</string>
+    <string name="isync_forgot_password_input_title_text">パスワードを再設定してください</string>
+    <string name="isync_forgot_password_input_description_text">新しいパスワードを入力してください。</string>
+    <string name="i_password_change_success">パスワードが再設定されました。</string>
+    <string name="i_password_confirm_failure">パスワードを確認してください。</string>
+    <string name="i_password_invalid">パスワードは、特殊文字、大文字、小文字を含めた6桁の文字列でなければなりません。</string>
+
+    <!-- isyncme tutorial -->
+    <string name="isync_tutorial_start">開始</string>
+
+    <!-- isyncme user add -->
+    <string name="isync_user_add_birthday">生年月日</string>
+    <string name="isync_user_add_birthday_error">生年月日を入力してください。</string>
+    <string name="isync_user_add_gender">性別</string>
+    <string name="isync_user_add_male">男性</string>
+    <string name="isync_user_add_female">女性</string>
+    <string name="isync_user_add_email">Eメール</string>
+    <string name="isync_user_department">部署/チーム</string>
+
+    <!-- isyncme profile -->
+    <string name="isync_profile_birthday">生年月日</string>
+
+    <!-- isyncme symptom select -->
+
+    <!-- Ble scan -->
+    <string name="isync_ble_scna_title">デバイスの接続</string>
+
+    <!-- Community Doctor Search -->
+
+    <!-- Impedance items -->
+
+    <string name="isync_impedance_re_measuring">再開</string>
+    <string name="isync_impedance_measuring">インピーダンス測定中です</string>
+    <string name="isync_before_eeg_start_info_message">電極が適切に接触していません。\n測定を改善するには、電極を再調整してください。</string>
+
+    <!-- EEG END items -->
+    <string name="isync_eeg_end_info_message">EEG測定が完了しました</string>
+    <string name="isync_eeg_end_description_info_message">解析が進行している間、5～10分間お待ちください。\niMediSyncのAI脳波アルゴリズムが検査結果を解析します。</string>
+    <string name="isync_eeg_wait_popup_message">データのアップロード中</string>
+
+    <!-- Setting -->
+    <string name="isync_setting_title_text">設定</string>
+    <string name="isync_setting_service_request_text">サービスに関するお問い合わせ</string>
+    <string name="isync_setting_service_app_version_text">アプリケーションのバージョン情報</string>
+    <string name="isync_setting_account_password_find_text">パスワードを検索する</string>
+    <string name="isync_setting_account_password_text">パスワードを変更する</string>
+    <string name="input_origin_password_message">以前のパスワードを入力してください。</string>
+
+    <!-- Setting Option EEG-->
+    <string name="isync_option_eeg_repeat_text">サイクル数</string>
+    <string name="isync_option_eeg_open_eye_text">開眼</string>
+    <string name="isync_option_eeg_close_eye_text">閉眼</string>
+    <string name="isync_option_eeg_description_text">基本設定：1サイクル＝3分30秒（閉眼）＋3分30秒（開眼）。\n測定時間×サイクル＝合計7分（推奨）</string>
+    <string name="isync_option_eeg_save_text">EEG測定時間が保存されました。</string>
+    <string name="isync_option_eeg_error_text">測定解析の場合、測定時間には30秒以上を選択してください。</string>
+    <string name="isync_option_eeg_save_alert_message_text">EEG測定時間は、開眼状態で2分30秒、閉眼状態で2分30秒を推奨します。</string>
+
+    <!-- My Info EEG Result-->
+    <string name="isync_eeg_pbm_information">NIR-LEDケアは%1$d分間継続します。\niSyncWaveがしっかりと装着されていることを確認してください。</string>
+
+
+    <!-- Therapy -->
+    <string name="isync_therapy_title_text">NIR-LEDケア</string>
+
+    <!-- Menu items -->
+    <string name="menu_scan_stop">停止</string>
+    <string name="menu_graph_start">開始</string>
+
+
+    <!-- Bluetooth -->
+
+    <!-- Adv -->
+
+    <!-- Connection -->
+
+    <!-- Battery Service -->
+
+    <!-- Hear Rate Service -->
+
+    <!-- Health Thermometer Service -->
+
+    <!-- Health Impedance Service -->
+    <string name="upload_file_error_dialog_msg">ファイルが存在しません。再測定してください。</string>
+
+
+    <string name="common_0001">確認</string>
+    <string name="common_0002">キャンセル</string>
+    <string name="common_0003">エラー</string>
+    <string name="common_0004">完了</string>
+    <string name="common_0005">編集</string>
+    <string name="common_0006">保存</string>
+    <string name="common_0007">終了</string>
+    <string name="common_0008">通知</string>
+    <string name="common_0010">ガイダンス</string>
+    <string name="common_0011">はい</string>
+    <string name="common_0012">いいえ</string>
+    <string name="common_0013">終了するには、もう一度\「戻る\」ボタンを押します。</string>
+    <string name="common_0014">登録</string>
+    <string name="common_0015">終了</string>
+    <string name="common_0017">消去</string>
+    <string name="common_0018">接続</string>
+    <string name="common_0019">編集</string>
+    <string name="common_setting">設定</string>
+
+    <!--앱 접근 권한 정보 안내-->
+    <string name="personal_agreement_sign">氏名：       %s   (署名)</string>
+    <string name="app_authority_popup_0001">アプリのアクセス許可情報ガイド</string>
+    <string name="app_authority_popup_0002">iSyncWaveは、以下のアクセス許可を使用します。</string>
+    <string name="app_authority_popup_0003">*Android OS 9.0未満のスマートフォンの場合は、個別の項目を確認することなく、必要なアクセス許可を適用できます。アクセス許可を適切に設定するには、OSを9.0以上にアップグレードし、アプリを再インストールしてください。</string>
+
+    <string name="app_authority_popup_0004">必要なアクセス許可</string>
+    <string name="app_authority_popup_0005">通常のサービス利用には、必要なアクセス許可が必要です。</string>
+    <string name="app_authority_popup_0006">オプションのアクセス許可</string>
+
+    <string name="app_authority_popup_file_01">デバイスの写真、メディア、およびファイルのアクセス許可</string>
+    <string name="app_authority_popup_file_02">コンテンツを作成する際、デバイス上の写真、メディア、ファイルを使用するためのアクセス許可が必要です。</string>
+
+    <string name="app_authority_popup_play_01">iSyncWaveに写真と動画の撮影を許可する</string>
+    <string name="app_authority_popup_play_02">コンテンツを作成する際、デバイスを使用して写真や動画を直接撮影するためのアクセス許可が必要です。</string>
+
+    <string name="app_authority_popup_mic_01">iSyncWaveに音声の録音を許可する</string>
+    <string name="app_authority_popup_mic_02">コンテンツを作成する際、動画撮影とともに音声を直接録音するためのアクセス許可が必要です。</string>
+
+    <string name="app_authority_popup_location_01">iSyncWaveにデバイスの位置情報へのアクセスを許可する</string>
+    <string name="app_authority_popup_location_02">セキュリティ上の理由から、 アクセス許可が必要です。</string>
+
+    <string name="app_authority_popup_address_01">iSyncWaveにアドレス帳へのアクセスを許可する</string>
+    <string name="app_authority_popup_address_02">アプリを使用して電話をかけるためのアクセス許可が必要です。</string>
+
+    <string name="app_authority_popup_phone_01">iSyncWaveに電話へのアクセスを許可する</string>
+    <string name="app_authority_popup_phone_02">アプリ使用時に電話の状態を確認したり、連絡先に電話したりするためのアクセス許可が必要です。</string>
+
+    <string name="app_authority_popup_bluetooth_01">iSyncWaveにBluetoothへのアクセスを許可する</string>
+    <string name="app_authority_popup_bluetooth_02">Bluetoothを使用してiSyncWaveデバイスに接続するためのアクセス許可が必要です。</string>
+
+    <string name="splash_0003">サービスの利用を継続するには、アプリケーションを更新してください。</string>
+    <string name="splash_0004">必要なアクセス許可の設定</string>
+    <string name="splash_0005">アクセスが拒否されたため、iSyncWaveはお使いのデバイスで動作できません。[設定 > アプリケーション管理 > iSyncWave]で、アクセス許可の設定を[すべて許可]に変更します。</string>
+    <string name="splash_0006">アプリを終了する</string>
+
+
+    <string name="alert_eeg_end_message">EEG測定を終了しますか？</string>
+    <string name="alert_pbm_end_message">NIR-LEDケアを終了しますか？</string>
+    <string name="alert_impedance_end_message">インピーダンス測定を終了しますか？</string>
+
+
+    <string name="bluetooth_device_connect">Bluetooth</string>
+    <string name="bluetooth_device_connect_for_pbm">PBM用にBluetoothを接続する</string>
+    <string name="bluetooth_device_connect_for_eeg">EEG用にBluetoothを接続する</string>
+    <string name="bluetooth_device_not_enabled_toast">Bluetoothの状態を確認してください</string>
+
+    <string name="setting_app_version">現行版</string>
+
+    <string name="user_select_title_text">ユーザーを選択する</string>
+    <string name="setting_version_update_text">更新</string>
+    <string name="setting_version_update_current_text">現行版</string>
+    <string name="setting_version_update_update_text">バージョンを更新する</string>
+    <string name="i_copyright">© 2020. iMedisync Inc.All rights reserved.</string>
+
+    <string name="network_not_connect">ネットワーク接続を確認してください。</string>
+
+    <string name="new_patient_account_title">新規クライアント</string>
+    <string name="personal_info_agreement_title">個人情報の使用に関する同意</string>
+    <string name="personal_info_agreement_sign">上記の個人情報の収集と使用に同意します（必須）。</string>
+    <string name="personal_info_agreement_sign_draw">個人情報に関する同意の署名</string>
+    <string name="personal_info_agreement_resign">再署名</string>
+    <string name="personal_info_agreement_sign_done">完了</string>
+
+    <string name="patient_search_title">クライアントを検索する</string>
+    <string name="impedance_check_title">測定の準備</string>
+
+    <string name="start_therapy_text">治療を開始</string>
+
+    <string name="eeg_measuer_start">開始</string>
+    <string name="eeg_measuer_restart">再開</string>
+    <string name="eeg_measuer_pause">一時停止</string>
+
+    <string name="device_setting_serial_number">登録されたデバイスのシリアル番号</string>
+    <string name="device_setting_no_serial_number">iSyncWaveは未登録です。</string>
+    <string name="device_setting_enter_serial_number">iSyncWaveのシリアル番号を入力してください。</string>
+
+    <string name="setting_result_list_title">結果の管理</string>
+    <string name="home_tab_main_text">メインページ</string>
+
+    <string name="home_tab_user_management_text">ユーザー管理</string>
+    <string name="home_tab_patient_managemnet_text">クライアントの\nプロフィール</string>
+    <string name="home_tab_result_managemnet_text">結果を管理する</string>
+
+    <string name="home_tab_setting_text">設定</string>
+
+    <string name="eeg_change_scale_text">スケール調整</string>
+    <string name="eeg_scale_ref_text">測定基準（Ref）</string>
+
+    <string name="patient_medical_history_date">日付</string>
+    <string name="patient_medical_history_checker">測定者</string>
+    <string name="patient_medical_history_doctor">医師</string>
+    <string name="patient_medical_history_divide">分類</string>
+    <string name="patient_medical_history_analysis">結果</string>
+    <string name="patient_medical_history_analysis_result">シンプル</string>
+    <string name="patient_medical_history_date_eeg_monitoring">EEGモニタリング</string>
+    <string name="patient_medical_history_digital_therapy">デジタル治療部位</string>
+    <string name="patient_medical_history_digital_therapy_see">見る</string>
+
+    <string name="patient_medical_history_digital_title">%1$s病歴のレビュー</string>
+    <string name="patient_card_title">クライアントカード</string>
+
+    <string name="edit_patient_card_title">詳細なクライアント情報</string>
+    <string name="edit_patient_card_left_button">開始</string>
+
+    <string name="therapy_back_button">閉じる</string>
+
+
+    <string name="setting_result_list_today">日</string>
+    <string name="setting_result_list_week">1週間</string>
+    <string name="setting_result_list_month">1か月</string>
+    <string name="setting_result_list_three_month">3か月</string>
+    <string name="setting_result_list_search">検索する</string>
+    <string name="setting_result_list_information">合計%1$d人が検索されました。</string>
+    <string name="setting_result_list_count_information">合計%1$dが検索されました。</string>
+
+
+    <string name="setting_result_indicator_after">次へ</string>
+
+    <string name="create_patient_account_chart_num">チャート番号</string>
+    <string name="create_patient_account_name">氏名</string>
+    <string name="create_patient_account_last_name">姓</string>
+    <string name="create_patient_account_first_name">名</string>
+    <string name="create_patient_account_birthday">生年月日</string>
+    <string name="create_patient_account_sex">性別</string>
+
+    <string name="create_patient_account_man">男性</string>
+    <string name="create_patient_account_woman">女性</string>
+
+    <string name="create_patient_account_phone_num">電話</string>
+    <string name="create_patient_account_hand_shape">利き手</string>
+
+    <string name="create_patient_account_hand_right">右</string>
+    <string name="create_patient_account_hand_left">左</string>
+    <string name="create_patient_account_hand_both">両方</string>
+
+    <string name="add_user_title">ユーザー登録</string>
+    <string name="edit_user_title">ユーザーの変更</string>
+    <string name="edit_user_left_button">ユーザーの削除</string>
+    <string name="edit_user_right_button">完了</string>
+    <string name="add_user_button">登録完了</string>
+
+    <string name="main_info_eeg_text">EEG測定</string>
+    <string name="main_info_therapy_text">NIR-LEDケア</string>
+    <string name="logout_text">現在のアカウントからログアウトしますか？</string>
+
+    <string name="search_patient_search_text">条件から検索する</string>
+    <string name="dialog_title_token_access">認証番号の有効期限が切れています</string>
+    <string name="move_eeg_chart_button">チャートに移動</string>
+
+    <string name="select_ec_eeg_chart">EEG EC</string>
+    <string name="select_eo_eeg_chart">EEG EO</string>
+    <string name="select_ppg_eeg_chart">HRV</string>
+
+    <string name="service_questions_fragment_title_hint">タイトルを入力してください</string>
+    <string name="service_questions_fragment_contents_hint">コンテンツ</string>
+
+    <string name="service_questions_fragment_view_list">リスト</string>
+    <string name="service_questions_fragment_view_delete_title">問い合わせを削除しますか？</string>
+
+    <string name="main_new_patient_button">新規</string>
+    <string name="main_again_patient_button">再診</string>
+
+    <string name="therapy_ai_text">AI\nによる推奨</string>
+    <string name="therapy_doctor_text">LED療法の手動選択</string>
+    <string name="edit_patient_save_button">保存</string>
+
+    <string name="find_password_info">IDは契約時に付与された病院のメールアドレスです。正しいメールアドレスが入力されていることを確認してください。</string>
+    <string name="find_password__email_title">Eメール（ID）</string>
+    <string name="find_password_verification_code">認証番号</string>
+    <string name="find_password_get_code">認証番号を送信する</string>
+    <string name="find_password_call_code">認証番号を呼び出す</string>
+    <string name="find_password_confirm_code">確認コードを確認する</string>
+    <string name="input_password_confirm_code_hint">確認コードを入力する</string>
+    <string name="input_new_password_hint">英数字と特殊文字を含め8文字以上</string>
+    <string name="warning_email_format">メールアドレスを確認してください。</string>
+    <string name="warning_not_match_number">確認コードを再チェックしてください。</string>
+
+    <string name="input_new_password_retry">再送信</string>
+    <string name="input_new_password_new_confirm">新しいパスワードの確認</string>
+    <string name="input_new_password_message">新しいパスワードを入力してください</string>
+    <string name="input_create_user_error_1">パスワードには英数字を8文字と、特殊文字を1文字含める必要があります</string>
+
+    <string name="input_new_password_confirm_input_new_password_hint_1">パスワードを8文字以上で入力してください</string>
+    <string name="input_new_password_confirm_input_new_password_hint_4">パスワードが一致しません。</string>
+    <string name="input_new_password_confirm_input_new_password_hint_5">パスワードが一致しました。</string>
+    <string name="input_new_password_confirm_input_new_password_hint_6">入力がタイムアウトしました。もう一度試してください。</string>
+    <string name="input_new_password_message_email_error">メールアドレスをもう一度確認してください。</string>
+
+    <string name="dialog_secure_password_title">セキュリティパスワードの変更</string>
+    <string name="login_error_title">ログイン</string>
+    <string name="select_user_limit_error_title">最大10ユーザーまで登録できます。</string>
+    <string name="setting_result_title_no">番号</string>
+    <string name="service_question_select_hint">選択してください</string>
+    <string name="service_question_select_confirm">問い合わせを送信する</string>
+
+    <string name="impedance_check_title_text">インピーダンスを確認中です。監督者の指示に従ってください。\n振動機能は、作動時に電極の位置を自動的に調整します。</string>
+    <string name="impedance_check_title_text_n110">インピーダンスを確認中です。\n監督者の指示に従ってください。</string>
+
+    <string name="isync_wave_upgrade_sub_title">iSyncWaveのバージョンのアップグレード</string>
+    <string name="isync_wave_upgrade_percent">アップグレードの進捗状況</string>
+    <string name="fragment_patient_medical_history_radio_all">すべて</string>
+    <string name="replay_eeg_signal_sub_title">EEGの結果</string>
+
+    <string name="create_patient_not_hand">不明確</string>
+    <string name="create_user_password_hint">4桁</string>
+
+    <string name="item_list_patient_search_last_check_therapy_title">最近のケア</string>
+    <string name="measure_title">測定</string>
+    <string name="threapy_title">NIR-LEDケア</string>
+
+    <string name="patient_info_save_message">クライアント情報が更新されました。</string>
+
+    <string name="delete_user_dialog_content">%1$sアカウントを削除しますか？\n削除後は、このアカウントの結果には管理者アカウントのみがアクセスできます。</string>
+    <string name="delete_user_dialog_content_success">アイテムが正常に削除されました。</string>
+
+    <string name="empty_list_title">登録されたリストが見つかりません。</string>
+    <string name="result_disease_code">疾病コード</string>
+
+    <string name="result_detail_text_title">%d.脳活動解析</string>
+    <string name="result_detail_text_sub_title">&#160; 部位別イメージ</string>
+    <string name="result_detail_second_text_sub_title">&#160; 部位別数値</string>
+
+    <string name="result_detail_info_text">最先端の脳工学技術を通じて、EEG信号とその源である大脳皮質の場所とのマッピングが実行されました。脳波は、神経細胞の電気的活動によって引き起こされる電気信号です。脳波の測定は、脳の構造的損傷を評価するのではなく、脳の機能とその異常を評価するための強力なツールです。具体的には、MRIなどの画像法では、神経伝達物質の欠乏や神経変性疾患の初期段階を検出することは困難ですが、3D脳波解析なら、上記のような神経学的状態に関する非常に有用なデータや情報を提供することができます。</string>
+    <string name="result_detail_info_text_normal">先端脳工学技法により、頭皮において測定された脳波信号を基に、大脳皮質の脳機能異常部位に対するマッピングを行いました。\n3D脳波分析は、MRIのような構造的脳画像検査ではあまり現れない「機能的異常」部位の存在を判別するのに非常に役立ちます。本結果は、測定された脳波のうち、遅い波(徐波)と速い波(速波)の比率値を、あなたと同性及び同年齢層に応じた標準化点数に換算して表示します。\n赤い領域は、同性及び同年代の平均数値と比較して脳機能が低下している領域です。\n逆に青い領域は過活性化している領域です。</string>
+
+    <string name="result_detail_analysis_text_title">%1$s. 脳老化の分析における所見</string>
+    <string name="result_detail_analysis_text_subinfo_01">脳波分析数値:%1$s</string>
+    <string name="result_detail_analysis_text_subinfo_02">右側の総合脳波分析の結果、数値はあなたの8ヶ所の主要脳領域の標準点数を基に同性及び同年齢層と比較した点数です。\n中央の色が濃い部分が同性及び同年齢の平均が集まっているところです。 座標が右下に位置するほど脳機能が低下していることを意味し、左上に位置するほど脳機能が活性化していることを意味します。</string>
+
+    <string name="result_detail_analysis_score_high">より高い</string>
+    <string name="result_detail_analysis_score_normal">平均</string>
+    <string name="result_detail_analysis_score_bad">より低い</string>
+
+    <string name="result_detail_analysis_score">脳波検査の結果、100点中%1$s点で%2$sに該当します。</string>
+
+    <string name="result_detail_analysis_score_high_s">より高い</string>
+    <string name="result_detail_analysis_score_normal_s">平均</string>
+    <string name="result_detail_analysis_score_bad_s">より低い</string>
+
+    <string name="result_detail_analysis_define_text">3D脳波分析とは？</string>
+
+    <string name="result_detail_brain_point_mean_text">脳部位別の数値の意味</string>
+    <string name="result_detail_brain_reason_text">2) シータ波の出力が相対的に大きくなる原因</string>
+
+    <string name="result_detail_brain_point_mean_detail_text">左右の脳の主要領域別に、あなたと同性及び同年齢層と比較して、自分の脳の健康がどの程度なのかを判断するのに役立ちます。\n50点を平均として点数が低いほど相対的に脳機能が弱いことを意味し、点数が高いほど脳機能が活性化していることを意味します。\n\n機能低下の原因は、ドーパミンのような神経伝達物質の欠乏、脳震盪や交通事故による直接・間接的外傷による衝撃、アルツハイマー病やパーキンソン病のような神経退行性疾患の潜伏や進行、脳卒中による虚血性損傷などが考えられます。</string>
+    <string name="result_detail_brain_reason_detail_text">1.ドーパミンなどの神経伝達物質の欠乏。\n2。脳震盪またはむち打ち損傷による脳損傷。\n3。アルツハイマー\病やパーキンソン\病などの神経変性疾患の潜伏または進行。\n4。脳卒中に起因する虚血傷害。</string>
+
+    <string name="result_detail_third_title_brain">脳部位</string>
+
+    <string name="result_detail_third_title_function">部位別の機能</string>
+    <string name="result_detail_third_title_left_brain">左</string>
+    <string name="result_detail_third_title_right_brain">右</string>
+
+    <string name="result_detail_third_title_brain_frontal_lobe">前頭葉</string>
+    <string name="result_detail_third_title_function_temporia_lobe">側頭葉</string>
+    <string name="result_detail_third_title_parietal_lobe">頭頂葉</string>
+    <string name="result_detail_third_title_occipital_lobe">後頭葉</string>
+
+    <string name="result_detail_third_title_brain_frontal_lobe_english">前頭葉</string>
+    <string name="result_detail_third_title_function_temporia_lobe_english">側頭葉</string>
+    <string name="result_detail_third_title_parietal_lobe_english">頭頂葉</string>
+    <string name="result_detail_third_title_occipital_lobe_english">後頭葉</string>
+
+    <string name="result_detail_third_title_brain_ex">抽象的思考、創造、判断、運動及び言語中枢</string>
+    <string name="result_detail_third_title_function_ex">聴覚、感覚言語、記憶中枢</string>
+    <string name="result_detail_third_title_parietal_ex">痛み、身体姿勢認識等の感覚中枢</string>
+    <string name="result_detail_third_title_occipital_ex">視覚中枢</string>
+
+    <string name="result_detail_second_row_02">低活動</string>
+    <string name="result_detail_second_high_02">活動</string>
+    <string name="result_detail_second_balance_02">過活動</string>
+
+    <string name="server_error">サーバーメンテナンス中です</string>
+
+    <string name="create_patient_year">YYYY</string>
+    <string name="create_patient_month">MM</string>
+    <string name="create_patient_day">DD</string>
+
+    <string name="measure_guide_fragment">ユーザーの測定ガイド</string>
+    <string name="result_setting_chart_text">EEGの再生</string>
+
+    <string name="result_patient_account_hand_right">右利き</string>
+    <string name="result_patient_account_hand_left">左利き</string>
+    <string name="result_patient_account_hand_both">両手利き</string>
+
+    <string name="setting_main_user">ユーザー設定</string>
+    <string name="setting_main_language">言語</string>
+    <string name="setting_main_time">測定時間</string>
+    <string name="setting_main_service">サービスのお問い合わせ</string>
+    <string name="setting_main_app_version">アプリのバージョン</string>
+
+    <string name="setting_main_terms_of_service">利用規約</string>
+    <string name="setting_main_terms_of_service_title">利用規約</string>
+    <string name="setting_main_privacy_policy">プライバシーポリシー</string>
+    <string name="setting_main_privacy_policy_title">プライバシーポリシー</string>
+
+    <string name="setting_main_guide">操作ガイド</string>
+    <string name="setting_main_license">デバイスを登録する</string>
+    <string name="error_file_not_found">ファイルが見つかりませんでした。</string>
+    <string name="setting_main_isyncwave">iSyncWaveの設定</string>
+    <string name="setting_main_my_point">マイポイント</string>
+    <string name="setting_main_isyncwave_update">iSyncWaveのアップデート</string>
+
+    <string name="result_patient_name">%1$s の</string>
+    <string name="result_patient_result_score">EEGの解析結果</string>
+    <string name="result_patient_birthday_age">%1$s</string>
+
+    <string name="result_patient_chart_description">* 標準点数が下位16%ileに属するグループは、統計的に平均基準値において標準偏差1以上の差を示すグループです。</string>
+
+    <string name="result_setting_second_30">30秒</string>
+    <string name="result_setting_second_60">60秒</string>
+    <string name="result_setting_second_90">90秒</string>
+    <string name="result_setting_second_120">120秒</string>
+    <string name="result_setting_second_150">150秒</string>
+
+    <string name="isync_userlist_select_all">すべて表示</string>
+    <string name="isync_userlist_select_name">名</string>
+    <string name="isync_userlist_select_departure">部署</string>
+    <string name="isync_userlist_select_id">ID</string>
+
+
+    <string name="isync_edit_user_success">ユーザー情報が編集されました</string>
+    <string name="isync_edit_user_title">ユーザー情報</string>
+    <string name="isync_edit_result_state">解析</string>
+
+    <string name="isync_edit_result_state_success">成功</string>
+    <string name="isync_edit_result_state_progress">進行中</string>
+    <string name="isync_edit_result_state_ready">準備OK</string>
+    <string name="isync_edit_result_state_fail">失敗</string>
+
+    <string name="isync_impedance_motor">振動</string>
+
+    <string name="scan_error_already_connect_bluetooth_classic_title">警告</string>
+    <string name="scan_error_already_connect_bluetooth_classic_description">BLE（Bluetooth Low Energy）を使用するには、Bluetooth Classicの接続履歴を削除する必要があります。\nタブレットの[設定 > 全般管理 > リセット > ネットワーク設定のリセット]画面に移動し、Bluetooth設定を初期化してから、iSyncWaveを再起動してください。</string>
+
+    <string name="login_error_contents">失敗したトークン</string>
+    <string name="create_service_type_select">リクエストの種類を選択してください</string>
+    <string name="create_service_confirm">問い合わせが送信されました</string>
+    <string name="create_service_status_wait">送信を待っています</string>
+    <string name="create_service_confirm_complete">問い合わせに回答されました</string>
+    <string name="create_service_update_complete">問い合わせを送信する</string>
+
+    <string name="create_patient_auto_chartnumber_maker">自動チャート番号の生成</string>
+    <string name="select_patient_type_title">クライアントの選択</string>
+
+    <string name="setting_change_lanuage_title">言語設定ページに移動しますか？\n言語設定を変更してアプリを再起動してください。</string>
+    <string name="result_page_eeg_brain_check_title">EEG</string>
+    <string name="result_page_hrv_brain_check_title">HRV</string>
+    <string name="result_page_mci_brain_check_title">MCI</string>
+    <string name="result_page_sub_title">サマリー</string>
+
+    <string name="result_ppg_sub_title_1">副交感神経</string>
+    <string name="result_ppg_sub_title_2">憂鬱/無気力/めまい/神経衰弱/呼吸過多</string>
+    <string name="result_ppg_sub_title_3">交感神経</string>
+    <string name="result_ppg_sub_title_4">神経/不安/焦り/緊張/興奮/頭痛</string>
+
+    <string name="result_ppg_description_sns">* SNS：交感神経活動</string>
+    <string name="result_ppg_description_pns">* PNS：副交感神経活動</string>
+
+    <string name="setting_client_information">クライアント情報</string>
+    <string name="setting_client_information_edit">詳細</string>
+
+    <string name="input_new_pin_number_hint_1">4桁のPINコードを入力してください</string>
+    <string name="input_new_pin_number_hint_2">PINコードは数字である必要があります</string>
+    <string name="input_new_pin_number_hint_3">PINコードが一致しません</string>
+
+    <string name="select_create_user_pin_error">管理者のPINコードを作成する</string>
+    <string name="input_pin_number_title">PINコード</string>
+    <string name="input_pin_number_sub_title">PINコードを入力してください</string>
+    <string name="new_user_account_title">新規ユーザー登録</string>
+
+    <string name="upload_fail_message_title">アップロードに失敗しました</string>
+    <string name="upload_fail_message_description">アップロードに失敗しました。\nWi-Fi接続を確認してから再試行してください</string>
+
+    <string name="eeg_analyst_third_page_result_description">参照</string>
+    <string name="eeg_result_file_error">ファイルが見つかりませんでした</string>
+    <string name="create_patient_success">ユーザー登録が完了しました</string>
+
+    <string name="therapy_freq_title">周波数</string>
+    <string name="therapy_freq_description_01">1Hz～45Hzの周波数値を入力してください</string>
+    <string name="therapy_freq_description_02">周波数を入力してください</string>
+    <string name="result_ppg_data_error">HRVの結果がありません</string>
+    <string name="alert_user_device_error">あなたのアカウントは現在、別のデバイスにログインしています。このデバイスに接続しますか？</string>
+    <string name="alert_user_device_connect_error">あなたのアカウントは別のデバイスからログインしています</string>
+
+    <string name="device_connect_message">デバイスの電源状態を確認してから接続ボタンを押してください</string>
+
+
+    <string name="setting_point_list_title">マイポイント</string>
+    <string name="setting_point_list_organization">利用している病院名：</string>
+    <string name="setting_point_list_remain_point">残りポイント：</string>
+    <string name="setting_point_list_charge_history">ポイント購入履歴</string>
+    <string name="setting_point_list_charge_history_date">チャージ日</string>
+    <string name="setting_point_list_charge_history_amount">チャージ金額</string>
+    <string name="setting_point_list_charge_history_point">チャージポイント</string>
+    <string name="setting_point_list_charge_history_point_remain">残りポイント合計</string>
+    <string name="setting_point_list_description">使用済みポイント</string>
+    <string name="setting_point_list_description_datail">iMediSyncのウェブサイトでは、現在のポイントを確認したり、追加購入したりできます</string>
+
+    <string name="create_patient_year_date_message">現在の日付を選択してください</string>
+    <string name="wave_update_message">アップデートが必要です。画面を更新ページに切り替えますか？</string>
+    <string name="wave_update_cur_message">現在、最新バージョンを使用しています</string>
+
+    <string name="wave_update_connecting">進行中</string>
+    <string name="wave_update_connecting_success">完了</string>
+    <string name="wave_update_connecting_fail">失敗</string>
+
+    <string name="result_detail_text_ppg_first_page_title">1.自律神経系の解析</string>
+<!--    <string name="result_detail_text_ppg_first_page_sub_title">%s\'s Analysis report (age group/gender)</string>-->
+    <string name="result_detail_text_ppg_first_page_sub_title">%sの解析レポート（年齢層/性別）</string>
+    <string name="result_detail_text_ppg_first_page_description">"自律神経は、私たちの体の生理的平衡の制御を推進する「自動システム」です。\n交感神経は神経細胞からの電子信号を加速させ、副交感神経は必要に応じて電子信号にブレーキをかけます。"</string>
+
+    <string name="result_detail_text_ppg_case_force">神経系</string>
+    <string name="result_detail_text_ppg_state">交感神経＋副交感神経＝100％</string>
+
+    <string name="result_detail_text_ppg_second_page_title">2. AIのストレス5段階分析説明</string>
+    <string name="result_detail_text_ppg_second_page_title_4">4. AIのストレス5段階分析説明</string>
+
+    <string name="result_detail_text_ppg_third_page_title">3. AIの感性分析</string>
+    <string name="result_detail_text_ppg_third_page_title_5">5. AIの感性分析</string>
+
+
+    <string name="result_detail_text_ppg_third_page_depression_01">普通</string>
+    <string name="result_detail_text_ppg_third_page_depression_02">やや憂鬱</string>
+    <string name="result_detail_text_ppg_third_page_depression_03">憂鬱</string>
+
+    <string name="result_detail_text_ppg_third_page_anxiety_01">普通</string>
+    <string name="result_detail_text_ppg_third_page_anxiety_02">やや不安</string>
+    <string name="result_detail_text_ppg_third_page_anxiety_03">不安</string>
+
+    <string name="result_detail_text_ppg_third_page_patient_depression_title">%1$s様の憂鬱感は%2$sです。</string>
+    <string name="result_detail_text_ppg_third_page_patient_depression_description">"気分が落ち込む感覚は、天気に似ています。よく晴れた日に涼風が吹いているような気分に満たされる日もあるでしょう。空には灰色の雲が広がっていて、どんよりした日が続いているように感じる日もあるでしょうnどんよりした日が続いているような憂うつな気分がほとんどいつも続いている場合は、臨床的うつ病を経験している可能性があります。\nただし、天気が変化するように、精神状態も常にポジティブな方向に変化する可能性があるため、抑うつの天気予報は注意深く観察してください。"</string>
+
+    <string name="result_detail_text_ppg_third_page_patient_anxiety_title">%1$s様の不安感性は%2$sです。</string>
+    <string name="result_detail_text_ppg_third_page_patient_anxiety_description">"重要な仕事を行なっているときでも、ただ日常生活を送っているときでも、不安は誰にでも起こる可能性があります。したがって、不安を感じることが、必ずしも病気や疾病につながるわけではありません。十分な量の不安は、効率性の向上や課題解決の改善につながる可能性があります。しかし、不安が自分自身にマイナスの影響を及ぼしていると感じたら、自分の心に十分注意を払って、バランスを保つようにしてください。"</string>
+
+    <string name="result_detail_text_ppg_gas_01">I段階:安静</string>
+    <string name="result_detail_text_ppg_gas_02">II段階:境界</string>
+    <string name="result_detail_text_ppg_gas_03">III段階:抵抗</string>
+    <string name="result_detail_text_ppg_gas_04">IV段階:疲労</string>
+    <string name="result_detail_text_ppg_gas_05">V段階:脱力</string>
+
+    <string name="result_detail_text_ppg_agency_gas_description_01">ストレスのほとんどない安定した段階。\n多少退屈さを感じるかもしれませんが、平常心を保っている状態なので、最も心理的疲労度が低いです。</string>
+    <string name="result_detail_text_ppg_agency_gas_description_02">ストレスにさらされ、身体が反応している段階。\nストレスに適応しようと心臓は心拍変異度を高めながら反応します。\n同時に交感神経が活性化し始め、逆に副交感神経は比較的少なく活性化します。\nしかし、結果的に自律神経系が活発に働き、ストレスを解消するための努力をする段階です。</string>
+    <string name="result_detail_text_ppg_agency_gas_description_03">ストレスへの露出が深刻化するにつれ、体が抵抗する段階。\n心拍変異度を最大限に高めて、体が受けるストレスへの負担を減らそうとします。\n同時に自律神経系の活性も高まります。\n交感神経系は亢進した状態が続き、副交感神経系は低下した状態が続きます。\n神経過敏な状態になり、不安や緊張が高まることがあります。</string>
+    <string name="result_detail_text_ppg_agency_gas_description_04">ストレスの露出が極大化され、体が疲れていく段階。\n最大値に引き上げられた心拍変異度がもうこれ以上は上がらず、体が疲れるにつれて数値が下がる段階です。\n同時に自律神経系の活性度も低下します。\n交感神経は最大値に増加し、逆に副交感神経系は減少します。\n緊張が高まった状態です。</string>
+    <string name="result_detail_text_ppg_agency_gas_description_05">体がストレスに耐えられない段階。\n心拍変異度が急激に低下し、同時に自律神経系も非常に低い活性度を示します。\n交感神経は減少し始め、副交感神経系も減少します。\n体がこれ以上ストレスに適応しにくく、十分な休息を取らなければ健康をおびやかす可能性が高い段階です。</string>
+
+    <string name="result_detail_text_ppg_gas_description_01">ストレスのほとんどない安定した段階。\n多少退屈さを感じるかもしれませんが、平常心を保っている状態なので、最も心理的疲労度が低いです。</string>
+    <string name="result_detail_text_ppg_gas_description_02">ストレスにさらされ、身体が反応している段階。\nストレスに適応しようと心臓は心拍変異度を高めながら反応します。\n同時に交感神経が活性化し始め、逆に副交感神経は比較的少なく活性化します。\nしかし、結果的に自律神経系が活発に働き、ストレスを解消するための努力をする段階です。</string>
+    <string name="result_detail_text_ppg_gas_description_03">ストレスへの露出が深刻化するにつれ、体が抵抗する段階。\n心拍変異度を最大限に高めて、体が受けるストレスへの負担を減らそうとします。\n同時に自律神経系の活性も高まります。\n交感神経系は亢進した状態が続き、副交感神経系は低下した状態が続きます。\n神経過敏な状態になり、不安や緊張が高まることがあります。</string>
+    <string name="result_detail_text_ppg_gas_description_04">ストレスの露出が極大化され、体が疲れていく段階。\n最大値に引き上げられた心拍変異度がもうこれ以上は上がらず、体が疲れるにつれて数値が下がる段階です。\n同時に自律神経系の活性度も低下します。\n交感神経は最大値に増加し、逆に副交感神経系は減少します。\n緊張が高まった状態です。</string>
+    <string name="result_detail_text_ppg_gas_description_05">体がストレスに耐えられない段階。\n心拍変異度が急激に低下し、同時に自律神経系も非常に低い活性度を示します。\n交感神経は減少し始め、副交感神経系も減少します。\n体がこれ以上ストレスに適応しにくく、十分な休息を取らなければ健康をおびやかす可能性が高い段階です。</string>
+
+    <string name="result_detail_text_ppg_status">現在の状態</string>
+    <string name="patient_card_measure_history_title">EEGの履歴</string>
+    <string name="patient_card_therapy_history_title">NIR-LEDケアの履歴</string>
+    <string name="search_measure_patient_check">履歴</string>
+    <string name="move_patient_card_edit_mode">編集</string>
+    <string name="isyncwave_deivce_number_qr_scan">QRスキャン</string>
+
+    <string name="create_patient_account_select_doctor">ユーザーを選択してください</string>
+
+    <string name="replay_filter_remove">耳のリファレンス</string>
+
+    <string name="result_detail_text_ppg_title">1. HRV総合分析結果</string>
+    <string name="result_detail_text_ppg_sub_title">自律神経系</string>
+
+    <string name="result_detail_text_ppg_title_second">2. HRV変異度2次元分析（年齢/性別）</string>
+    <string name="result_detail_text_ppg_title_2_second">3. HRV ヒストグラム</string>
+
+    <string name="result_detail_text_ppg_title_2_title">分析所見</string>
+    <string name="result_ppg_sub_second_title_1">子ども・青少年、成人、高齢者それぞれ年齢層/性別の正常範囲を２次元で表したグラフです。\nあなたの年齢層/性別をマッチングして、現在のあなたの心臓の健康状態を表示します。</string>
+    <string name="result_ppg_sub_second_title_2">あなたの心拍変異度が一目で分かるヒストグラムです。\nヒストグラムの三角形が平たいほど心臓の鼓動が活発で、これは変化する環境に対して優れた適応性のある健康な心臓を意味します。\nヒストグラムの形(トライアングル)が尖っているほど心臓の鼓動が一定で、変化する環境に適応する心臓の能力が低下したことを意味します。</string>
+
+    <string name="result_ppg_case_contour_1">&#160;&#160;「過負荷」状態と見られます。\n心拍数は非常に速い方で、心拍変異度は非常に低い方です。\n\n一時的に心臓の鼓動が速くなっても、すぐに正常範囲に戻ると心臓に負担はかかりませんが、心臓の鼓動が速い状態が続くと、心臓に負担がかかり、心臓疾患を招くことになります。 一日の始まりと終わりに、規則正しい瞑想やヨガによる安静が必要です。 近くの病院で医師にご相談されることをお勧めします。</string>
+    <string name="result_ppg_case_contour_2">&#160;&#160;「注意」状態と見られます。\n心拍数は非常に速い方で、心拍変異度は非常に低い方です。\n\n一時的に心臓の鼓動が速くなっても、すぐに正常範囲に戻ると心臓に負担はかかりませんが、心臓の鼓動が速い状態が続くと、心臓に負担がかかり、心臓疾患を招くことになります。 一日の始まりと終わりに、規則正しい瞑想やヨガによる安静が必要です。</string>
+    <string name="result_ppg_case_contour_3">&#160;&#160;「優秀」状態とみられます。\n心拍数は非常に遅い方で、心拍変異度は非常に高い方です。\n\n過激な運動後に休息を取ったとき、疲労回復がとても速い健康な心臓です。 健康な心臓を維持するために規則的な運動をお勧めします。 推奨運動量は週150分で、週5回30分ずつ分けて運動することが望ましいです。 運動形態は、早歩き、サイクリング、階段上りといった有酸素運動がお勧めです。</string>
+    <string name="result_ppg_case_contour_4">&#160;&#160;「良好」状態に見えます。\n心拍数は遅い方で、心拍変異度は非常に高い方です。\n\n運動後に休息を取ったときの疲労回復が早い健康な心臓です。 健康的な心臓を維持するための規則的な運動をお勧めします。 推奨運動量は週150分で、週5回30分ずつ分けて運動することが望ましいです。運動形態は、早歩き、サイクリング、階段上りといった有酸素運動がお勧めです。 規則正しく運動することで「優秀」に改善される可能性が高まります。</string>
+    <string name="result_ppg_case_contour_5">&#160;&#160;「衰弱」状態とみられます。\n心拍数は非常に遅い方で、心拍変異度は非常に低い方です。\n\n変化する環境に対する適応力が低い心臓状態です。 丈夫な心臓を作るための運動レシピを提案します。 推奨運動量は週150分で、週5回30分ずつ分けて運動することが望ましいです。 運動形態は、早歩き、サイクリング、階段上りといった有酸素運動がお勧めです。</string>
+    <string name="result_ppg_case_contour_6">&#160;&#160;「注意」状態とみられます。\n心拍数は非常に遅い方で、心拍変異度は非常に低い方です。\n\n変化する環境に対する適応力が低い心臓状態です。 丈夫な心臓を作るための運動レシピを提案します。 推奨運動量は週150分で、週5回30分ずつ分けて運動することが望ましいです。 運動形態は、早歩き、サイクリング、階段上りといった有酸素運動がお勧めです。</string>
+    <string name="result_ppg_case_contour_7">&#160;&#160;「平均」状態に見えます。\n心拍数、心拍変異度ともに平均です。\n\n丈夫な心臓を作るための運動レシピを提案します。 推奨運動量は週150分で、週5回30分ずつ分けて運動することが望ましいです。 運動形態は、早歩き、サイクリング、階段上りといった有酸素運動がお勧めです。 規則正しい運動は「優秀」に改善される可能性を高めます。</string>
+    <string name="result_ppg_case_contour_8">&#160;&#160;「疲労」状態とみられます。\n心拍数は非常に速い方で、心拍変異度は非常に高い方です。\n\n心臓の回復力に優れているため、心配するレベルではありません。 丈夫な心臓を作るための運動レシピを提案します。推奨運動量は週150分で、週5回30分ずつ分けて運動することが望ましいです。 運動形態は、早歩き、サイクリング、階段上りといった有酸素運動がお勧めです。</string>
+
+    <string name="result_ppg_case_histogram_1">心拍変異ヒストグラム分析の結果、\nあなたの心拍数は、標準的な健康人の平均と比較して、\n高いレベルで「良い」に該当します。\n\n変化する環境への適応力に優れた健康的な心臓です。</string>
+    <string name="result_ppg_case_histogram_2">心拍変異ヒストグラム分析の結果、\nあなたの心拍数は、標準的な健康人の平均と比較して、\n似たようなレベルで「普通」に該当します。\n\n変化する環境への適応力に優れた健康的な心臓です。</string>
+    <string name="result_ppg_case_histogram_3">心拍変異ヒストグラム分析の結果、\nあなたの心拍数は、標準的な健康人の平均と比較して、\n低い水準で「悪い」に該当します。\n\n変化する環境への適応力がやや足りない心臓です。</string>
+
+    <string name="result_detail_second_row">低下</string>
+    <string name="result_detail_second_high">亢進</string>
+    <string name="result_detail_second_balance">バランス</string>
+
+    <string name="result_detail_text_ppg_third_page_depression_01_description">時々気分が沈むかもしれませんが、心配するほどのレベルではありません。</string>
+    <string name="result_detail_text_ppg_third_page_depression_02_description">よく気分が落ち込み、憂鬱な気分になります。でも、まだ心配するほどのレベルではありません。 運動などをすることで人生の活力を取り戻し、心の健康に気を配る努力が推奨される時点です。</string>
+    <string name="result_detail_text_ppg_third_page_depression_03_description">普段から気分が落ち込み、憂鬱な気分になります。 休息、運動、趣味活動などにより、心の健康管理を積極的に始めなければなりません。 必要であれば専門家への相談をお勧めします。</string>
+
+    <string name="result_detail_text_ppg_third_page_anxiety_01_description">時々緊張することもありますが、懸念すべきレベルではありません。</string>
+    <string name="result_detail_text_ppg_third_page_anxiety_02_description">普段からよく不安になります。 瞑想などにより心の安らぎを取り戻そうとする努力が推奨される時点です。</string>
+    <string name="result_detail_text_ppg_third_page_anxiety_03_description">普段、理由もなくよく不安になります。夜になかなか眠れないことがあり、日常生活に支障をきたすことがあります。必要であれば専門家への相談をお勧めします。</string>
+
+    <string name="result_detail_eeg_text_full_notice">本検査の結果用紙は、韓国食品医薬品安全処の医療機器として認証された脳波分析ソフトウェア「 アイシンクブレーン-C」の分析を基に提供されるもので、医師の診断に代わるものではありません。</string>
+    <string name="result_detail_ppg_text_full_notice">*本検査結果は、生体信号処理装置「iSyncHeart」の分析に基づいて提供されるものであり、医師の診断に代わるものではありません。 脳波検査と心拍変動度の結果は検査当時の体調が反映されます。</string>
+    <string name="result_detail_mci_text_full_notice">iSyncBrain MCI Classifierは、AIを活用したEEGベースのソフトウェア解析ツール（20-750）で、MCIスクリーニング検査において90％超の正確性が証明されています (感度93％、特異度90％、出典：中央大学病院 、ソウル大学盆唐病院、江原大学病院による共同臨床試験）。 | © 2021 iMediSync, Inc.All rights reserved.</string>
+
+    <string name="result_detail_analysis_score_2">脳波検査の結果、100点中%1$s点で%2$sに該当します。</string>
+
+    <string name="result_detail_analysis_result_2">右側の総合脳波分析の結果、数値はあなたの8ヶ所の主要脳領域の標準点数を基に同性及び同年齢層と比較した点数です。\n中央の色が濃い部分が同性及び同年齢の平均が集まっているところです。 座標が右下に位置するほど脳機能が低下していることを意味し、左上に位置するほど脳機能が活性化していることを意味します。</string>
+
+
+    <string name="chart_replay_download_file_text">データのダウンロードに失敗しました</string>
+    <string name="dialog_wait_popup">移動バッテリー情報</string>
+
+
+    <string name="montage_car">共通の平均基準</string>
+    <string name="montage_banana">縦方向</string>
+    <string name="reply_edf_montage_select_title">モンタージュ</string>
+    <string name="transverse_montage">横方向</string>
+
+    <string name="setting_filter_title">ノッチフィルターの設定</string>
+
+    <string name="setting_filter_title_1">国ごとの周波数設定</string>
+    <string name="setting_filter_contents_1">以下のリストを参照して、ノッチ フィルターを設定してください。\n日本のノッチフィルターの値は地域によって異なる場合があるので、ご注意ください。</string>
+
+    <string name="setting_filter_50hz_country">"ベトナム（VN）、オーストラリア（AU）、日本（JP）、中国（CN）、タイ（TH）、オランダ（NL）、ドイツ（DE）、ロシア（RU）、スイス（CH）、スペイン（ES）、\nイギリス（GB）、オーストリア（AT）、チェコ共和国（CZ）、ポーランド（PL）、フランス（FR）、シリア（SY）、オマーン（OM）、ヨルダン（JO）、イラク（IQ)、イラン（IR）、\nイスラエル（IL）、カタール（QA）、クウェート（KW）、トルコ（TR）、日本（東京、川崎、札幌、横浜、仙台）"</string>
+
+    <string name="setting_filter_60hz_country">韓国（KR）、アメリカ（US）、カナダ（CA）、フィリピン（PH）、サウジアラビア（SA）\n日本（沖縄、大阪、京都、神戸、名古屋、広島）</string>
+
+    <string name="setting_filter_title_2">ノッチフィルターの設定\nデバイスを使用している国の周波数を確認し、それに応じてノッチフィルターを設定し、[保存]をクリックしてください。</string>
+    <string name="setting_filter_50">50Hz</string>
+    <string name="setting_filter_60">60Hz</string>
+
+    <string name="setting_50hz_country">50Hz規格の国</string>
+    <string name="setting_60hz_country">60Hz規格の国</string>
+
+    <string name="setting_country_dialog_1">お住まいの国のHz規格に従って、ノッチフィルターの設定を手動で変更してください。</string>
+    <string name="setting_country_dialog_button">設定</string>
+    <string name="setting_filter_error">ノッチフィルター値を選択してください</string>
+    <string name="setting_filter_save">変更が保存されました</string>
+    <string name="setting_service_location">ノッチフィルタリングシステムは、クライアントの現在地に基づいてアクティブ化されます。現在地を確認してください。</string>
+    <string name="setting_service_location_1">ノッチフィルタリングシステムは、クライアントの現在地に基づいてアクティブ化されます。自動ノッチフィルタリングをアクティブにするには、位置情報をオンにしてください。</string>
+
+    <string name="therapy_select_time">時間</string>
+    <string name="therapy_select_time_1">周波数</string>
+    <string name="therapy_select_text">LED治療の部位/長さ、周波数を選択してください</string>
+    <string name="therapy_select_text_time">周波数を選択してください</string>
+    <string name="therapy_select_text_area">画面上で、治療を受けたい部位を選択してください</string>
+    <string name="start_result_page">結果</string>
+    <string name="setting_gps_text">デバイスを使用する国の周波数に合わせて、ノッチ フィルターを設定してください。</string>
+
+    <string name="therapy_result_title">ケアの詳細</string>
+
+    <string name="therapy_time_text">治療期間：</string>
+    <string name="therapy_supervisor_text">ユーザー：</string>
+    <string name="therapy_hz_text">周波数：</string>
+
+    <string name="therapy_minute">分</string>
+    <string name="therapy_second">秒</string>
+
+    <string name="therapy_last_time">前回の治療日</string>
+    <string name="therapy_previous_time">前回の治療日</string>
+    <string name="therapy_date">治療日：</string>
+
+    <string name="therapy_doctor_time">推奨時間：</string>
+    <string name="therapy_client_time">期間：</string>
+
+
+    <string name="row_point_message">以下の機能を利用するには、ポイントを再チャージしてください。</string>
+    <string name="clear_connect">再初期化</string>
+    <string name="loading_gps">GPS信号を受信する</string>
+
+    <string name="result_detail_mci_title">AI EEG解析レポート</string>
+    <string name="result_detail_mci_sub_title_01">iSyncBrain-Mを理解する</string>
+    <string name="result_detail_mci_sub_title_02">iSyncBrain-M5段階</string>
+
+    <string name="result_detail_mci_description">アイシンクブレーン－Mは脳波ビッグデータを活用した記憶障害型軽度認知障害(AMCI)選別ソリューションです。 マシンラーニングとディープラーニングを結合した人工知能アルゴリズムをにより、認知症の前段階である軽度認知障害EEGパターンの類似性を定量的数値で表し、これを活用した予防的治療により、認知症への進行速度を遅らせることを目標とします。</string>
+    <string name="result_detail_mci_result_title_01">現在%1$sさんの認知障害の可能性は%2$s%%で、</string>
+    <string name="result_detail_mci_result_title_02">あなたは\(%1$s\)[%2$s]段階に該当する可能性が高いです。</string>
+
+    <string name="result_detail_mci_result_level_text_01">ステージ1</string>
+    <string name="result_detail_mci_result_level_text_02">ステージ2</string>
+    <string name="result_detail_mci_result_level_text_03">ステージ3</string>
+    <string name="result_detail_mci_result_level_text_04">ステージ4</string>
+    <string name="result_detail_mci_result_level_text_05">ステージ5</string>
+
+    <!--    <string name="result_detail_mci_result_level_detail_01">Normal\nMCI</string>-->
+    <!--    <string name="result_detail_mci_result_level_detail_02">Preclinical\nMCI</string>-->
+    <string name="result_detail_mci_result_level_detail_03">非アルツハイマー型の\nMCI</string>
+    <string name="result_detail_mci_result_level_detail_04">アルツハイマー病による\nMCI</string>
+    <string name="result_detail_mci_result_level_detail_05">アルツハイマーの認知症</string>
+
+    <string name="result_detail_mci_result_level_01">正常</string>
+    <string name="result_detail_mci_result_level_02">前臨床MCI</string>
+    <string name="result_detail_mci_result_level_03">非アルツハイマー型のMCI</string>
+    <string name="result_detail_mci_result_level_04">アルツハイマー病によるMCI</string>
+    <string name="result_detail_mci_result_level_05">アルツハイマーの認知症</string>
+
+    <string name="result_detail_mci_result_level_description_01">「健康な脳のための暮らしの行動ガイド」を実践すれば、[健康な人]段階を維持することができます。</string>
+
+    <string name="result_detail_mci_result_level_description_02">現在、認知機能は正常範囲ですが、アルツハイマー病が潜伏していると推定されています。\n6ヶ月前後の定期検査による精密な経過観察をお勧めします。</string>
+    <string name="result_detail_mci_result_level_description_03">現在の状態は軽度認知障害ですが、主な原因を正確に把握するのは難しい状態です。\n診断および鑑別検査(SNSB、MRI、AmyloidPET)を実施するかどうかは、医師の臨床的判断が必要です。\n3ヶ月前後の定期検査による精密な経過観察をお勧めします。</string>
+    <string name="result_detail_mci_result_level_description_04">鑑別検査(SNSB、MRI、AmyloidPET)と専⾨医の正確な診断が必要です。\n3ヶ月前後の定期検査による精密な経過観察をお勧めします。</string>
+
+    <string name="result_detail_mci_result_info">* 韓国\食品医薬品安全処の認可を受けたソフトウェアベースの医療機器であるiSyncBrain MCI Classifierにより生成された結果。このレポートは、資格を持つ内科医による臨床診断に代わるものではありません。 | © 2021 iMediSync, Inc.All rights reserved.</string>
+
+    <string name="result_detail_mci_result_guide_01">&#160;① 家族や知人の携帯電話番号を覚える。</string>
+    <string name="result_detail_mci_result_guide_02">&#160;② スマートフォンを遠ざけ、読書により脳の想像力を刺激する。</string>
+    <string name="result_detail_mci_result_guide_03">&#160;③ 慣れ親しんだ生活環境から抜け出し、変化を与えて新しいことに挑戦してみる。</string>
+
+    <string name="therapy_recent_icon">最近の</string>
+    <string name="therapy_previous_icon">前の</string>
+    <string name="time_stamp_string">タイムスタンプ</string>
+
+
+    <string name="result_detail_eeg_frontal_title">前頭葉の高度な3D脳波分析</string>
+    <string name="result_detail_eeg_frontal_sub_title">前頭葉,の高度な3D脳波分析前頭葉は<u>高等認知</u>を担う主要領域です。</string>
+    <string name="result_detail_eeg_frontal_description">記憶力、思考力、推理、計画、運動、感情、問題解決など高等精神作用を取り扱い、他の連合領域から入ってくる情報を調整し、行動を調節します。 また、前頭葉に属する一次運動野(F10)は動きを調節する機能をします。\n前頭葉の機能が低下すると、動作が断片化され、論理性が低下します。 また、衝動抑制力及び集中力が低下します。\n代表的な例がADHDです。 また、認知症にも関わることがあります。 脳細胞が損傷する代表的な退行性疾患であるアルツハイマー病の初期には側頭葉の海馬部位の損傷によって主に記憶力だけが低下しますが、次第に前頭葉の機能まで低下すると思考、判断、言語機能まで失い、「認知症」に進行することがあります。\n本詳細分析では、前頭葉の細部領域別の健康水準を、性別及び年齢による標準化された相対点数で提示し、数値が低いほど機能が弱いことを意味します。</string>
+
+    <string name="result_detail_eeg_temporia_title">側頭葉高度な3D脳波分析</string>
+    <string name="result_detail_eeg_temporia_sub_title">側頭葉は聴覚と記憶を担う主要な領域です。</string>
+    <string name="result_detail_eeg_temporia_description">その他にも物や顔認識、方向や時間認識などを担っています。 また、側頭葉は皮質下部構造である辺縁系と密接に関わっており、感情表現や記憶に関与します。 また、側頭葉は聴覚情報の処理も担っています。\n側頭葉の機能が低下すると記憶喪失だけでなく、より広範囲な認知機能障害と関連している可能性があります。\n側頭葉に障害がある場合、妄想、幻覚、憂鬱、怒り、恐怖などの感情障害が現れることもあります。 また、認知症にも関わることがあります。 脳細胞が損傷する代表的な退行性疾患であるアルツハイマー病の初期には、側頭葉の海馬部位の損傷によって主に記憶力が低下します。\n本詳細分析では、側頭葉の細部領域別の健康水準を、性別及び年齢による標準化された相対点数で提示し、数値が低いほど機能が弱いことを意味します。</string>
+
+    <string name="result_detail_eeg_parietal_title">頭頂葉高度な3D脳波分析</string>
+    <string name="result_detail_eeg_parietal_sub_title">頭頂葉は情報統合を担う主要領域です。</string>
+    <string name="result_detail_eeg_parietal_description">詳しくは姿勢、触覚、視覚－空間機能、読み取り、計算など各種体性感覚情報の統合や連想などを担います。 また、自身の身体状態に対する内部的な認知も行います。 頭頂葉の機能が低下すると、さまざまな形の視覚的作業記憶から損なわれます。 実行機能障害、聴覚失認、失書症、失語症、音痴などが典型的に現れ、時には無感動、無関心も現れます。\nこのような症状は、臨床的に認知症、心因性障害と鑑別しにくいです。\n本詳細分析では頭頂葉の細部領域別の健康水準を、性別及び年齢による標準化された相対点数で提示し、数値が低いほど機能が弱いことを意味します。</string>
+    <string name="result_detail_eeg_occipital_title">喉頭葉高度な3D脳波分析</string>
+    <string name="result_detail_eeg_occipital_sub_title">喉頭葉は視覚中枢を担う主要領域です。</string>
+    <string name="result_detail_eeg_occipital_description">物事や単語の認識や処理にも関わっています。 喉頭葉が損傷すると、目や時刻経路に異常がなくても、目に入る情報を受け入れることができません。 喉頭葉に関連して発生する発作は、視覚関連の幻覚症状を引き起こす可能性があります。\n本詳細分析では、喉頭葉の細部領域別の健康水準を性別及び年齢による標準化された相対点数で提示し、数値が低いほど機能が弱いことを意味します。</string>
+    <string name="select_country"><font size="18">Select your country</font></string>
+    <string name="select_client_info">情報</string>
+    <string name="result_page_test_date">検査日</string>
+
+    <string name="no_stamp_data">まだタイムスタンプにデータを保存していません。</string>
+
+    <string name="result_detail_mci_result_level_context_text_01">身体検査が必要な頻度\n：1年ごと</string>
+    <string name="result_detail_mci_result_level_context_text_02">身体検査が必要な頻度\n：6か月ごと</string>
+    <string name="result_detail_mci_result_level_context_text_03">身体検査が必要な頻度\n：3か月ごと、\nF/U</string>
+
+    <string name="result_page_not_found">解析に失敗しました。</string>
+
+    <!--    EEG  고급    -->
+    <string name="eeg_fourth_title">関連機能及び症状</string>
+    <string name="eeg_fourth_title_lt">左（脳）</string>
+    <string name="eeg_fourth_title_rt">右（脳）</string>
+
+    <string name="eeg_fourth_title_f1">F1</string>
+    <string name="eeg_fourth_title_f2">F2</string>
+    <string name="eeg_fourth_title_f3">F3</string>
+    <string name="eeg_fourth_title_f4">F4</string>
+    <string name="eeg_fourth_title_f5">F5</string>
+    <string name="eeg_fourth_title_f6">F6</string>
+    <string name="eeg_fourth_title_f7">F7</string>
+    <string name="eeg_fourth_title_f8">F8</string>
+    <string name="eeg_fourth_title_f9">F9</string>
+    <string name="eeg_fourth_title_f10">F10</string>
+    <string name="eeg_fourth_title_f11">F11</string>
+    <string name="eeg_fourth_title_f12">F12</string>
+    <string name="eeg_fourth_title_f13">F13</string>
+
+    <string name="eeg_fourth_title_t1">T1</string>
+    <string name="eeg_fourth_title_t2">T2</string>
+    <string name="eeg_fourth_title_t3">T3</string>
+    <string name="eeg_fourth_title_t4">T4</string>
+    <string name="eeg_fourth_title_t5">T5</string>
+    <string name="eeg_fourth_title_t6">T6</string>
+    <string name="eeg_fourth_title_t7">T7</string>
+    <string name="eeg_fourth_title_t8">T8</string>
+    <string name="eeg_fourth_title_t9">T9</string>
+    <string name="eeg_fourth_title_t10">T10</string>
+
+    <string name="eeg_fourth_title_p1">P1</string>
+    <string name="eeg_fourth_title_p2">P2</string>
+    <string name="eeg_fourth_title_p3">P3</string>
+    <string name="eeg_fourth_title_p4">P4</string>
+    <string name="eeg_fourth_title_p5">P5</string>
+    <string name="eeg_fourth_title_p6">P6</string>
+
+    <string name="eeg_fourth_title_o1">O1</string>
+    <string name="eeg_fourth_title_o2">O2</string>
+    <string name="eeg_fourth_title_o3">O3</string>
+    <string name="eeg_fourth_title_o4">O4</string>
+
+    <string name="eeg_fourth_contents_title_1">主要機能</string>
+    <string name="eeg_fourth_contents_title_2">例</string>
+    <string name="eeg_fourth_contents_title_3">機能低下時に見られる症状</string>
+
+    <string name="eeg_fourth_frontal_pole">Frontal Pole\n(前頭極)</string>
+    <string name="eeg_fourth_frontal_pole_contents_1">- 行動の計画の策定と結果の予測及びモニタリング。</string>
+    <string name="eeg_fourth_frontal_pole_contents_2">- 直接決定した内容に対する評価。</string>
+    <string name="eeg_fourth_frontal_pole_contents_3">- 集中の維持または転換する機能。</string>
+    <string name="eeg_fourth_frontal_pole_contents_4">- 私たちは毎晩寝る前、今日自分自身が行った行動に対する結果を振り返り、学習します。</string>
+    <string name="eeg_fourth_frontal_pole_contents_5">- 私たちは「この服を買おうかな？」 「ここに行こうかな？」と瞬間瞬間下す決定と関連した意識的な活動を行っています。</string>
+    <string name="eeg_fourth_frontal_pole_contents_6">- 計画の策定、意思決定の困難。</string>
+    <string name="eeg_fourth_frontal_pole_contents_7">- 同じミスを繰り返す傾向の表れ。</string>
+
+    <string name="eeg_fourth_pars_opercularis">Pars Opercularis\n(弁蓋部)</string>
+    <string name="eeg_fourth_pars_orbitalis">Pars Orbitalis\n(眼窩部)</string>
+    <string name="eeg_fourth_pars_triangularis">Pars Triangularis\n(三角部)</string>
+    <string name="eeg_fourth_pars_opercularis_contents_1">- 眼窩部(F3:ParsOrbitalis)は言語の文章構成。</string>
+    <string name="eeg_fourth_pars_opercularis_contents_2">- 三角部(F4:ParsTriangularis)は意図による言語生成。</string>
+    <string name="eeg_fourth_pars_opercularis_contents_3">- 弁蓋部(F2:ParOpercularis)は構成された文章を発声する命令を生成し、運動領域に伝達。</string>
+    <string name="eeg_fourth_pars_opercularis_contents_4">- 私たちは家族間、同僚間との日常会話において相手の言うことを理解し、自分の意見を適切な単語を使って表現します。</string>
+    <string name="eeg_fourth_pars_opercularis_contents_5">- 左側の（ブローカー領域）機能が低下すると、言語表現の困難さが生じる。</string>
+    <string name="eeg_fourth_pars_opercularis_contents_6">- 右側の機能が低下すると、文脈や意図表現の困難さが生じる。</string>
+
+
+    <string name="eeg_fourth_rostral_middle_frontal">Rostral Middle Frontal\n(吻側中前頭回)</string>
+    <string name="eeg_fourth_caudal_middle_frontal">Caudal Middle Frontal\n(尾側中前頭回)</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_1">- 作業記憶、集中力、実行力、感情統制を担う。</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_2">- 左半球はあることに対する計画、判断、注意集中、問題解決、モニタリングを行い、感情的な衝動に対する制御。 逸話記憶を担う。</string>
+<!--    <string name="eeg_fourth_rostral_middle_frontal_contents_3">- 右半球はあることに対する注意集中とともに文脈的、創意的、隠喩的思考、 空間的記憶を担う。</string>-->
+    <string name="eeg_fourth_rostral_middle_frontal_contents_3">- 左半球は作業記憶の中核的役割を担う。</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_4">- 中側頭回は、一生懸命何かに対して努力しようとする際に活性化すると言われています。 特に集中力、実行力、感情の調節などの機能を果たしています。</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_5">- 私たちは春を迎える4月、特定の場所にお花見に行ったことを覚えています（エピソード記憶）。</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_6">- この箱が机の上に置かれていたことを覚えています</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_7">- 集中力と実行機能の低下。</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_8">- 作業記憶力の低下。</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_9">- 左側の機能が低下すると、感情調節及び衝動抑制力が低下する。 逸話記憶の低下。</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_10">- 右側の機能が低下すると、文脈の理解や比喩的思考力が低下する。 空間的記憶の低下。</string>
+
+    <string name="eeg_fourth_superior_frontal">Superior Frontal\n(上前頭回)</string>
+    <string name="eeg_fourth_superior_frontal_contents_1">- 作業記憶に関わる高等認知を担う。</string>
+    <string name="eeg_fourth_superior_frontal_contents_2">- 精巧で複雑な人体の制御をシミュレーションし、計画する役割を果たす。</string>
+<!--    -->
+    <string name="eeg_fourth_superior_frontal_contents_3">- 左半球は作業記憶の中核的役割を担う。</string>
+    <string name="eeg_fourth_superior_frontal_contents_4">- 右半球は空間情報を分析して処理する機能を担う</string>
+
+    <string name="eeg_fourth_superior_frontal_contents_5">- 作業記憶(WorkingMemory)は制限された情報だけを瞬間的に頭の中で保存し、記憶から取り出すために、接近可能な形態になるようにすることを意味しますが、代表的な例として、私たちが電話番号を見て、電話をかける直前まで電話番号を覚えておくことが挙げられます。</string>
+    <string name="eeg_fourth_superior_frontal_contents_6">- 左側の機能が低下すると、作業記憶力が低下する。</string>
+    <string name="eeg_fourth_superior_frontal_contents_7">- 右機の機能が低下すると、空間的処理能力が低下する。</string>
+    <string name="eeg_fourth_superior_frontal_contents_8">- 複雑な動作遂行の困難。</string>
+
+    <string name="eeg_fourth_medial_orbitofrontal">Medial Orbitofrontal\n(内側眼窩前頭皮質)</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_1">- 報酬に関する状況において活性化し、肯定的な意思決定を担う。</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_2">- 自己調節、情緒の調節、社会的情緒における行動の調節などを担う。</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_3">- まったく同じワインを別のワインのように偽装し、高価な値札と安価の値札を付けると、普通の人は高価なワインの方がおいしいと言います。 よりよい品質に対する期待心理が、肯定的な記憶を保存する内側眼窩前頭皮質を活性化させるためです。</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_4">- 報酬に関する行動において鈍感になる。</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_5">- 肯定的な意思決定の困難。</string>
+
+    <string name="eeg_fourth_Lateral_orbitofrontal">Lateral Orbitofrontal\n(外側眼窩前頭皮質)</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_1">- 私たちは他人の物が欲しくても、自分のものではないので持っていきません。これは他人の物を持っていけば処罰を受けると思うように外側眼窩前頭皮質が活性化され、衝動的な行動を統制するためです。</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_2">- 処罰に関する行動において鈍感になる。</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_3">- 否定的な意思決定の統制が困難になる。</string>
+
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_4">- 罰に対する鈍感な行動。</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_5">- 否定的な意思決定の制御が難しい。</string>
+
+    <string name="eeg_fourth_precentral">Precentral\n(中心前回)</string>
+    <string name="eeg_fourth_precentral_contents_1">- 随意運動において、樹立された運動プログラムの手順に従い、実行に移す自発的運動を担う。 一次運動野。</string>
+    <string name="eeg_fourth_precentral_contents_2">- 私たちが外出するために靴を履く前、まず靴下を履くといったように、些細な運動から大きな運動まで順序立てて自発的に動きます。</string>
+    <string name="eeg_fourth_precentral_contents_3">- 損傷部位とは反対側の随意的運動機能が低下。</string>
+
+    <string name="eeg_fourth_paracentral">Paracentral\n(中心傍小葉)</string>
+    <string name="eeg_fourth_paracentral_contents_1">- 中心前回(F10:Precentral)とともに下半身の運動を担う。</string>
+    <string name="eeg_fourth_paracentral_contents_1_1">- 排便、排尿などの機能における随意的調節。</string>
+
+    <string name="eeg_fourth_paracentral_contents_2">- 随意的な動きを計画し、精巧で自然な連続した動きを計画する。</string>
+    <string name="eeg_fourth_paracentral_contents_3">- 漏れそうでもトイレに行くまで随意的に我慢すること。</string>
+    <string name="eeg_fourth_paracentral_contents_4">- 排便、排尿の随意的調節機能のトラブルが発生。</string>
+    <string name="eeg_fourth_paracentral_contents_5">- 下半身の動きづらさ</string>
+
+    <string name="eeg_fourth_rostal_anterior_cingulate">Rostal Anterior Cingulate\n(吻側前帯状皮質)</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_1">- 感情に関する部位。共感、注意・集中、モニタリング、感情の統制が含まれる。</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_2">- 自律神経とも連結しており、ストレスの要因に対する血圧や心拍の反応を調節する。</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_3">- 私たちは相手の悲しい感情や嬉しい感情に共感することができます。</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_4">- 感情の調節が困難。</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_5">- ストレスの調節が困難。</string>
+
+    <string name="eeg_fourth_caudal_anterior_cingulate">Caudal Anterior Cingulate\n(尾側前帯状皮質)</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_1">- 認知機能に関する部位。注意の統制、運動の統制を含む。</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_2">- 不一致な状況においても間違いを感知し、自動的な反射を統制する役割を担う部位。</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_3">- 自律神経とも連結しており、ストレス要因に対する血圧や心拍の反応を調節する。</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_4">- 認知機能訓練中に、単語に関係なく、単語の色だけを見て、その色のボタンを押すテストがあります。 例えば、緑色という単語が赤色で書かれているなら、緑色という単語を無視して赤色のボタンを押さなければなりません。 つまり、不一致の状況で間違いを検出し、自動的な反射を制御する機能を果たします。</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_5">- 注意・集中及び認知機能の低下。</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_6">- ストレスの調節が困難。</string>
+
+    <string name="eeg_fourth_temporal_pole">Temporal Pole\n(側頭極)</string>
+    <string name="eeg_fourth_temporal_pole_contents_1">- 他人の感情や意図を理解するにおいて作動するだけでなく、道徳的行動を考える際に活性化する部位。</string>
+    <string name="eeg_fourth_temporal_pole_contents_2">- 左半球は言語に対する意味処理を担う。</string>
+    <string name="eeg_fourth_temporal_pole_contents_3">- 右半球は聴覚刺激に対する反応を担う。</string>
+    <string name="eeg_fourth_temporal_pole_contents_4">- 左半球は猫という単語を聞いた時に猫が思い浮かぶように、言語に対する意味処理(SementicProcessing)を担い、単語を理解して適切な単語を選択して使えるようにします。</string>
+    <string name="eeg_fourth_temporal_pole_contents_5">- 右半球は身近な人の声は識別できるように、聴覚刺激に対する反応を担います。</string>
+    <string name="eeg_fourth_temporal_pole_contents_6">- 社会的関係の困難</string>
+    <string name="eeg_fourth_temporal_pole_contents_7">- 左側の機能に異常がある場合、言語に対する意味処理が困難。</string>
+    <string name="eeg_fourth_temporal_pole_contents_8">- 左側の機能に異常がある場合、聴覚刺激に対する反応が困難。</string>
+
+    <string name="eeg_fourth_superior_temporal">Superior Temporal\n(上側頭回)</string>
+    <string name="eeg_fourth_superior_temporal_contents_1">- 耳から聞こえる音を知覚し、音声を言語で理解できるように信号処理を担う。</string>
+    <string name="eeg_fourth_superior_temporal_contents_2">- 私たちが日常において話す家族間、同僚間の対話を見てみると、相手の言うことを耳で聞いて理解する過程が円滑に行われていることが分かります。</string>
+    <string name="eeg_fourth_superior_temporal_contents_3">- 耳鳴り（外部の音の刺激がないにもかかわらず、音を感じること）が生じる可能性あり。</string>
+    <string name="eeg_fourth_superior_temporal_contents_4">- 左側の(ウェルニッケ領域)機能が低下すると、言語の理解から不可能で文脈に合った言語駆使が困難。</string>
+    <string name="eeg_fourth_superior_temporal_contents_5">- 右側の機能が低下すると、脈絡や言語の意図を理解することが困難になる。</string>
+
+    <string name="eeg_fourth_middle_temporal">Middle Temporal\n(中側頭回)</string>
+    <string name="eeg_fourth_middle_temporal_contents_1">- 視覚と聴覚を認識し、言語を処理する領域。</string>
+    <string name="eeg_fourth_middle_temporal_contents_2">- 左半球は言語に対する意味処理を担う。</string>
+    <string name="eeg_fourth_middle_temporal_contents_3">- 右半球は言語を聞いて音律を統合する役割を担う。</string>
+    <string name="eeg_fourth_middle_temporal_contents_4">- 左半球は猫という単語を聞いた時に猫が思い浮かぶように、言語に対する意味処理(SementicProcessing)を担い、円滑な対話のために文章と単語を作り出します。</string>
+    <string name="eeg_fourth_middle_temporal_contents_5">- 右半球は詩を読む時にリズムが感じられるように、言語を聞いて音律を統合する役割を担います。</string>
+    <string name="eeg_fourth_middle_temporal_contents_6">- 視覚と聴覚の情報は受け入れるが統合できず、言語の理解が困難。</string>
+    <string name="eeg_fourth_middle_temporal_contents_7">- 左側の機能が低下すると、意味処理が困難になる。</string>
+    <string name="eeg_fourth_middle_temporal_contents_8">- 右側の機能が低下すると、音律を統合することが困難になる。</string>
+
+    <string name="eeg_fourth_inferior_temporal">Inferior Temporal\n(下側頭回)</string>
+    <string name="eeg_fourth_inferior_temporal_contents_1">- 物体、場所、顔、色、字、文字などが表象される視覚情報の高次元処理に関与。</string>
+    <string name="eeg_fourth_inferior_temporal_contents_2">- 左半球は言語に対する意味処理を担う。</string>
+    <string name="eeg_fourth_inferior_temporal_contents_3">- 右半球は瞬間的な情報の保存と引き出しのための作業記憶の核心的役割を担う。</string>
+    <string name="eeg_fourth_inferior_temporal_contents_4">- 左半球は猫という単語を聞いた時に猫が思い浮かぶように、言語に対する意味処理(SementicProcessing)を担い、円滑な対話のために適切な文章と単語を作り出す等の機能を担います。</string>
+    <string name="eeg_fourth_inferior_temporal_contents_5">- 右半球は私たちが電話番号を見て、電話をかける直前まで電話番号を覚えておく等の作業記憶(WorkingMemory)を担います。</string>
+    <string name="eeg_fourth_inferior_temporal_contents_6">- 左側の機能が低下すると、意味処理が困難になる。 物体が何なのか把握することが難しい。</string>
+    <string name="eeg_fourth_inferior_temporal_contents_7">- 右側の機能が低下すると、作業記憶が困難になる。 物体の位置を把握することが難しい。</string>
+
+    <string name="eeg_fourth_transverse_temporal">Transverse Temporal\n(横側頭回)</string>
+    <string name="eeg_fourth_transverse_temporal_contents_1">- 耳に入ってきた聴覚刺激が横側頭回に伝わり、音の大きさや周波数などを分析する。 一次聴覚野</string>
+    <string name="eeg_fourth_transverse_temporal_contents_2">- 散歩中に大きな音がすると自然に反応するように、横側頭回は聴覚的認知を担います。</string>
+    <string name="eeg_fourth_transverse_temporal_contents_3">- 相手の言葉がはっきり聞こえず、意思疎通が難しい。</string>
+    <string name="eeg_fourth_transverse_temporal_contents_4">- 深刻な場合、聴覚損失の可能性あり。</string>
+
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus">Banks of Superior Temporal Sulcus\n(上側頭溝)</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_1">- 全体的な言語機能を反映した領域。</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_2">- 心理論、身振り、顔、声などにも過敏に関与する部位。 他人の感情や意図を把握。</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_3">- 友人が昼食を取りたがっている表情や身振りをしていても、上側頭溝が損傷しているとこれに気付くことができません。</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_4">- 顔や声の認識が困難。</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_5">- 言語機能の低下。</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_6">- 深刻な場合、自閉症の可能性あり。</string>
+
+    <string name="eeg_fourth_fusiform">Fusiform\n(紡錘状回)</string>
+    <string name="eeg_fourth_fusiform_contents_1">- 顔認識は相手の顔に見える特徴を細かく区分してこそ可能なので、同時に相手がどこに注意を払っているのか、どんな感情を持っているのかも一緒に把握できる。</string>
+    <string name="eeg_fourth_fusiform_contents_1_1">*顔のジェスチャーに基づく他者の感情の解析に関与します。</string>
+
+    <string name="eeg_fourth_fusiform_contents_2">- 左半球は相手の顔を見て誰なのか把握する。</string>
+    <string name="eeg_fourth_fusiform_contents_3">- 右半球は相手の感情と内面を把握する。</string>
+    <string name="eeg_fourth_fusiform_contents_4">- 携帯電話に顔を向けるとロックが解除され、携帯電話の機能が使えるように、私たちの脳にも顔認識の専門家である紡錘状回があります。</string>
+    <string name="eeg_fourth_fusiform_contents_5">- 左側の機能が低下すると、相手の顔を見分けにくい。</string>
+    <string name="eeg_fourth_fusiform_contents_6">- 右側の機能が低下すると、相手の感情の状態を把握しにくい。</string>
+
+    <string name="eeg_fourth_entorhinal">Entorhinal\n(嗅内野)</string>
+    <string name="eeg_fourth_entorhinal_contents_1">- エピソード記憶は海馬にある「どこ」という空間的な情報と、嗅内野にある「いつ」という時間的な情報の結合が必須。</string>
+    <string name="eeg_fourth_entorhinal_contents_2">- 嗅内野は記憶の形成と発現に重要な領域であり、多様な認知的ネットワークのハブの役割を担う。</string>
+    <string name="eeg_fourth_entorhinal_contents_3">- 左半球は言語的記憶(VerbalMemory)を担う。</string>
+    <string name="eeg_fourth_entorhinal_contents_4">- 右半球は視覚的記憶(VisualMemory)を担う。</string>
+    <string name="eeg_fourth_entorhinal_contents_5">- 私たちが春が来る4月、花見に行ったという経験はエピソード記憶(EpisodicMemory)に該当します。</string>
+    <string name="eeg_fourth_entorhinal_contents_6">- 逸話記憶困難</string>
+    <string name="eeg_fourth_entorhinal_contents_7">- 左側の機能に異常がある場合、単語と文章で構成された言語に対する記憶が困難。</string>
+    <string name="eeg_fourth_entorhinal_contents_8">- 右側の機能に異常がある場合、空間に対する位置、形、模様などの視覚的記憶が困難。</string>
+
+    <string name="eeg_fourth_parahippocampal">Parahippocampal\n(海馬傍回)</string>
+    <string name="eeg_fourth_parahippocampal_contents_1">- エピソード記憶は海馬にある「どこ」という空間情報に対する記憶の登録および回想が必須。</string>
+    <string name="eeg_fourth_parahippocampal_contents_2">- 左半球は物、人などの非空間的情報を担う。</string>
+    <string name="eeg_fourth_parahippocampal_contents_3">- 右半球は場所、位置、位置関係、方向などの空間的情報を担う。</string>
+    <string name="eeg_fourth_parahippocampal_contents_4">- 職場の同僚と会社の中で会えばすぐに挨拶できますが、会社の外でばったり会ってもすぐには気づきません。 その理由は、職場の同僚が空間情報である職場という場所とともに保存されているからです。</string>
+    <string name="eeg_fourth_parahippocampal_contents_5">- 記憶回想の困難</string>
+    <string name="eeg_fourth_parahippocampal_contents_6">- 左側の機能に異常がある場合、物や人などの非空間的情報に対する記憶が困難。</string>
+    <string name="eeg_fourth_parahippocampal_contents_7">- 右側の機能に異常がある場合、場所、位置、位置関係、方向などの空間情報に対する記憶が困難。</string>
+
+    <string name="eeg_fourth_insula">Insula\n(島皮質)</string>
+    <string name="eeg_fourth_insula_contents_1">- 内部感覚、手と目の協応動作や飲み込む動作或いは胃腸運動の調節に関与している。</string>
+    <string name="eeg_fourth_insula_contents_2">- 味覚、内臓感覚、自律神経調節など生存に関わる多様な恒常性機能に参加する部位。</string>
+    <string name="eeg_fourth_insula_contents_3">- 内部的、外部的に生じる状況を認識し、理解することに関与し、自分自身を認識し、社会的相互作用を可能にする。</string>
+    <string name="eeg_fourth_insula_contents_4">- 感覚器官や伝達された情報により、自分自身の体の状態を知覚します。</string>
+    <string name="eeg_fourth_insula_contents_5">- 私たちは、自分自身が社会で公正に扱われていると考えています。 同僚に送ったメッセージに対して返事が来なかった時に感じる不快感もこれに該当します。</string>
+    <string name="eeg_fourth_insula_contents_6">- 感情の調節の困難。</string>
+    <string name="eeg_fourth_insula_contents_7">- 自律神経系失調症の可能性あり。</string>
+    <string name="eeg_fourth_insula_contents_8">- ほんの少し触れただけでも強い痛みを感じる。</string>
+    <string name="eeg_fourth_insula_contents_9">- 冷たいものや熱いものに触れたときに痛みを感じる。</string>
+
+    <string name="eeg_fourth_postcentral">Postcentral\n(中心後回)</string>
+    <string name="eeg_fourth_postcentral_contents_1">- 身体の全領域から入ってくる体性感覚信号を処理。</string>
+    <string name="eeg_fourth_postcentral_contents_2">- 私たちは熱いカップを触ると瞬間的に手を離し、飛んでくるボールを見ると瞬間的に避ける等、身体の全領域から入ってくる体性感覚を感じることができます。 これは、主要の感覚信号を処理する中心後回が活性化するためです。</string>
+    <string name="eeg_fourth_postcentral_contents_3">- 痛みを認識しにくくなる。</string>
+    <string name="eeg_fourth_postcentral_contents_4">- 立体形状を認識しにくくなる。</string>
+    <string name="eeg_fourth_postcentral_contents_5">- 四肢感覚が鈍感になる。</string>
+
+    <string name="eeg_fourth_superior_parietal">Superior Parietal\n(上頭頂小葉)</string>
+    <string name="eeg_fourth_superior_parietal_contents_1">- 体が今どのような動作をしているかを認識して維持することで、感覚と運動の統合に重要な役割を果たす。</string>
+    <string name="eeg_fourth_superior_parietal_contents_2">- 左半球では指定されたスペース内で文字を書く機能を担う。</string>
+    <string name="eeg_fourth_superior_parietal_contents_3">- 右半球では時空間的な処理を担う。</string>
+    <string name="eeg_fourth_superior_parietal_contents_4">- 左半球ではノートに文字を書くなどの機能を担っています。</string>
+    <string name="eeg_fourth_superior_parietal_contents_5">- 右半球では私たちが車を駐車するために目で見て空間を把握するといった時空間的な処理を担います。</string>
+    <string name="eeg_fourth_superior_parietal_contents_6">- 感覚認識及び運動に移す行動が困難になる。</string>
+    <string name="eeg_fourth_superior_parietal_contents_7">- 左側の機能が低下すると、行に合わせて字を書くのが難しくなる。</string>
+    <string name="eeg_fourth_superior_parietal_contents_8">- 右側の機能が低下すると、空間移動および位置認識が困難になる。</string>
+
+    <string name="eeg_fourth_inferior_parietal">Inferior Parietal\n(下頭頂小葉)</string>
+    <string name="eeg_fourth_inferior_parietal_contents_1">- 感覚情報を受け入れて行動を処理する部位であり、この時に注意力、言語、行動処理を含む様々な認知機能を使用する。</string>
+    <string name="eeg_fourth_inferior_parietal_contents_2">- 左半球は数字や言語関連の文章の生成、読み取りなどを担う。</string>
+    <string name="eeg_fourth_inferior_parietal_contents_3">- 右半球は目で見て空間を把握するといった非言語的機能である時空間的な処理を担う。</string>
+    <string name="eeg_fourth_inferior_parietal_contents_4">- 私たちは運転する時、進むべき方向と標識の方向が一致しない場合、どうするべきかを決めてハンドルを切ります。</string>
+    <string name="eeg_fourth_inferior_parietal_contents_5">- 左半球は数字を処理して文章を読み、頭の中で文章を考え出すなど言語と関連した役割を担います。</string>
+    <string name="eeg_fourth_inferior_parietal_contents_6">- 右半球は目で見て空間を把握するといった時空間的な処理を担います。</string>
+    <string name="eeg_fourth_inferior_parietal_contents_7">- 左側の機能が低下すると、数字や文章を読むのに困難が生じる。</string>
+    <string name="eeg_fourth_inferior_parietal_contents_8">- 右側の機能が低下すると、絵を描いたりおもちゃブロックを組み立てたりするといった全体的に組み立てる課題を遂行するのに困難が生じる(構成失行症)。</string>
+
+    <string name="eeg_fourth_supramarginal">Supramarginal\n(縁上回)</string>
+    <string name="eeg_fourth_supramarginal_contents_1">- 触感を解析し、空間における体の位置を知覚する役割を果たす。</string>
+    <string name="eeg_fourth_supramarginal_contents_2">- 左半球では単語の選択と言語処理に関与する。</string>
+    <string name="eeg_fourth_supramarginal_contents_3">- 右半球では他人の情緒に共感するのに重要な役割を果たす。</string>
+    <string name="eeg_fourth_supramarginal_contents_4">私たちは電気が消えている家に入る時、手で壁を触りながら玄関という空間において自分自身が立っている位置を把握することができます。</string>
+    <string name="eeg_fourth_supramarginal_contents_5">- 空間知覚能力の低下</string>
+    <string name="eeg_fourth_supramarginal_contents_6">- 左側の機能が低下すると、適切な単語を選択しにくくなる。</string>
+    <string name="eeg_fourth_supramarginal_contents_7">- 右側の機能が低下すると、他人の感情を理解しにくくなる。</string>
+
+    <string name="eeg_fourth_precuneus">Precuneus\n(楔前部)</string>
+    <string name="eeg_fourth_precuneus_contents_1">- 自我像、自尊心と関連している。</string>
+    <string name="eeg_fourth_precuneus_contents_2">- 左半球はエピソード記憶を担う。</string>
+    <string name="eeg_fourth_precuneus_contents_3">- 右半球は時空間的な処理を担う。</string>
+    <string name="eeg_fourth_precuneus_contents_4">- 私たちが私たちが車を駐車するために目で見て空間を把握するといった時空間的な処理を担います。</string>
+    <string name="eeg_fourth_precuneus_contents_5">- 私たちが秋夕（旧盆）に特定の場所に墓参りに行ったという経験はエピソード記憶に該当します。</string>
+    <string name="eeg_fourth_precuneus_contents_6">- 自ら「私は背が高い」、「私は自尊心が高い」と自己に対して持つ意識を総称する自意識に関わることもあります。</string>
+    <string name="eeg_fourth_precuneus_contents_7">- 自分自身に対する判断の難しさ</string>
+    <string name="eeg_fourth_precuneus_contents_8">- 左側の機能が低下すると、記憶と環境の情報を統合することが困難になる。</string>
+    <string name="eeg_fourth_precuneus_contents_9">- 右側の機能が低下すると、時空間処理が困難になる。</string>
+
+    <string name="eeg_fourth_posterior_cingulate">Posterior Cingulate\n(後帯状皮質)</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_1">- メタ認知(リラックスした状態で心の中の考えや感情に浸る時は活性化される)。</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_2">- 学習、記憶、報酬およびタスク参加にも関連している部位で、後帯状皮質が活性化するとワーキングメモリの性能が低下する。</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_3">- 左半球は意味処理を担う。</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_4">- 右半球はエピソード記憶処理を担う。</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_5">- 左半球は猫という言語に対する意味処理(SementicProcessing)を担います。</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_6">- 右半球は猫に触れた時のエピソード記憶(EpisodicProcessing)処理を担います。</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_7">- 左側の機能が低下すると、記憶力が低下する。</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_8">- 右側の機能が低下すると、空間知覚能力が低下する。</string>
+
+    <string name="eeg_fourth_lateral_occipital">Lateral Occipital\n(外側後頭溝)</string>
+    <string name="eeg_fourth_lateral_occipital_contents_1">- 物体を認識し、物体の形を思い浮かべるのに関与する部位。</string>
+    <string name="eeg_fourth_lateral_occipital_contents_2">- 私たちは「リンゴ」と聞くと自然に頭の中に浮かぶロゴがあります。</string>
+    <string name="eeg_fourth_lateral_occipital_contents_3">- 視覚的認知の低下</string>
+
+    <string name="eeg_fourth_cuneus">Cuneus\n(楔部)</string>
+    <string name="eeg_fourth_cuneus_contents_1">- 物体の光の強度、視覚的・空間的情報を処理する能力に関連する。</string>
+    <string name="eeg_fourth_cuneus_contents_2">- 視覚的な記憶、空間的な作業記憶も担う。</string>
+    <string name="eeg_fourth_cuneus_contents_3">- 「あそこに置いてあるのがリンゴなんだ」など、目で見てすぐに気づくのは楔部が働いているからです。</string>
+    <string name="eeg_fourth_cuneus_contents_4">- 視覚的認知の低下</string>
+    <string name="eeg_fourth_cuneus_contents_5">- 深刻な損傷時、幻覚が生じる可能性あり。</string>
+
+    <string name="eeg_fourth_pericalcarine">Pericalcarine\n(鳥距裂)</string>
+    <string name="eeg_fourth_pericalcarine_contents_1">- 視覚的な情報を一次的に処理する役割を担う。</string>
+    <string name="eeg_fourth_pericalcarine_contents_2">- 物体が動いているか止まっているか、形、色、質感などを目で見て気づくことができる。</string>
+    <string name="eeg_fourth_pericalcarine_contents_3">- 「緑の車が右の路地に速いスピードで進入しているね」などの物体の動き、形、色などの基礎的な情報が新しい鳥距裂で処理されます。</string>
+    <string name="eeg_fourth_pericalcarine_contents_4">- 視覚的認知の低下</string>
+    <string name="eeg_fourth_pericalcarine_contents_5">- 物体の形態及び動きを認識することが困難になる。</string>
+
+    <string name="eeg_fourth_lingual">Lingual\n(舌状回)</string>
+    <string name="eeg_fourth_lingual_contents_1">- 私たちが使う文字や文章を認識。</string>
+    <string name="eeg_fourth_lingual_contents_2">- 受け入れた時刻情報を既知の情報につなげる役割を担う。 単語の識別と認知に重要な役割を果たす。</string>
+    <string name="eeg_fourth_lingual_contents_3">- 夢を見ることにも関与する領域</string>
+    <string name="eeg_fourth_lingual_contents_4">- 知能水準の発達が正常であれば、文字を読んだり書いたりするのに困難を感じません。</string>
+    <string name="eeg_fourth_lingual_contents_5">- 聞いて話すことには困難はないが、文字を読み取るのが難しい（難読症）。</string>
+    <string name="eeg_fourth_lingual_contents_6">- 視界砂嵐症候群の可能性あり。</string>
+
+
+    <string name="input_delete_client_message">パスワードを入力してください</string>
+    <string name="create_user_info_contents">新しい監督者が登録されました。\n登録したメールアドレスにID/パスワードが送信されます。</string>
+    <string name="create_user_info_error_message">ライセンス番号の上限は、最大50文字です。</string>
+    <string name="delete_user_message">アカウントは正常に削除されました。</string>
+
+    <string name="select_date_error">開始日は終了日より前である必要があります</string>
+    <string name="qna_backpressed_error">このページを離れるとコンテンツは保存されません。続行しますか？</string>
+    <string name="select_search_message">検索条件を選択してください</string>
+
+    <string name="alert_dialog_screen_ratio">iSyncWaveとの互換性を適切に保つために、\n[設定] > [ディスプレイ] > [画面ズーム] > [第2サイズ]の順に操作して、画面サイズを調整してください。</string>
+    <string name="secure_therapy_pw_dialog_message">管理者のパスワードを入力して、NIR-LEDケアを開始してください</string>
+
+    <string name="edf_loading_dialog_1">PPG EDFファイルの生成中</string>
+    <string name="edf_loading_dialog_2">EC EDFファイルの生成中</string>
+    <string name="edf_loading_dialog_3">EO EDFファイルの生成中</string>
+    <string name="edf_loading_dialog_4">データのアップロード中</string>
+    <string name="edf_loading_dialog_5">データのダウンロード中</string>
+
+    <string name="service_title">デバイスや保証に関する詳細なお問い合わせや質問については、弊社ウェブサイトのカスタマーサポートからお問い合わせください。</string>
+
+    <string name="service_phone_title">お問い合わせ</string>
+    <string name="page_qna_title">お問い合わせは、こちらからファイルを送信してください</string>
+
+    <string name="service_phone_title_1">+82-1533-4080</string>
+    <string name="service_phone_title_2">営業時間：午前9時～午後6時（KST）（昼食：正午～午後1時）</string>
+
+    <string name="service_qna_contents">お問い合わせのファイルを、iSyncBrain Webサイトの [コミュニティ] > [回答] > [新規問い合わせ] から送信してください。</string>
+    <string name="service_qna_contents_url">https://www.imedisync.com/supports/customer-support/</string>
+
+    <string name="main_upload_message_fail">アップロードするファイルが選択されていません</string>
+    <string name="main_upload_message_success">アップロードが正常に完了しました</string>
+    <string name="main_upload_title">データのアップロード</string>
+    <string name="main_upload_sub_title">アップロードされていないデータがあります</string>
+    <string name="personal_info_agreement_sign_draw_error">この申請には、個人情報保護法に関する同意を確認するために署名が必要です</string>
+    <string name="therapy_stop_message">治療を中止しますか？</string>
+    <string name="select_all_text">すべての部位を選択</string>
+    <string name="select_cancle_all_text">選択を解除し</string>
+
+
+    <string name="therapy_backpressed_text">NIR-LEDケアを終了しますか？</string>
+    <string name="remaining_time">残り時間</string>
+    <string name="data_upload_title_upload">アップロード</string>
+    <string name="data_upload_title_upload_title">信号接続が弱いため、接続が切断されました。既存のデータを再度アップロードする必要があります。</string>
+    <string name="data_upload_title_uploading">先に選択したデータがまだアップロード中です</string>
+    <string name="data_upload_title_uploading_sucess">アップロードが正常に完了しました</string>
+
+    <string name="therapy_hint_text_select_time"><![CDATA[<font color=\'#3ebcbd\'>In the Custom Mode,</font>]]><![CDATA[<font color=\'#ffffff\'> you can select "<br>"the frequency, NIR-LED Care time and BGM.</font>]]></string>
+    <string name="therapy_hint_text_select_radio">選択すると、優先部位がアクティブになります。</string>
+    <string name="therapy_hint_text_select_all">
+        <![CDATA[<font color=\'#ffffff\'>Click the </font>]]>
+        <![CDATA[<font color=\'#3ebcbd\'>Select all Area </font>]]>
+        <![CDATA[<font color=\'#ffffff\'>option "<br>"if you would like NIR-LED Care for all areas.</font>]]>
+    </string>
+    <string name="therapy_hint_text_select_start">
+        <![CDATA[<font color=\'#ffffff\'>Once set up is complete, "<br>"NIR-LED Care will begin by pressing"<br/>"</font>]]>
+        <![CDATA[<font color=\'#3ebcbd\'>Start. </font>]]>
+    </string>
+
+    <string name="app_authority_popup_select_title">"<b>"Setting > Application Management > iSync-Device"</b>"You can change permission settings</string>
+    <string name="therapy_text_user_select">カスタムモード</string>
+    <string name="therapy_text_user_doctor_doctor">処方モード</string>
+    <string name="therapy_text_1">クライアントに適したモードを選択してください。</string>
+
+    <string name="bgm_title">BGM</string>
+    <string name="bgm_sub_1">BGMオフ</string>
+    <string name="bgm_sub_2">BGMオン</string>
+
+    <string name="therapy_select_bgm">BGMを選択する</string>
+    <string name="therapy_select_time_message">時間を選択してください</string>
+    <string name="alert_agree_end_message">個人情報の利用に関する同意を完了しますか？</string>
+
+    <string name="therapy_backpressed_text_end">NIR-LEDケアを終了しますか？</string>
+
+    <string name="button_department_text">部署/チームの管理</string>
+    <string name="page_add_department_text">新しい部署/チームを追加する</string>
+    <string name="page_add_department_title_text_2">登録されている部署/チームの状態</string>
+    <string name="page_add_department_title_text_delete">消去</string>
+    <string name="page_add_department_title_text_1">部署/チーム</string>
+    <string name="page_add_department_title_hint"><font size="16">所属または学科を入力してください</font></string>
+
+    <string name="page_add_department_title_ex">内容を入力してください。</string>
+    <string name="page_add_department_text_title">部署/チームを追加する</string>
+    <string name="page_add_department_text_input_name">部署/チームの\n名前</string>
+    <string name="page_add_department_confrim">登録</string>
+
+    <string name="create_user_email_title">Eメール（ID）</string>
+    <string name="create_user_email_hint"><font size="16">Please enter your email. (Same as ID)</font></string>
+    <string name="create_email_error_message">無効なメールアドレスです。</string>
+    <string name="create_user_division_title">部門</string>
+    <string name="create_user_position_title">役職</string>
+
+    <string name="create_user_name_title">氏名</string>
+    <string name="confirm_email_double_check">再確認</string>
+    <string name="email_hint_dialog_text">一時的なパスワードが\nメールアドレスに送信されます。</string>
+    <string name="confirm_input_name">名前を入力してください。</string>
+    <string name="dropdown_select_hint">項目を選択してください。</string>
+    <string name="create_phone_error_message">無効な電話番号です。</string>
+    <string name="create_name_error_message">入力が間違っています。</string>
+    <string name="email_hint_double_check_error">メールアドレスを再確認してください。</string>
+    <string name="email_hint_double_check_success">あなたのメールアドレスは利用可能です。</string>
+    <string name="create_phone_hint"><font size="16">Please enter the phone number without "-"</font></string>
+    <string name="setting_user_id_title">ID</string>
+    <string name="setting_user_move_card">編集</string>
+    <string name="patient_card_delete_button">消去</string>
+    <string name="patient_card_delete_text">患者を削除しますか？</string>
+    <string name="department_limit_text">部署名は2～20文字で入力できます。</string>
+    <string name="button_department_text_add"><font size="16">部署/チームの管理</font></string>
+    <string name="create_user_back_pressed">作成中の内容があります。キャンセルして戻りますか？</string>
+    <string name="select_product_title">解析を選択する</string>
+    <string name="select_product_button">選択する</string>
+
+    <string name="payment_enable_model_410101">カード登録後、サービスをご利用いただけます。</string>
+    <string name="payment_enable_model_410102">パッケージ購入後、サービスをご利用いただけます。</string>
+    <string name="payment_enable_model_410103">未払いのため、サービスを利用できません。</string>
+    <string name="payment_enable_model_410103_contents">未払いの記録があります。</string>
+    <string name="payment_enable_model_contents">サービス有効期限</string>
+
+    <string name="enum_eeg">EEG解析</string>
+    <string name="enum_egn">EEG標準</string>
+    <string name="enum_ees">EEGサマリー</string>
+    <string name="enum_pes">公的機関向けのEEGサマリーレポート</string>
+    <string name="enum_phs">公的機関向けのHRVサマリーレポート</string>
+    <string name="enum_3d">EEG3DとROI</string>
+    <string name="enum_n3r">EEG標準3DとROI</string>
+    <string name="enum_aes">高度なサマリー</string>
+    <string name="enum_mci">MCIの予測</string>
+    <string name="enum_hrv">HRV解析</string>
+    <string name="enum_hrs">HRVサマリー</string>
+    <string name="enum_edf">EDF</string>
+
+    <string name="enum_eeg_EEG">EEG解析</string>
+    <string name="enum_egn_EGN">EEG標準</string>
+    <string name="enum_ees_EES">EEGサマリー</string>
+    <string name="enum_3d_3D">EEG3DとROI</string>
+    <string name="enum_n3r_N3R">EEG標準3DとROI</string>
+    <string name="enum_aes_AES">高度なEEGサマリー</string>
+    <string name="enum_mci_MCI">MCIの予測</string>
+    <string name="enum_hrv_HRV">HRV解析</string>
+    <string name="enum_hrs_HRS">HRVサマリー</string>
+    <string name="enum_edf_EDF">EDF</string>
+    <string name="enum_pes_PES">公的機関向けのEEGサマリーレポート</string>
+    <string name="enum_phs_PHS">公的機関向けのHRVサマリーレポート</string>
+
+    <string name="select_product_package_type">PRE</string>
+    <string name="select_product_package_type_count_title">残り使用回数</string>
+    <string name="select_product_package_type_button">続行</string>
+    <string name="select_product_package_type_error">項目が選択されていません。</string>
+    <string name="select_product_package_type_count_error">購入したパッケージの有効期限が切れています。</string>
+    <string name="eeg_result_select_product_title">解析項目</string>
+    <string name="eeg_result_message">※結果紙は分析時点の情報に基づいて分析します。 お客様の個人情報を変更した場合は、iSyncBrainで再分析して結果をご確認ください。</string>
+    <string name="eeg_result_hrv_error_message_alert">測定されたHRVデータを解析できません。再度測定してください。</string>
+
+    <string name="sign_up_institute_name">施設名</string>
+    <string name="sign_up_hospital_name">病院（施設）名</string>
+    <string name="sign_up_personal_user">個人ユーザー</string>
+    <string name="sign_up_required_hospital_name">病院（施設）名は必須です。</string>
+    <string name="sign_up_Owner_name">氏名</string>
+    <string name="sign_up_first_name">名</string>
+    <string name="sign_up_last_name">姓</string>
+    <string name="sign_up_required_first_name">名の値は必須です。</string>
+    <string name="sign_up_required_last_name">姓の値は必須です。</string>
+    <string name="sign_up_hint_email_address">メールアドレス（ID）を入力してください</string>
+    <string name="sign_up_check_email_address">メールアドレスを確認してください。</string>
+    <string name="sign_up_send_verification">確認コードを送信する</string>
+    <string name="sign_up_verification_code">確認コード</string>
+    <string name="sign_up_password">パスワード</string>
+    <string name="sign_up_confirm">パスワードの確認</string>
+    <string name="sign_up_confirm_password">パスワードの確認</string>
+    <string name="sign_up_check_password">パスワードは、特殊文字、数字、アルファベットの3種類をすべて組み合わせた8～30文字にする必要があります。</string>
+    <string name="sign_up_re_enter_password">パスワードを再入力してください。</string>
+    <string name="sign_up_country">国</string>
+    <string name="sign_up_mandatory_country">国の選択は必須です。</string>
+    <string name="sign_up_phone_number">電話番号</string>
+    <string name="sign_up_hint_phone_number">電話番号</string>
+    <string name="sign_up_required_phone_number">電話番号の値は必須です。</string>
+    <string name="sign_up_address">住所</string>
+    <string name="sign_up_required_address">アドレスの値が必要です。</string>
+    <string name="sign_up_industry">業種分類</string>
+    <string name="sign_up_required_industry">業種分類の選択は必須です。</string>
+    <string name="sign_up_required_industry_detail">詳細な業種分類の選択は必須です。</string>
+    <string name="sign_up_industry_detail">詳細な業種分類</string>
+    <string name="sign_up_business_license_number">営業許可番号</string>
+    <string name="sign_up_enter_business_license_number">営業許可番号</string>
+    <string name="sign_up_nursing_institution_number">看護施設番号</string>
+    <string name="sign_up_enter_nursing_institution_number">看護施設番号</string>
+    <string name="sign_up_master_registration">マスター登録</string>
+    <string name="sign_up_registration_description_1">メールアドレスで会員登録が完了しました。\n%s</string>
+    <string name="sign_up_registration_description_2">指定のメールアドレス（ID）とパスワードでログインした後、iSyncWave（ヘルメット）に接続することで、サービスをご利用いただけます。</string>
+
+    <string name="sign_up_privacy_policy_agreement">上記の個人情報の収集と使用に同意します（必須）</string>
+    <string name="sign_up_terms_policy_agreement">利用規約に同意します</string>
+
+
+    <string name="sign_up_send_verification_email_alert_message">確認コードがメールアドレス宛に送信されました</string>
+    <string name="sign_up_privacy_ploicy_agree_alert_message">支払いサイトにアクセスできない場合はご利用いただけません。</string>
+    <string name="sign_up_terms_ploicy_agree_alert_message">利用規約に同意してください。</string>
+    <string name="sign_up_verification_alert_message">確認に失敗しました。確認コードをもう一度ご確認ください</string>
+    <string name="sign_up_verification_expired_message">有効期限が切れています。</string>
+    <string name="sign_up_verification_complete_message">確認が完了しました。</string>
+    <string name="sign_up_title">マスタープロファイル</string>
+    <string name="find_email_title">ID（Eメール）を検索する</string>
+    <string name="warning_null_verification_number">確認コードを入力してください。</string>
+    <string name="alert_sign_up_end_message">「ユーザー情報の入力」ページを終了しますか？</string>
+    <string name="alert_find_email_end_message">「メールアドレス（ID）の検索」ページを終了しますか？</string>
+
+    <string name="measurement_start">測定</string>
+
+    <string name="measurement_recording_time">録画時間</string>
+    <string name="measurement_set_scale">スケール調整</string>
+
+    <string name="check_mode_therapy_start_button">現在は処方モードに設定されています。NIR-LEDケアを開始しますか？</string>
+    <string name="therapy_start_button_not_found_mode">過去の処方記録がありません。\nもう一度確認してください。</string>
+
+    <string name="error_find_email_not_found_user">提供された情報に一致するユーザーは見つかりませんでした。</string>
+    <string name="error_sign_up_email_already_exists">このメールアドレスは既に存在します。</string>
+
+    <string name="eeg_result_eeg_error_message_alert">測定されたEEGデータを解析できません。\nもう一度測定してください。</string>
+    <string name="eeg_result_mci_error_message_alert">測定されたMCIデータを解析できません。\nもう一度測定してください。</string>
+
+    <string name="page_not_fond">次のページが見つかりませんでした。時間をおいて試してください。</string>
+
+    <string name="local_chart_sub_date">記録日</string>
+    <string name="local_chart_sub_analysis">解析項目</string>
+    <string name="isync_edit_result_upload">解析を開始する</string>
+    <string name="low_data_list_property">主題</string>
+    <string name="isync_edit_result_delete">消去</string>
+    <string name="low_data_list_file_name">ファイル名</string>
+    <string name="low_data_list_replay_eeg">EEG再生</string>
+    <string name="low_data_list_replay">再生</string>
+    <string name="pop_up_message_chart_data_delete">ファイルを削除しますか？</string>
+    <string name="pop_up_message_chart_data_upload">ファイルを解析しますか？</string>
+
+    <string name="security_error_room_chart_data_message">外部アクセスにより、保存済みのファイルが破損しました。</string>
+    <string name="search_date_error_message">無効な日付形式です</string>
+    <string name="select_data_error_message">項目を選択してください。</string>
+
+    <string name="measure_file_make_complete_upload_popup">ファイルが保存されました。\n今すぐ解析しますか？\n(後からEEG測定メニューで解析できます)</string>
+    <string name="low_data_user_name">氏名</string>
+    <string name="low_data_chart_number">チャート番号</string>
+    <string name="setting_service_location_ble">Bluetoothを使用するには位置情報が必要です。\n位置情報ボタンがオフになっていますので、位置情報をオンにしてください。</string>
+
+
+    <string name="ble_raw_save_title">EEGデータ</string>
+    <string name="select_width_title">水平</string>
+    <string name="select_height_title">垂直</string>
+
+    <string name="measure_eeg_title">EEG検査</string>
+    <string name="measure_start_info_toast_text">測定の記録</string>
+
+    <string name="stop_measure_toast_message">測定を停止する</string>
+    <string name="start_measure_toast_message">測定開始</string>
+    <string name="stop_measure_start_info_toast_text">記録を停止する</string>
+    <string name="measure_end_title_text">記録を停止して保存しますか？</string>
+    <string name="measure_min_time_fail_text">30秒以上の記録でなければ保存できません。</string>
+
+    <string name="measure_min_time_fail_text_EC">EC記録は30秒以上でなければ保存できません。</string>
+    <string name="measure_min_time_fail_text_EO">EO記録は30秒以上でなければ保存できません。</string>
+    <string name="measure_min_time_fail_text_PPG">PPG記録は30秒以上でなければ保存できません。</string>
+
+    <string name="alert_save_type_override">上書き</string>
+    <string name="alert_save_type_new">新規保存</string>
+    <string name="alert_save_file_name">ファイル名</string>
+    <string name="alert_save_file_name_hint">ファイル名を入力してください。</string>
+    <string name="alert_save_file_name_error_hint">50文字まで</string>
+
+    <string name="alert_save_file_name_error_empty">この名前は許可されません。</string>
+    <string name="alert_save_file_name_error_exist">ファイルはすでに存在します。</string>
+
+    <string name="alert_save_file_name_title">ファイル名：</string>
+
+    <string name="eeg_measure_setting_tab_mode_title">モード</string>
+
+    <string name="eeg_measure_setting_time_title">時間設定</string>
+    <string name="eeg_measure_setting_countup_title">連続測定</string>
+    <string name="eeg_measure_setting_time_countup_title">時間測定</string>
+
+    <string name="eeg_measure_setting_ppg_radio">PPGを表示する</string>
+    <string name="eeg_measure_setting_scale_title">規模</string>
+
+    <string name="change_measure_type_eo">開眼</string>
+    <string name="change_measure_type_ec">閉眼</string>
+
+    <string name="tab_record_type">R\nE\nC\nO\nR\nD\nI\nN\nG\n\nS\nT\nA\nR\nT</string>
+    <string name="tab_close_type">E\nY\nE\n\nC\nL\nO\nS\nE</string>
+    <string name="tab_open_type">E\nY\nE\n\nO\nP\nE\nN</string>
+
+    <string name="not_recording">NOT\nRECORDING</string>
+    <string name="notch_filter">ノッチフィルター</string>
+
+    <string name="width_basic">1 X</string>
+    <string name="impedance_red_dialog">インピーダンスが高いため、赤く表示されます。インピーダンスが高いと測定誤差が生じたり、脳波信号の質が低下したりする可能性があります。インピーダンスチェックを中止して続行しますか？</string>
+
+    <string name="last_measure_date">最終測定</string>
+    <string name="list_chart_num">チャート番号</string>
+
+    <string name="input_name_hint">それを入力してください</string>
+    <string name="measure_exit">保存せずに測定を中止しますか？</string>
+    <string name="change_range_alert">変更を保存しますか？</string>
+    <string name="data_save_dialog_message">データ保存</string>
+
+    <string name="send_email_info_error">%sのEメールが登録されていません。\n登録して続行しますか？</string>
+    <string name="send_email_info">測定結果を%sにEメールで送信しますか？</string>
+    <string name="send_email_info_toast">Eメールが送信されました。</string>
+
+    <string name="dialog_confirm_guide_text">測定を開始する前に、被験者の氏名（「%s」)をもう一度確認してください。</string>
+    <string name="chart_number_input_hint">チャート番号を入力してください。</string>
+    <string name="chart_email_input_hint">メールアドレスを入力してください。</string>
+
+    <string name="isync_create_input_phone_hint"><font size="18">電話番号を入力してください。</font></string>
+    <string name="tab_2">生データ</string>
+
+    <string name="search_country_none">その国はリストに含まれていません</string>
+    <string name="search_hint">検索する</string>
+
+
+    <string name="edit_save">完了する</string>
+    <string name="edit_button">編集</string>
+
+    <string name="edit_delete_message">選択した部位を完全に削除しますか？</string>
+    <string name="edit_save_range_message">編集内容を保存します。</string>
+    <string name="edit_save_select_range_message">選択した部位で新規保存しますか？\n上書きしますか？</string>
+    <string name="edit_save_message">保存が完了しました。\n解析を続行しますか？</string>
+    <string name="edit_post_request">解析</string>
+
+    <string name="eeg_measure_setting_title">設定</string>
+    <string name="eeg_measure_setting_sub_title1">設定の種類</string>
+    <string name="eeg_measure_setting_select1">連続測定</string>
+    <string name="eeg_measure_setting_select2">タイマー測定</string>
+    <string name="eeg_measure_setting_sub_title2">測定項目の選択</string>
+    <string name="eeg_measure_setting_sub_title3">測定中にイベント機能を使用して、EC、EOの状態を変更することができます。</string>
+    <string name="eeg_measure_setting_contents_title1">測定内容</string>
+    <string name="eeg_measure_setting_contents_eo">EEG EOによる測定</string>
+    <string name="eeg_measure_setting_contents_ec">EEG ECによる測定</string>
+    <string name="eeg_measure_setting_contents_title2">セット</string>
+    <string name="eeg_measure_setting_contents_title3">測定時間</string>
+    <string name="eeg_measure_setting_sub_title4">コントローラ</string>
+    <string name="eeg_measure_setting_contents_title4">垂直コントローラ</string>
+    <string name="eeg_measure_setting_contents_title5">水平コントローラ</string>
+
+    <string name="eeg_measure_sub_title">表示を編集</string>
+
+    <string name="eeg_edit_hint_title">部位を選択</string>
+
+    <string name="eeg_edit_hint_contents"><![CDATA[<font color=\'#5FC9C5\'>Touch 1 </font>]]><![CDATA[<font color=\'#444b52\'>and</font>]]>\n<![CDATA[<font color=\'#FF6A6A\'>2</font><font color=\'#444b52\'>of the desired part of the measurement screen graph to select the area.</font>]]></string>
+
+    <string name="eeg_never_see_title">二度と見ないでください。</string>
+
+    <string name="eeg_edit_duplicate_range">すでに選択されています。</string>
+    <string name="eeg_edit_cut_alert_msg">選択した部位を切り取ります。\n続行しますか？</string>
+    <string name="eeg_edit_cut_done">切断</string>
+    <string name="eeg_edit_cut_cancel">キャンセル</string>
+    <string name="eeg_edit_save_alert_msg">編集したデータを保存しました。\n保存方法を選択してください。</string>
+    <string name="eeg_edit_restore_alert_msg">編集したデータが復元されます。\n続行しますか？</string>
+    <string name="eeg_edit_restore_done">復元する</string>
+    <string name="eeg_edit_restore_cancel">キャンセル</string>
+
+    <string name="eeg_edit_data_length_error_few">データは30秒以上でなければ解析できません</string>
+    <string name="eeg_edit_data_length_error_many">4分未満を選択してください。</string>
+
+    <string name="result_menu_analysis">解析結果</string>
+    <string name="result_menu_led_care">NIR-LEDケア</string>
+    <string name="result_menu_measure">測定結果</string>
+
+    <string name="result_item_replay_cleaned_eeg">クリーン済みのEEG</string>
+    <string name="result_item_replay_raw_eeg">生EEG</string>
+
+
+    <string name="eeg_setting_ec_eo_error">ECまたはEOのいずれかを、もう1つ選択してください。</string>
+
+    <string name="eeg_notch_filter_text">ノッチフィルター</string>
+    <string name="eeg_measure_skip_msg">残り時間をスキップして次のモードに進みますか？</string>
+    <string name="eeg_measure_skip_yes">変更</string>
+    <string name="eeg_measure_skip_no">キャンセル</string>
+
+    <string name="select_preview_title"><![CDATA[<font color=\'#4E5D6A\'>Preview selected area </font>]]><![CDATA[<font color=\'#10CFC9\'>to save</font>]]></string>
+    <string name="select_preview_hint">選択した部位のプレビュー。</string>
+    <string name="select_preview_close_button">閉じる</string>
+    <string name="select_preview_close_save">保存</string>
+
+    <string name="delete_preview_title">削除した部位を除いてプレビューする</string>
+    <string name="delete_preview_hint">不要な部位を除いてプレビューする</string>
+
+    <string name="controller_to_be">今後リリース予定</string>
+    <string name="select_height_scale_title">垂直スケール</string>
+    <string name="setting_dialog_title">設定</string>
+    <string name="setting_dialog_measure_type">設定の種類</string>
+    <string name="measure_timestamp_soon">さらに多くの機能が今後リリースされる予定です。</string>
+
+    <string name="event_text_title">イベント</string>
+    <string name="event_more_title">もっと見る</string>
+    <string name="eeg_cut_success">切り取る</string>
+    <string name="eeg_cut_save_success">収集した部位を保存します。\n続行しますか？</string>
+    <string name="eeg_cut_save_preview">プレビュー</string>
+    <string name="file_save_error">もう一度お試しください</string>
+
+    <string name="event_title">測定の状態</string>
+    <string name="event_dialog_contents">さらに多くの機能が今後リリースされる予定です。</string>
+
+    <string name="local_upload_title">サーバーアップロード</string>
+
+    <string name="local_upload_title_status_s">完了する</string>
+
+    <string name="setting_result_eeg_title">解析結果</string>
+    <string name="setting_cleaned_eeg">準備中</string>
+
+    <string name="ic_setting_result_delete">消去</string>
+    <string name="ic_setting_result_upload">アップロード</string>
+    <string name="upload_select_hint">項目を選択してください</string>
+    <string name="im_start_measure_button">開始</string>
+    <string name="eceo_convert_soon">モードはすぐに変換されます。</string>
+
+    <string name="ec_first">閉眼を選択してください</string>
+    <string name="eo_first">開眼を選択してください</string>
+
+    <string name="eeg_eyes_order">ECまたはEOを\n選択してください</string>
+    <string name="eeg_eye_close_first">EEG EC優先</string>
+    <string name="eeg_eye_open_first">EEG EO優先</string>
+
+    <string name="ongoing_led_care_stop">進行中のLEDケアを停止しますか？</string>
+    <string name="ongoing_led_care_end">進行中のNIR-LEDケアを終了して、前の画面に戻りますか？</string>
+
+    <string name="therapy_timer_dialog_text">時間</string>
+    <string name="therapy_fragment_hz_text">周波数</string>
+
+    <string name="therapy_pause_toast">一時停止中に、周波数、時間、処方部位を変更することができます。</string>
+    <string name="therapy_backpress_befor_start">前の画面に戻りますか？</string>
+    <string name="therapy_backpress_complete">LEDケアが完了しました。前の画面に戻りますか？</string>
+
+    <string name="therapy_stop">停止</string>
+    <string name="result_ile">%ile</string>
+    <string name="result_ppg_case_contour_title">%1$sさんの心臓の健康は</string>
+
+
+    <string name="group_setting">"그룹 설정"</string>
+    <string name="isync_eeg_pbm_information_mode_doctor">"처방된 모드로 근적외선-LED 케어를 진행합니다\niSyncWave(을)를 밀착되도록 착용해 주세요."</string>
+
+</resources>

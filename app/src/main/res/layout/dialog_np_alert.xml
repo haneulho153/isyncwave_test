@@ -1,0 +1,83 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/common_white"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/iMeisync_DP_020"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/dialogTitle_textView"
+            android:gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/iMeisync_SP_018"
+            android:textStyle="bold"
+            android:textColor="@color/common_black"
+            android:layout_marginBottom="@dimen/iMeisync_DP_014"/>
+
+        <!-- 메시지, 버튼 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 메시지 영역 -->
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/dialogMessage_textView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/common_black"
+                    android:textSize="@dimen/iMeisync_DP_014"/>
+
+            </ScrollView>
+
+            <!-- 버튼 영역 -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="right"
+                android:layout_marginTop="@dimen/iMeisync_DP_040">
+
+                <TextView
+                    android:id="@+id/dialogNeutral_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:textColor="@color/common_blue"
+                    android:textSize="@dimen/iMeisync_DP_016"
+                    android:layout_marginRight="@dimen/iMeisync_DP_030"
+                    android:visibility="gone"/>
+
+                <TextView
+                    android:id="@+id/dialogNegative_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:textColor="@color/common_blue"
+                    android:textSize="@dimen/iMeisync_DP_016"
+                    android:layout_marginRight="@dimen/iMeisync_DP_030"
+                    android:visibility="gone"/>
+
+                <TextView
+                    android:id="@+id/dialogPositive_button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:textColor="@color/common_blue"
+                    android:textSize="@dimen/iMeisync_DP_016"
+                    android:visibility="gone"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

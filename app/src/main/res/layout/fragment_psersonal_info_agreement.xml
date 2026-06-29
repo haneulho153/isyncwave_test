@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.patientMenu.agreementSignPatientAccount.PersonalAgreementFragment"/>
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/container_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/common_blue"
+        android:fitsSystemWindows="true"
+        android:orientation="vertical">
+
+        <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+            android:id="@+id/titleBar_Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/titleBar_Layout"
+            android:background="@drawable/selector_list_top_white_bg_disable_main"
+            android:orientation="vertical">
+
+                <RelativeLayout
+                    android:id="@+id/persionInfoAgreemnetContent"
+                    android:layout_width="@dimen/iMeisync_DP_1037"
+                    android:layout_height="@dimen/iMeisync_DP_440"
+                    android:layout_marginTop="@dimen/iMeisync_DP_020"
+                    android:orientation="vertical"
+                    android:layout_centerHorizontal="true"
+                    android:background="@color/common_beige">
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/detail_text"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_margin="@dimen/iMeisync_DP_030"-->
+<!--                        android:textColor="@color/scan_list_title_color"-->
+<!--                        android:scrollbars="vertical"-->
+<!--                        android:textSize="@dimen/iMeisync_DP_016"/>-->
+<!--                    <com.github.barteksc.pdfviewer.PDFView-->
+<!--                        android:id="@+id/pdfView"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="match_parent"-->
+<!--                        android:layout_margin="@dimen/iMeisync_DP_010"/>-->
+
+                    <WebView
+                        android:id="@+id/notice_webView"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:focusable="true"
+                        android:focusableInTouchMode="true"
+                        android:padding="@dimen/iMeisync_DP_010"
+                        android:textColor="@color/common_1f1f1f"
+                        android:background="@color/common_beige"
+                        android:textSize="@dimen/iMeisync_DP_014" />
+
+                    <ProgressBar
+                        android:id="@+id/progressBar"
+                        android:layout_centerInParent="true"
+                        android:layout_width="@dimen/iMeisync_DP_100"
+                        android:layout_height="@dimen/iMeisync_DP_100"/>
+
+                </RelativeLayout>
+
+                <RelativeLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_below="@+id/persionInfoAgreemnetContent"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_030">
+
+                    <TextView
+                        android:id="@+id/data_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:layout_centerHorizontal="true"
+                        android:textStyle="bold"
+                        android:text="2021년 03월 31일"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:layout_marginRight="@dimen/iMeisync_DP_060"
+                        android:textColor="@color/tutorial_background"
+                        android:textSize="@dimen/iMeisync_DP_016"/>
+
+                    <TextView
+                        android:id="@+id/name_text"
+                        android:layout_width="@dimen/iMeisync_DP_1037"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:layout_centerHorizontal="true"
+                        android:text="@string/personal_agreement_sign"
+                        android:layout_marginTop="@dimen/iMeisync_DP_040"
+                        android:textColor="@color/tutorial_background"
+                        android:textSize="@dimen/iMeisync_DP_016"/>
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/checkBoxLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_085"
+                    android:layout_below="@+id/persionInfoAgreemnetContent"
+                    android:orientation="horizontal"
+                    android:layout_centerHorizontal="true">
+
+                    <CheckBox
+                        android:id="@+id/login_auto_checkin_checkBox"
+                        android:layout_centerVertical="true"
+                        android:layout_width="@dimen/iMeisync_DP_022"
+                        android:layout_height="@dimen/iMeisync_DP_022"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                        android:background="@drawable/selector_other_tog_check"
+                        android:button="@null" />
+
+                    <TextView
+                        android:id="@+id/login_auto_checkin_text"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                        android:layout_marginTop="@dimen/iMeisync_DP_002"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:lines="1"
+                        android:layout_toRightOf="@+id/login_auto_checkin_checkBox"
+                        android:text="@string/personal_info_agreement_sign"
+                        android:textColor="@color/tutorial_background"
+                        android:textSize="@dimen/iMeisync_DP_016" />
+                </RelativeLayout>
+
+            </RelativeLayout>
+
+    </RelativeLayout>
+</layout>

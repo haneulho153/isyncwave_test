@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.patientMenu.historyPatient.PatientHistoryFragment" />
+    </data>
+
+
+    <RelativeLayout
+        android:id="@+id/container_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/common_blue"
+        android:orientation="vertical">
+
+        <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+            android:id="@+id/titleBar_Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RelativeLayout
+            android:id="@+id/tab_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/iMeisync_DP_056"
+            android:layout_below="@id/titleBar_Layout"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/measure_time_button"
+                android:layout_width="@dimen/iMeisync_DP_214"
+                android:layout_height="@dimen/iMeisync_DP_056"
+                android:background="@drawable/selector_list_top_grey_bg"
+                android:cursorVisible="true"
+                android:onClick="@{fragment::movePatientCardFragment}"
+                android:text="@string/setting_client_information"
+                android:textAlignment="center"
+                android:textAllCaps="false"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_021"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/user_guide_button"
+                android:layout_width="@dimen/iMeisync_DP_214"
+                android:layout_height="@dimen/iMeisync_DP_056"
+                android:layout_marginLeft="@dimen/iMeisync_DP_006"
+                android:layout_toRightOf="@+id/measure_time_button"
+                android:background="@drawable/selector_list_top_white_bg"
+                android:cursorVisible="true"
+                android:text="@string/search_measure_patient_check"
+                android:textAlignment="center"
+                android:textAllCaps="false"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_021"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/tab_layout"
+            android:fillViewport="true">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/common_white">
+
+                <TextView
+                    android:id="@+id/history_eeg_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_030"
+                    android:fontFamily="@font/notobold"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_050"
+                    android:text="@string/patient_card_measure_history_title"
+                    android:textColor="@color/color_message_popup_button"
+                    android:textSize="@dimen/iMeisync_DP_021"
+                    />
+
+                <LinearLayout
+                    android:id="@+id/button_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/history_eeg_title"
+                    android:visibility="gone"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/left_button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/selector_round_button"
+                        android:clickable="true"
+                        android:gravity="center"
+                        android:onClick="@{fragment::startMeasureActivity}"
+                        android:paddingLeft="@dimen/iMeisync_DP_020"
+                        android:paddingTop="@dimen/iMeisync_DP_010"
+                        android:paddingRight="@dimen/iMeisync_DP_020"
+                        android:paddingBottom="@dimen/iMeisync_DP_010"
+                        android:text="@string/edit_patient_card_left_button"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/iMeisync_DP_021"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+
+                    <TextView
+                        android:id="@+id/right_button"
+                        android:layout_width="@dimen/iMeisync_DP_267"
+                        android:layout_height="@dimen/iMeisync_DP_067"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                        android:background="@drawable/selector_round_button"
+                        android:clickable="true"
+                        android:gravity="center"
+                        android:onClick="@{fragment::startPbmActivity}"
+                        android:text="@string/start_therapy_text"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/iMeisync_DP_030"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/eeg_list_item_title"
+                    android:layout_width="1058dp"
+                    android:layout_height="@dimen/iMeisync_DP_053"
+                    android:gravity="center"
+                    android:layout_centerHorizontal="true"
+                    android:layout_below="@+id/button_layout"
+                    android:layout_marginTop="@dimen/iMeisync_DP_015"
+                    android:background="@drawable/selector_center_grey_10_button"
+                    android:weightSum="5"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_weight="2"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_date"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_doctor"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/patient_medical_history_analysis"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_horizontal"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:text="@string/result_item_replay_cleaned_eeg"
+                        android:textColor="@color/setting_main_title_background_color"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </LinearLayout>
+
+
+                <com.imedisync.isyncwave.common.layout.widget.list.EmptyView
+                    android:id="@+id/empty_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/iMeisync_DP_220"
+                    android:layout_below="@+id/eeg_list_item_title" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/eeg_recycler_view"
+                    style="@style/scrollbar_style"
+                    android:layout_width="1058dp"
+                    android:layout_height="@dimen/iMeisync_DP_220"
+                    android:layout_below="@+id/eeg_list_item_title"
+                    android:layout_centerHorizontal="true"
+                    android:overScrollMode="never"
+                    android:scrollbars="vertical" />
+
+                <View
+                    android:id="@+id/recyclerBottomView"
+                    android:layout_width="1058dp"
+                    android:layout_height="@dimen/iMeisync_DP_050"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:layout_marginTop="@dimen/iMeisync_DP_010"
+                    android:layout_alignLeft="@+id/eeg_recycler_view"
+                    android:layout_alignBottom="@+id/eeg_recycler_view"
+                    android:background="@drawable/recyclerview_bottom" />
+
+                <TextView
+                    android:id="@+id/history_therapy_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/eeg_recycler_view"
+                    android:layout_marginTop="@dimen/iMeisync_DP_050"
+                    android:fontFamily="@font/notobold"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_050"
+                    android:text="@string/patient_card_therapy_history_title"
+                    android:textColor="@color/color_message_popup_button"
+                    android:textSize="@dimen/iMeisync_DP_021" />
+
+                <com.imedisync.isyncwave.common.layout.widget.list.EmptyView
+                    android:id="@+id/pbm_empty_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/history_therapy_title" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/therapy_recycler_view"
+                    android:layout_width="1058dp"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/history_therapy_title"
+                    android:layout_centerHorizontal="true"
+                    android:visibility="visible" />
+
+            </RelativeLayout>
+        </androidx.core.widget.NestedScrollView>
+    </RelativeLayout>
+</layout>
+

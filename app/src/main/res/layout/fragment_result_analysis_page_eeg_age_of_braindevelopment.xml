@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tool="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.resultMenu.treatmentAnalysisPage.detail.eeg.ResultEEGAnalysisPage_AgeOfBrainDevelopment" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/container_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:clickable="true"
+        android:onClick="@{fragment::menuBack}"
+        android:splitMotionEvents="false">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="80dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginRight="80dp"
+            android:layout_marginBottom="12dp"
+            >
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                >
+
+                <TextView
+                    android:id="@+id/summary_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/notobold"
+                    android:text="@string/age_of_brain_title"
+                    android:textColor="@color/color_4e5d6a"
+                    android:textSize="@dimen/iMeisync_DP_024"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/textView_eye_open"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/notolight"
+                    android:gravity="top"
+                    android:lineSpacingExtra="2sp"
+                    android:text="@string/result_value_for_Eye_open"
+                    android:textColor="#767676"
+                    android:translationY="-1.06sp"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/layoput_contents"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/summary_title">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="30dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/contents"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:lineHeight="@dimen/iMeisync_DP_027"
+                            android:text="@string/age_of_brain_contents"
+                            android:textColor="#333333"
+                            android:textSize="16dp" />
+                    </LinearLayout>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                <ImageView
+                    android:id="@+id/imageView_ageOfBrain"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginBottom="100dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/layoput_contents" />
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    app:layout_constraintLeft_toLeftOf="@id/imageView_ageOfBrain"
+                    app:layout_constraintRight_toRightOf="@id/imageView_ageOfBrain"
+                    app:layout_constraintTop_toTopOf="@id/imageView_ageOfBrain">
+
+                    <TextView
+                        android:layout_gravity="center"
+                        android:autoSizeTextType="uniform"
+                        android:id="@+id/textView_brain_age_normal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="17dp"
+                        android:layout_marginTop="14dp"
+                        android:layout_marginLeft="7dp"
+                        android:fontFamily="@font/notobold"
+                        android:text="@string/brain_age_normal"
+                        android:textColor="#20A2DC"
+                        />
+
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        >
+
+                        <TextView
+                            android:id="@+id/textView_currentAgeNormal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentBottom="true"
+                            android:fontFamily="@font/notobold"
+                            android:gravity="bottom"
+                            android:minWidth="70dp"
+                            android:textColor="#20A2DC"
+                            android:textSize="52sp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toLeftOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/textView_se"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintLeft_toRightOf="@id/textView_currentAgeNormal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/notobold"
+                            android:text="@string/age_unit"
+                            android:textColor="#20A2DC"
+                            android:gravity="bottom"
+                            android:textSize="20sp"
+                            android:layout_marginBottom="12dp"
+                            />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                    <View
+                        android:layout_marginTop="5dp"
+                        android:layout_width="225dp"
+                        android:layout_height="1dp"
+                        android:background="#E0E0E0" />
+
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        >
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_marginTop="10dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:autoSizeTextType="uniform"
+                                android:layout_width="wrap_content"
+                                android:layout_height="16dp"
+                                android:fontFamily="@font/notomedium"
+                                android:text="@string/current_age"
+                                android:textColor="#727272"
+                                />
+
+                            <TextView
+                                android:autoSizeTextType="uniform"
+                                android:id="@+id/textView_currentAge"
+                                android:layout_width="wrap_content"
+                                android:layout_height="16dp"
+                                android:fontFamily="@font/notomedium"
+                                android:textColor="#727272"
+                                />
+
+                            <TextView
+                                android:autoSizeTextType="uniform"
+                                android:layout_width="wrap_content"
+                                android:layout_height="16dp"
+                                android:fontFamily="@font/notomedium"
+                                android:text="@string/age_unit"
+                                android:textColor="#333333"
+                                />
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+                    </RelativeLayout>
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.core.widget.NestedScrollView>
+
+    </RelativeLayout>
+</layout>

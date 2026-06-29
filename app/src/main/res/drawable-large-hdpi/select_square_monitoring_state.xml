@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_pressed="false">
+        <shape>
+            <solid android:color="@color/color_f0f4f8" />
+            <stroke android:width="@dimen/iMeisync_DP_001" android:color="@color/scan_list_title_color" />
+            <corners android:radius="@dimen/iMeisync_DP_004" />
+        </shape>
+    </item>
+
+    <!-- 클릭했을 때 -->
+<!--    <item android:state_pressed="true">-->
+<!--        <shape>-->
+<!--            <solid android:color="@color/color_005c64" />-->
+<!--            <corners android:radius="@dimen/iMeisync_DP_004" />-->
+<!--        </shape>-->
+<!--    </item>-->
+</selector>

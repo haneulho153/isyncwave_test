@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.settingMenu.SettingMainFragment" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/main_background_color">
+
+        <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+            android:id="@+id/titleBar_Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/titleBar_Layout"
+            android:layout_centerInParent="true"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:id="@+id/layout_01"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/iMeisync_DP_020"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/setting_eeg_time_layout"
+                    android:layout_width="@dimen/iMeisync_DP_280"
+                    android:layout_height="@dimen/iMeisync_DP_280"
+                    android:background="@drawable/selector_setting_eeg_time"
+                    android:clickable="true"
+                    android:onClick="@{fragment::startManagementUser}"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/iMeisync_DP_180"
+                        android:fontFamily="@font/notobold"
+                        android:text="@string/home_tab_user_management_text"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/setting_service_layout"
+                    android:layout_width="@dimen/iMeisync_DP_280"
+                    android:layout_height="@dimen/iMeisync_DP_280"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_030"
+                    android:layout_toRightOf="@+id/setting_eeg_time_layout"
+                    android:background="@drawable/selector_setting_service_request"
+                    android:clickable="true"
+                    android:onClick="@{fragment::startServiceQuestionsListFragment}"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/iMeisync_DP_180"
+                        android:fontFamily="@font/notobold"
+                        android:text="@string/setting_main_service"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/setting_service_app_version_layout"
+                    android:layout_width="@dimen/iMeisync_DP_280"
+                    android:layout_height="@dimen/iMeisync_DP_280"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_030"
+                    android:layout_toRightOf="@+id/setting_service_layout"
+                    android:background="@drawable/selector_setting_version_info"
+                    android:clickable="true"
+                    android:onClick="@{fragment::startShowDeviceVersionFragment}"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/iMeisync_DP_180"
+                        android:fontFamily="@font/notobold"
+                        android:text="@string/setting_main_app_version"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/layout_01"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/iMeisync_DP_015"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/setting_privacy_policy_layout"
+                    android:layout_width="@dimen/iMeisync_DP_280"
+                    android:layout_height="@dimen/iMeisync_DP_280"
+                    android:background="@drawable/selector_setting_service_management"
+                    android:clickable="true"
+                    android:onClick="@{fragment::startShowPrivacyPolicyFragment}"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/iMeisync_DP_180"
+                        android:fontFamily="@font/notobold"
+                        android:text="@string/setting_main_privacy_policy"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_toRightOf="@+id/setting_privacy_policy_layout"
+                    android:id="@+id/setting_service_request_layout"
+                    android:layout_width="@dimen/iMeisync_DP_280"
+                    android:layout_height="@dimen/iMeisync_DP_280"
+                    android:background="@drawable/selector_setting_service_management"
+                    android:clickable="true"
+                    android:onClick="@{fragment::startServiceOfTermsFragment}"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/iMeisync_DP_180"
+                        android:fontFamily="@font/notobold"
+                        android:text="@string/setting_main_terms_of_service"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/setting_service_personal_layout"
+                    android:layout_width="@dimen/iMeisync_DP_280"
+                    android:layout_height="@dimen/iMeisync_DP_280"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_030"
+                    android:layout_toRightOf="@+id/setting_service_request_layout"
+                    android:background="@drawable/selector_setting_isyncwave"
+                    android:clickable="true"
+                    android:onClick="@{fragment::startMeasureTime}"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="@dimen/iMeisync_DP_180"
+                        android:fontFamily="@font/notobold"
+                        android:text="@string/setting_main_isyncwave"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+
+</layout>
+

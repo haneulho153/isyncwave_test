@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@android:color/transparent"
+    android:gravity="center">
+
+    <LinearLayout
+        android:id="@+id/dialog_layout"
+        android:layout_width="228dp"
+        android:layout_height="@dimen/iMeisync_DP_143"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/selector_background_round_white_10"
+        android:gravity="center"
+        android:orientation="vertical">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/iMeisync_DP_030"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_round_top_w">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:fontFamily="@font/notoregular"
+                android:text="@string/measurement_set_scale"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_015"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/buttonScaleClose"
+                android:layout_width="9dp"
+                android:layout_height="9dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/iMeisync_DP_010"
+                android:src="@drawable/icon_close"
+                android:tint="@color/color_4e5d6a" />
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+
+            <NumberPicker
+                android:id="@+id/pickerScale"
+                android:layout_width="@dimen/iMeisync_DP_046"
+                android:layout_centerInParent="true"
+                android:layout_height="@dimen/iMeisync_DP_120"
+                android:descendantFocusability="blocksDescendants"
+                android:theme="@style/AppTheme.EEGPicker" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toEndOf="@+id/pickerScale"
+                android:fontFamily="@font/notoregular"
+                android:layout_marginStart="10dp"
+                android:layout_centerVertical="true"
+                android:textColor="@color/color_4e5d6a"
+                android:text="uV"
+                android:textSize="@dimen/iMeisync_DP_018"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

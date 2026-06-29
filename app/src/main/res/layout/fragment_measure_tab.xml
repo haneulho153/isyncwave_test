@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/productBox"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/iMeisync_DP_024"
+        android:background="#DBE2ED"
+        android:paddingLeft="@dimen/iMeisync_DP_020"
+        android:paddingRight="@dimen/iMeisync_DP_020"
+        android:paddingBottom="@dimen/iMeisync_DP_020">
+
+        <TextView
+            android:id="@+id/modeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_027"
+            android:text="@string/eeg_measure_setting_ppg_radio"
+            android:textColor="#4E5D6A"
+            android:textSize="@dimen/iMeisync_DP_013"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchHRVView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/iMeisync_DP_027"
+            android:layout_weight="1"
+            android:thumb="@drawable/selector_switch_thumb"
+            app:layout_constraintBottom_toBottomOf="@+id/modeTitle"
+            app:layout_constraintLeft_toRightOf="@+id/modeTitle"
+            app:layout_constraintTop_toTopOf="@+id/modeTitle"
+            app:track="@drawable/selector_switch_hrv_track" />
+
+        <View
+            android:id="@+id/line"
+            android:layout_width="@dimen/iMeisync_DP_170"
+            android:layout_height="@dimen/iMeisync_DP_001"
+            android:layout_marginTop="@dimen/iMeisync_DP_018"
+            android:background="#2195ABBE"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/switchHRVView" />
+
+        <TextView
+            android:id="@+id/scaleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_020"
+            android:text="@string/eeg_measure_setting_scale_title"
+            android:textColor="#4E5D6A"
+            android:textFontWeight="700"
+            android:textSize="@dimen/iMeisync_DP_011"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/line"
+
+            />
+
+        <TextView
+            android:id="@+id/widthTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_029"
+            android:text="@string/select_width_title"
+            android:textColor="@color/color_748a9d"
+            android:textSize="@dimen/iMeisync_DP_013"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/scaleText" />
+
+
+
+        <TextView
+            android:id="@+id/widthText"
+            android:layout_width="@dimen/iMeisync_DP_140"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/iMeisync_DP_014"
+            android:background="@drawable/replay_eeg_chart_storage_box"
+            android:gravity="center"
+            android:paddingTop="@dimen/iMeisync_DP_009"
+            android:paddingBottom="@dimen/iMeisync_DP_009"
+            android:text="@string/width_basic"
+            android:textColor="@color/scan_list_address_text_color"
+            app:layout_constraintBottom_toBottomOf="@+id/widthTitle"
+            app:layout_constraintLeft_toRightOf="@+id/widthTitle"
+            app:layout_constraintTop_toTopOf="@+id/widthTitle" />
+
+        <ImageView
+            android:layout_width="@dimen/iMeisync_DP_007"
+            android:layout_height="6.13dp"
+            android:layout_marginRight="@dimen/iMeisync_DP_010"
+            android:background="@drawable/ic_therapy_arrow"
+            app:layout_constraintBottom_toBottomOf="@+id/widthText"
+            app:layout_constraintRight_toRightOf="@+id/widthText"
+            app:layout_constraintTop_toTopOf="@+id/widthText" />
+
+
+        <TextView
+            android:id="@+id/heightTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_029"
+            android:text="@string/select_height_title"
+            android:textColor="@color/color_748a9d"
+            android:textSize="@dimen/iMeisync_DP_013"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/widthTitle" />
+
+        <TextView
+            android:id="@+id/heightText"
+            android:layout_width="@dimen/iMeisync_DP_140"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/iMeisync_DP_014"
+            android:background="@drawable/replay_eeg_chart_storage_box"
+            android:paddingTop="@dimen/iMeisync_DP_009"
+            android:paddingBottom="@dimen/iMeisync_DP_009"
+            android:text="100uv"
+            android:gravity="center"
+            android:textColor="@color/scan_list_address_text_color"
+            app:layout_constraintBottom_toBottomOf="@+id/heightTitle"
+            app:layout_constraintLeft_toRightOf="@+id/heightTitle"
+            app:layout_constraintTop_toTopOf="@+id/heightTitle" />
+
+        <ImageView
+            android:layout_marginRight="@dimen/iMeisync_DP_010"
+            app:layout_constraintRight_toRightOf="@+id/heightText"
+            app:layout_constraintBottom_toBottomOf="@+id/heightText"
+            app:layout_constraintTop_toTopOf="@+id/heightText"
+            android:background="@drawable/ic_therapy_arrow"
+            android:layout_width="@dimen/iMeisync_DP_007"
+            android:layout_height="6.13dp"
+            />
+
+        <View
+            android:id="@+id/line1"
+            android:layout_width="@dimen/iMeisync_DP_170"
+            android:layout_height="@dimen/iMeisync_DP_001"
+            android:layout_marginTop="@dimen/iMeisync_DP_018"
+            android:background="#2195ABBE"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/heightText"
+            app:layout_goneMarginTop="@dimen/iMeisync_DP_025" />
+
+        <TextView
+            android:id="@+id/timestampLayout"
+            android:layout_width="@dimen/iMeisync_DP_170"
+            android:layout_height="41dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/iMeisync_DP_023"
+            android:background="@drawable/selector_eeg_menu_timestamp"
+            android:gravity="center"
+            android:letterSpacing="-0.03"
+            android:orientation="horizontal"
+            android:text="@string/time_stamp_string"
+            android:textColor="@color/white"
+            android:textSize="@dimen/iMeisync_DP_015"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/line1" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

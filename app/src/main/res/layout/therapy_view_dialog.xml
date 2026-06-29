@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tool="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="dialog"
+            type="com.imedisync.isyncwave.view.therapyMenu.therapyDialog.TherapyViewDialog" />
+    </data>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:clipChildren="false">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/selector_popup_view"
+            >
+            <RelativeLayout
+                tool:visibility = "visible"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/layout_moveLeft"
+                app:layout_constraintTop_toTopOf="@id/dialog_layout"
+                app:layout_constraintBottom_toBottomOf="@id/dialog_layout"
+                app:layout_constraintRight_toLeftOf="@id/dialog_layout"
+                android:onClick="@{dialog::onClick}"
+                >
+                <ImageView
+                    android:layout_marginLeft="50dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/baseline_arrow_left_50"
+                    />
+            </RelativeLayout>
+            <RelativeLayout
+                tool:visibility = "visible"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/layout_moveRight"
+                app:layout_constraintTop_toTopOf="@id/dialog_layout"
+                app:layout_constraintBottom_toBottomOf="@id/dialog_layout"
+                app:layout_constraintLeft_toRightOf="@id/dialog_layout"
+                android:onClick="@{dialog::onClick}"
+                >
+                <ImageView
+                    android:layout_marginRight="50dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/baseline_arrow_right_50"
+                    />
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@+id/dialog_layout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                >
+
+                <RelativeLayout
+                    android:id="@+id/title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_030"
+                    android:layout_marginRight="@dimen/iMeisync_DP_030"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_030"
+                    android:layout_marginTop="@dimen/iMeisync_DP_030">
+
+                    <TextView
+                        android:id="@+id/therapySupervisorLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="@string/therapy_supervisor_text"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_018" />
+
+                    <TextView
+                        android:id="@+id/therapySupervisorText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignBaseline="@+id/therapySupervisorLayout"
+                        android:layout_marginTop="@dimen/iMeisync_DP_044"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                        android:layout_toRightOf="@+id/therapySupervisorLayout"
+                        android:fontFamily="@font/notobold"
+                        android:gravity="center"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/last_therapy_date_layout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:layout_below="@+id/therapySupervisorLayout"
+                        android:gravity="center"
+                        android:text="@string/patient_medical_history_date"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_018" />
+
+                    <TextView
+                        android:id="@+id/last_therapy_date_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:layout_below="@+id/therapySupervisorLayout"
+                        android:layout_toRightOf="@+id/last_therapy_date_layout"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                        android:gravity="center"
+                        android:fontFamily="@font/notobold"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:id="@+id/therapyHzLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/therapySupervisorLayout"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:layout_toRightOf="@+id/last_therapy_date_text"
+                        android:gravity="center"
+                        android:text="@string/therapy_hz_text"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_018" />
+
+                    <TextView
+                        android:id="@+id/therapyHzrText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/last_therapy_date_layout"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                        android:layout_alignBaseline="@+id/therapyHzLayout"
+                        android:layout_toRightOf="@+id/therapyHzLayout"
+                        android:fontFamily="@font/notobold"
+                        android:gravity="center"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:id="@+id/therapy_doctor_time_layout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/last_therapy_date_layout"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:gravity="center"
+                        android:text="@string/therapy_doctor_time"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_018" />
+
+                    <TextView
+                        android:id="@+id/therapy_doctor_time_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/last_therapy_date_layout"
+                        android:layout_alignBaseline="@+id/therapy_doctor_time_layout"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                        android:layout_toRightOf="@+id/therapy_doctor_time_layout"
+                        android:fontFamily="@font/notobold"
+                        android:gravity="center"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <TextView
+                        android:id="@+id/therapy_time_layout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/last_therapy_date_layout"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:layout_toRightOf="@+id/therapy_doctor_time_text"
+                        android:gravity="center"
+                        android:text="@string/therapy_client_time"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_018" />
+
+                    <TextView
+                        android:id="@+id/therapy_time_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/last_therapy_date_layout"
+                        android:layout_alignBaseline="@+id/therapy_time_layout"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                        android:layout_toRightOf="@+id/therapy_time_layout"
+                        android:fontFamily="@font/notobold"
+                        android:gravity="center"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+
+                </RelativeLayout>
+
+                <FrameLayout
+                    android:id="@+id/EegLevel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/title"
+                    android:layout_centerHorizontal="true"
+                    android:background="@color/color_f8f9fa"
+                    android:padding="@dimen/iMeisync_DP_020"
+                    android:clipChildren="false"
+                    android:visibility="visible">
+
+                    <ImageView
+                        android:id="@+id/image_impedance_l"
+                        android:layout_width="@dimen/iMeisync_DP_053"
+                        android:layout_height="@dimen/iMeisync_DP_053"
+                        android:layout_gravity="right|center"
+                        android:src="@drawable/ic_impedance_r" />
+
+                    <ImageView
+                        android:id="@+id/image_impedance_r"
+                        android:layout_width="@dimen/iMeisync_DP_053"
+                        android:layout_height="@dimen/iMeisync_DP_053"
+                        android:layout_gravity="left|center"
+                        android:clipChildren="false"
+                        android:src="@drawable/ic_impedance_l" />
+
+                    <ImageView
+                        android:id="@+id/image_impedance_bg"
+                        android:layout_width="@dimen/iMeisync_DP_328"
+                        android:layout_height="@dimen/iMeisync_DP_389"
+                        android:layout_gravity="center_horizontal"
+                        android:clipChildren="false"
+                        android:src="@drawable/ic_impedance_background" />
+
+                    <RelativeLayout
+                        android:id="@+id/therapy_layout"
+                        android:layout_width="@dimen/iMeisync_DP_410"
+                        android:layout_height="@dimen/iMeisync_DP_414"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_048"
+                        android:clipChildren="false"
+                        android:orientation="horizontal">
+
+
+                        <CheckBox
+                            android:id="@+id/channel_01"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_098"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_02"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_159"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:clickable="true"
+                            android:enabled="false"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_03"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_015"
+                            android:layout_marginTop="@dimen/iMeisync_DP_075"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_04"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_070"
+                            android:layout_marginTop="@dimen/iMeisync_DP_090"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_05"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_128"
+                            android:layout_marginTop="@dimen/iMeisync_DP_090"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_06"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_185"
+                            android:layout_marginTop="@dimen/iMeisync_DP_090"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_07"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_240"
+                            android:layout_marginTop="@dimen/iMeisync_DP_075"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_08"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="-12dp"
+                            android:layout_marginTop="@dimen/iMeisync_DP_165"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_09"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_065"
+                            android:layout_marginTop="@dimen/iMeisync_DP_166"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_10"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_130"
+                            android:layout_marginTop="@dimen/iMeisync_DP_165"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_11"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_205"
+                            android:layout_marginTop="@dimen/iMeisync_DP_165"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_12"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_270"
+                            android:layout_marginTop="@dimen/iMeisync_DP_167"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_13"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_003"
+                            android:layout_marginTop="255dp"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_14"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_070"
+                            android:layout_marginTop="240dp"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_15"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_130"
+                            android:layout_marginTop="@dimen/iMeisync_DP_240"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_16"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_188"
+                            android:layout_marginTop="@dimen/iMeisync_DP_240"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_17"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_250"
+                            android:layout_marginTop="@dimen/iMeisync_DP_260"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_18"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_103"
+                            android:layout_marginTop="@dimen/iMeisync_DP_336"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                        <CheckBox
+                            android:id="@+id/channel_19"
+                            android:layout_width="@dimen/iMeisync_DP_056"
+                            android:layout_height="@dimen/iMeisync_DP_056"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_168"
+                            android:layout_marginTop="@dimen/iMeisync_DP_336"
+                            android:background="@drawable/selector_ic_pbm"
+                            android:button="@null"
+                            android:enabled="false"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/iMeisync_DP_025" />
+
+                    </RelativeLayout>
+
+                </FrameLayout>
+
+                <TextView
+                    android:id="@+id/back"
+                    android:layout_width="300dp"
+                    android:layout_height="@dimen/iMeisync_DP_049"
+                    android:layout_below="@+id/EegLevel"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/iMeisync_DP_020"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_020"
+                    android:background="@drawable/selector_popup_view_red_button"
+                    android:gravity="center"
+                    android:onClick="@{dialog::close}"
+                    android:text="@string/therapy_back_button"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/iMeisync_DP_020"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+    </FrameLayout>
+</layout>

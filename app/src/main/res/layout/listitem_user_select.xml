@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="myInfoUserSelectListItem"
+            type="com.imedisync.isyncwave.view.myInfo.myInfoSelectUser.adapter.MyInfoUserSelectAdapter" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/profile_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <RelativeLayout
+                android:layout_marginRight="@dimen/iMeisync_DP_032"
+                android:id="@+id/user_select_list_layout_h"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/iMeisync_DP_250"
+                android:orientation="vertical">
+
+
+                <FrameLayout
+                    android:id="@+id/user_select_list_Layout"
+                    android:layout_marginTop="@dimen/iMeisync_DP_012"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    >
+
+                    <ImageView
+                        android:id="@+id/user_select_list_image"
+                        android:layout_width="@dimen/iMeisync_DP_144"
+                        android:layout_height="@dimen/iMeisync_DP_144"
+                        android:layout_alignParentBottom="true"
+                        android:layout_centerVertical="true"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/tablet_profile_default_img" />
+
+                    <ImageView
+                        android:id="@+id/user_select_list_check_image"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentTop="true"
+                        android:src="@drawable/ic_profile_checkbox"
+                        android:layout_gravity="right"
+                        android:visibility="gone"
+                        />
+
+                </FrameLayout>
+
+                <ImageView
+                    android:layout_marginTop="@dimen/iMeisync_DP_012"
+                    android:id="@+id/profile_empty_ImageView"
+                    android:layout_width="@dimen/iMeisync_DP_144"
+                    android:layout_height="@dimen/iMeisync_DP_144"
+                    android:layout_centerVertical="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/tablet_profile_empty_img"
+                    />
+
+                <TextView
+                    android:id="@+id/user_select_list_name"
+                    android:layout_width="@dimen/iMeisync_DP_144"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/user_select_list_Layout"
+                    android:layout_centerHorizontal="true"
+                    android:gravity="center"
+                    android:layout_marginTop="@dimen/iMeisync_DP_016"
+                    android:ellipsize="end"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/iMeisync_DP_021"
+                    />
+
+
+
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+
+
+</layout>

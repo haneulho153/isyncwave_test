@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape>
+            <solid android:color="@color/login_email_box_grey_color" />
+
+            <corners
+                android:radius="@dimen/iMeisync_DP_010"/>
+        </shape>
+
+    </item>
+</selector>

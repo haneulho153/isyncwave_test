@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.signUp.signUpComplete.SignUpCompleteFragment" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iconComplete"
+            android:layout_width="108dp"
+            android:layout_height="108dp"
+            android:layout_marginTop="@dimen/iMeisync_DP_156"
+            android:src="@drawable/icon_complete"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/textSignUpCompleteDesc1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_022"
+            app:layout_constraintTop_toBottomOf="@+id/iconComplete"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:fontFamily="@font/notobold"
+            android:textSize="35sp"
+            android:textColor="#748b9d"
+            android:letterSpacing="0"
+            android:lineSpacingExtra="-4sp"
+            android:gravity="center_horizontal"
+            android:text="@string/sign_up_master_registration"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/textSignUpCompleteDesc2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_031"
+            app:layout_constraintTop_toBottomOf="@+id/textSignUpCompleteDesc1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:fontFamily="@font/notoblack"
+            android:textSize="22sp"
+            android:textColor="#748b9d"
+            android:letterSpacing="-0.04"
+            android:lineSpacingExtra="12sp"
+            android:gravity="center_horizontal"
+            android:text="@string/sign_up_registration_description_1"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/textSignUpCompleteDesc3"
+            android:layout_width="match_parent"
+            android:layout_marginBottom="@dimen/iMeisync_DP_048"
+            app:layout_constraintBottom_toTopOf="@+id/buttonConfirm"
+            android:background="#fafbfb"
+            android:layout_marginStart="@dimen/iMeisync_DP_034"
+            android:layout_marginEnd="@dimen/iMeisync_DP_034"
+            android:layout_height="@dimen/iMeisync_DP_111">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/iconDeviceConnect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/icon_device_connect"
+                app:layout_constraintEnd_toStartOf="@+id/textSignUpCompleteDesc4"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/textSignUpCompleteDesc4"
+                app:layout_constraintStart_toEndOf="@+id/iconDeviceConnect"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/notobold"
+                android:textSize="18sp"
+                android:textColor="#748b9d"
+                android:letterSpacing="-0.04"
+                android:lineSpacingExtra="8sp"
+                android:gravity="center_horizontal"
+                android:text="@string/sign_up_registration_description_2"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonConfirm"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:background="@color/common_blue"
+            android:fontFamily="@font/notoblack"
+            android:textSize="18sp"
+            android:textColor="#ffffff"
+            android:letterSpacing="-0.03"
+            android:lineSpacingExtra="-12sp"
+            android:text="@string/common_0001"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

@@ -1,0 +1,1560 @@
+<resources>
+    <!-- 그대로 쓸 것 들-->
+    <string name="measure_bad_quality_text">Bad Quality</string>
+    <string name="measure_bad_quality_ppg">PPG</string>
+    <string name="measure_bad_quality_eeg">EEG</string>
+
+    <string name="login_not_register_user">There is no registered account.\nPlease register as new client.</string>
+
+    <string name="ble_not_supported">BLE is not supported</string>
+
+    <string name="scan_connected">Connected</string>
+    <string name="scan_connecting">Connecting...</string>
+    <string name="scan_disconnected">Disconnected</string>
+    <string name="scan_searching_service">Get service...</string>
+    <string name="reconnect_message">The connection with iSyncWave has been lost.\n Do you wish to reconnect?</string>
+    <string name="row_battery_message">The remaining battery is low.\n Please restart after recharging the device.</string>
+    <string name="connection_delay_toast_msg">Connection to "iSyncWave" is delayed.\nCheck the power status of "iSyncWave"</string>
+
+    <string name="unknown_device">Unknown device</string>
+
+    <string name="isync_login_title_uppper">LOG IN</string>
+    <string name="isync_logout_title_uppper">LOGOUT</string>
+
+    <!-- 키 변경 해야 하는 것 들 -->
+    <!-- INoData, no_data -->
+    <string name="i_no_data">No data</string>
+    <!-- IEmail, isync_login_email_text -->
+    <string name="i_email">Email</string>
+    <!-- IPassword, isync_login_password_text -->
+    <string name="i_password">Password</string>
+
+    <!--  아직 안본 곳  -->
+
+    <!-- isyncme login -->
+
+    <string name="isync_login_verify_password_text">Verify Password</string>
+    <string name="i_register">Register</string>
+    <string name="i_id_find">Search ID</string>
+    <string name="i_password_find">Find Password</string>
+    <string name="i_remember_me">Automatic login</string>
+    <string name="isync_login_contect_descriptioin_text">Please contact cs@imedisync.com for login related inssues.</string>
+
+    <string name="i_auth_code_send_success">Your verification code has been sent. Please check your email.</string>
+    <string name="isync_confirm_code_send_fail">We failed to send verification code. Please resubmit your information.</string>
+
+    <string name="i_auth_code_confirm_success">Your verification code has been confirmed.</string>
+    <string name="isync_confirm_code_fail">Veritifcation was unsuccessful. Please check the verification number.</string>
+
+    <!-- isyncme checklist -->
+
+    <!-- isyncme status list -->
+
+    <!-- isyncme main -->
+
+    <string name="select_eeg_chart_button">Measurement Type</string>
+
+
+
+    <!-- isyncme status -->
+    <string name="isync_main_fail">FAIL</string>
+    <string name="isync_token_fail">The application will restart due to expired server token.</string>
+
+
+    <!-- isyncme create account -->
+    <string name="isync_create_account_confirm_code_text">Enter verification code</string>
+    <string name="i_auth_code_send">Request for verification code</string>
+    <string name="isync_create_account_get_re_create_account_text">Resend verification code</string>
+    <string name="i_email_incorrect">Invalid email format</string>
+
+    <string name="i_chart_no_required">Please enter the chart number.</string>
+    <string name="i_tel_required">Enter your phone number.</string>
+    <string name="isync_create_input_country_error">Please enter the country number.</string>
+    <!-- isyncme forgot password -->
+    <string name="isync_forgot_password_title_text">Forgot your password?</string>
+    <string name="i_email_required">Enter Email</string>
+    <string name="i_password_reset">Forgot your password?</string>
+    <string name="isync_forgot_password_input_title_text">Please reset your password</string>
+    <string name="isync_forgot_password_input_description_text">Please enter a new password.</string>
+    <string name="i_password_change_success">Your password change has been saved.</string>
+    <string name="i_password_confirm_failure">Please check your password.</string>
+    <string name="i_password_invalid">The password must contain 8 to 20 characters and include English letters, numbers, and special characters.</string>
+
+    <!-- isyncme tutorial -->
+    <string name="isync_tutorial_start">Start</string>
+
+    <!-- isyncme user add -->
+    <string name="isync_user_add_birthday">Date of Birth</string>
+    <string name="isync_user_add_birthday_error">Please enter your date of birth.</string>
+    <string name="isync_user_add_gender">Sex</string>
+    <string name="isync_user_add_male">Male</string>
+    <string name="isync_user_add_female">Female</string>
+    <string name="isync_user_add_email">email</string>
+    <string name="isync_user_department">Department/team</string>
+
+    <!-- isyncme profile -->
+    <string name="isync_profile_birthday">Date of birth</string>
+
+    <!-- isyncme symptom select -->
+
+    <!-- Ble scan -->
+    <string name="isync_ble_scna_title">Device connection</string>
+
+    <!-- Community Doctor Search -->
+
+    <!-- Impedance items -->
+
+    <string name="isync_impedance_re_measuring">Restart</string>
+    <string name="isync_impedance_measuring">Impedance measurement is in progress</string>
+    <string name="isync_before_eeg_start_info_message">The electrodes are not properly in contact.\n Please readjust the electrodes for a improved measurement.</string>
+
+    <!-- EEG END items -->
+    <string name="isync_eeg_end_info_message">EEG measurement is completed</string>
+    <string name="isync_eeg_end_description_info_message">Please wait for 5-10 minutes while the analysis is in progress.\nThe iMediSync AI brainwave algorithm will analyzes the test results.</string>
+    <string name="isync_eeg_wait_popup_message">Uploading data</string>
+
+    <!-- Setting -->
+    <string name="isync_setting_title_text">Setting</string>
+    <string name="isync_setting_service_request_text">Service Inquiry</string>
+    <string name="isync_setting_service_app_version_text">Application version Information</string>
+    <string name="isync_setting_account_password_find_text">Find Password</string>
+    <string name="isync_setting_account_password_text">Change Password</string>
+    <string name="input_origin_password_message">Please type your previous password.</string>
+
+    <!-- Setting Option EEG-->
+    <string name="isync_option_eeg_repeat_text">Number of Cycles</string>
+    <string name="isync_option_eeg_open_eye_text">Eyes Open</string>
+    <string name="isync_option_eeg_close_eye_text">Eyes Closed</string>
+    <string name="isync_option_eeg_description_text">Basic setting: One cycle = 3 minute and 30 seconds ( Eyes closed ) + 3 minute and 30 seconds ( Eyes open ).\nMeasurement time X Cycles = 7 minutes in total ( Recommended )</string>
+    <string name="isync_option_eeg_save_text">The EEG measurement time has been saved.</string>
+    <string name="isync_option_eeg_error_text">For measurement analysis, please select minimum length of 30 seconds for the measurement.</string>
+    <string name="isync_option_eeg_save_alert_message_text">EEG measurement time is recommended to be 2 minutes and 30 seconds with eyes open and 2 minutes and 30 seconds with eyes closed.</string>
+
+    <!-- My Info EEG Result-->
+    <string name="isync_eeg_pbm_information">NIR-LED Care will continue for %1$d minutes.\nEnsure that the iSyncWave is worn tightly.</string>
+
+
+    <!-- Therapy -->
+    <string name="isync_therapy_title_text">NIR-LED Care</string>
+
+    <!-- Menu items -->
+    <string name="menu_scan_stop">Stop</string>
+    <string name="menu_graph_start">START</string>
+
+
+    <!-- Bluetooth -->
+
+    <!-- Adv -->
+
+    <!-- Connection -->
+
+    <!-- Battery Service -->
+
+    <!-- Hear Rate Service -->
+
+    <!-- Health Thermometer Service -->
+
+    <!-- Health Impedance Service -->
+    <string name="upload_file_error_dialog_msg">The file does not exist. Please perform the measurement again.</string>
+
+
+    <string name="common_0001">Confirm</string>
+    <string name="common_0002">cancel</string>
+    <string name="common_0003">error</string>
+    <string name="common_0004">Completed</string>
+    <string name="common_0005">Edit</string>
+    <string name="common_0006">Save</string>
+    <string name="common_0007">End</string>
+    <string name="common_0008">Notice</string>
+    <string name="common_0010">Guidance</string>
+    <string name="common_0011">Yes</string>
+    <string name="common_0012">No</string>
+    <string name="common_0013">Press the \'back\' button again to finish.</string>
+    <string name="common_0014">REGISTER</string>
+    <string name="common_0015">EXIT</string>
+    <string name="common_0017">Delete</string>
+    <string name="common_0018">Connect</string>
+    <string name="common_0019">Edit</string>
+    <string name="common_setting">Setting</string>
+
+    <!--앱 접근 권한 정보 안내-->
+    <string name="personal_agreement_sign">Name :     %s   (Signature)</string>
+    <string name="app_authority_popup_0001">App Permission Information Guide</string>
+    <string name="app_authority_popup_0002">iSyncWave uses the following permissions.</string>
+    <string name="app_authority_popup_0003">*If your smartphone is lower than Android OS 9.0, required permission rights can be applied without checking individual items. To properly set access rights upgrade the OS to 9.0 or higher and reinstal the app.</string>
+
+    <string name="app_authority_popup_0004">Required Access Rights</string>
+    <string name="app_authority_popup_0005">Required access permission is required for normal service use.</string>
+    <string name="app_authority_popup_0006">Optional Access Rights</string>
+
+    <string name="app_authority_popup_file_01">Device Photo, media, and file access rights</string>
+    <string name="app_authority_popup_file_02">When creating content, access is required to use photos, media and files on the device.</string>
+
+    <string name="app_authority_popup_play_01">Allow iSyncWave to take photos and videos</string>
+    <string name="app_authority_popup_play_02">When creating content, access is required to take photos and videos directly using the device.</string>
+
+    <string name="app_authority_popup_mic_01">Allow iSyncWave to record audio</string>
+    <string name="app_authority_popup_mic_02">When creating content, access is required to record audio directly with video recording.</string>
+
+    <string name="app_authority_popup_location_01">Allow iSyncWave to access device"'"s location</string>
+    <string name="app_authority_popup_location_02">Access is required to for security purposes.</string>
+
+    <string name="app_authority_popup_address_01">Allow iSyncWave to access address book</string>
+    <string name="app_authority_popup_address_02">Access is required to be able to make calls using the app.</string>
+
+    <string name="app_authority_popup_phone_01">Allow iSyncWave to access phone</string>
+    <string name="app_authority_popup_phone_02">Access is required to check phone status and call contacts when using the app.</string>
+
+    <string name="app_authority_popup_bluetooth_01">Allow iSyncWave to access bluetooth</string>
+    <string name="app_authority_popup_bluetooth_02">Access is required to connect iSyncWave devices using bluetooth.</string>
+
+    <string name="splash_0003">Please update the application to continue using the service.</string>
+    <string name="splash_0004">Setting for required access rights</string>
+    <string name="splash_0005">iSyncWave cannot operate in your device due to denied access. In [Settings> Application Management> iSyncWave], change the permission setting to Allow all.</string>
+    <string name="splash_0006">Exit the app</string>
+
+
+    <string name="alert_eeg_end_message">Do you want to finish the EEG measurement?</string>
+    <string name="alert_pbm_end_message">Would you like to quit NIR-LED Care?</string>
+    <string name="alert_impedance_end_message">Do you want to finish the impedance measurement?</string>
+
+
+    <string name="bluetooth_device_connect">Bluetooth</string>
+    <string name="bluetooth_device_connect_for_pbm">Connect Bluetooth for pbm</string>
+    <string name="bluetooth_device_connect_for_eeg">Connect Bluetooth for eeg</string>
+    <string name="bluetooth_device_not_enabled_toast">Please check the Bluetooth status</string>
+
+    <string name="setting_app_version">Current Version</string>
+
+    <string name="user_select_title_text">Choose User</string>
+    <string name="setting_version_update_text">Update</string>
+    <string name="setting_version_update_current_text">Current Version</string>
+    <string name="setting_version_update_update_text">Update Version</string>
+    <string name="i_copyright">© 2020. iMedisync Inc. All rights reserved.</string>
+
+    <string name="network_not_connect">Please check the network connection.</string>
+
+    <string name="new_patient_account_title">New Client</string>
+    <string name="personal_info_agreement_title">Consent for the Use of Personal Information</string>
+    <string name="personal_info_agreement_sign">I agree to the collection and use of personal information above (required).</string>
+    <string name="personal_info_agreement_sign_draw">Personal information consent signature</string>
+    <string name="personal_info_agreement_resign">Re-sign</string>
+    <string name="personal_info_agreement_sign_done">Completed</string>
+
+    <string name="patient_search_title">Search client</string>
+    <string name="impedance_check_title">Preparing for Measurement</string>
+
+    <string name="start_therapy_text">Start Treatment</string>
+
+    <string name="eeg_measuer_start">Start</string>
+    <string name="eeg_measuer_restart">Restart</string>
+    <string name="eeg_measuer_pause">Pause</string>
+
+    <string name="device_setting_serial_number">Registered Device Serial Number</string>
+    <string name="device_setting_no_serial_number">iSyncWave has not been registered yet.</string>
+    <string name="device_setting_enter_serial_number">Please enter the serial number of iSyncWave.</string>
+
+    <string name="setting_result_list_title">Results Management</string>
+    <string name="home_tab_main_text">Main Page</string>
+
+    <string name="home_tab_user_management_text">User management</string>
+    <string name="home_tab_patient_managemnet_text">Client Profile</string>
+    <string name="home_tab_result_managemnet_text">Manage Result</string>
+
+    <string name="home_tab_setting_text">Setting</string>
+
+    <string name="eeg_change_scale_text">Scale Adjustment</string>
+    <string name="eeg_scale_ref_text">Measurement Reference(Ref)</string>
+
+    <string name="patient_medical_history_date">Date</string>
+    <string name="patient_medical_history_checker">Measurer</string>
+    <string name="patient_medical_history_doctor">Doctor</string>
+    <string name="patient_medical_history_divide">Classification</string>
+    <string name="patient_medical_history_analysis">Results</string>
+    <string name="patient_medical_history_analysis_result">Simple</string>
+    <string name="patient_medical_history_date_eeg_monitoring">EEG Monitoring</string>
+    <string name="patient_medical_history_digital_therapy">Digital Treatment part</string>
+    <string name="patient_medical_history_digital_therapy_see">See</string>
+
+    <string name="patient_medical_history_digital_title">%1$s Medical History Review </string>
+    <string name="patient_card_title">Client Card</string>
+
+    <string name="edit_patient_card_title">Detailed client information</string>
+    <string name="edit_patient_card_left_button">Start</string>
+
+    <string name="therapy_back_button">Close</string>
+
+
+    <string name="setting_result_list_today">Day</string>
+    <string name="setting_result_list_week">1 week</string>
+    <string name="setting_result_list_month">1 month</string>
+    <string name="setting_result_list_three_month">3 Months</string>
+    <string name="setting_result_list_search">Search</string>
+    <string name="setting_result_list_information">A total of %1$d people were searched.</string>
+    <string name="setting_result_list_count_information">A total of %1$d were searched.</string>
+
+
+    <string name="setting_result_indicator_after">Next</string>
+
+    <string name="create_patient_account_chart_num">Chart No.</string>
+    <string name="create_patient_account_name">Name</string>
+    <string name="create_patient_account_last_name">Last</string>
+    <string name="create_patient_account_first_name">First</string>
+    <string name="create_patient_account_birthday">Date of Birth</string>
+    <string name="create_patient_account_sex">Sex</string>
+
+    <string name="create_patient_account_man">M</string>
+    <string name="create_patient_account_woman">F</string>
+
+    <string name="create_patient_account_phone_num">Phone</string>
+    <string name="create_patient_account_hand_shape">Handedness</string>
+
+    <string name="create_patient_account_hand_right">Right</string>
+    <string name="create_patient_account_hand_left">Left</string>
+    <string name="create_patient_account_hand_both">Both</string>
+
+    <string name="add_user_title">User Registration</string>
+    <string name="edit_user_title">User Modification</string>
+    <string name="edit_user_left_button">Delete User</string>
+    <string name="edit_user_right_button">Completed</string>
+    <string name="add_user_button">Registration Completed</string>
+
+    <string name="main_info_eeg_text">EEG Measurement</string>
+    <string name="main_info_therapy_text">NIR-LED Care</string>
+    <string name="logout_text">Would you like to log out from your current account?</string>
+
+    <string name="search_patient_search_text">Search by condition</string>
+    <string name="dialog_title_token_access">Authentification Number Expired</string>
+    <string name="move_eeg_chart_button">Go to Chart</string>
+
+    <string name="select_ec_eeg_chart">EEG EC</string>
+    <string name="select_eo_eeg_chart">EEG EO</string>
+    <string name="select_ppg_eeg_chart">HRV</string>
+
+    <string name="service_questions_fragment_title_hint">Please enter the title</string>
+    <string name="service_questions_fragment_contents_hint">Contents</string>
+
+    <string name="service_questions_fragment_view_list">List</string>
+    <string name="service_questions_fragment_view_delete_title">Are you sure you want to delete your inquiry?</string>
+
+    <string name="main_new_patient_button">New</string>
+    <string name="main_again_patient_button">Revisitation</string>
+
+    <string name="therapy_ai_text">AI\nRecommendation</string>
+    <string name="therapy_doctor_text">Manual LED therapy selection</string>
+    <string name="edit_patient_save_button">Save</string>
+
+    <string name="find_password_info">ID is the hospital email address that was given at the time of the contract. Please check that you have entered the correct email address.</string>
+    <string name="find_password__email_title">Email(ID)</string>
+    <string name="find_password_verification_code">Verification Number</string>
+    <string name="find_password_get_code">Send Authentication Number</string>
+    <string name="find_password_call_code">Call verification Number</string>
+    <string name="find_password_confirm_code">Confirm Verification Code</string>
+    <string name="input_password_confirm_code_hint">Enter the verification code</string>
+    <string name="input_new_password_hint">8 or more alphanumeric characters, special characters</string>
+    <string name="warning_email_format">Please check your email address.</string>
+    <string name="warning_not_match_number">Please re-check the verification code.</string>
+
+    <string name="input_new_password_retry">Re-send</string>
+    <string name="input_new_password_new_confirm">New Password Confirmation</string>
+    <string name="input_new_password_message">Enter New Password</string>
+    <string name="input_create_user_error_1">Your password must include eight alpha-numeric and one special characters</string>
+
+    <string name="input_new_password_confirm_input_new_password_hint_1">Please enter your password with at least 8 characters</string>
+    <string name="input_new_password_confirm_input_new_password_hint_4">Passwords do not match.</string>
+    <string name="input_new_password_confirm_input_new_password_hint_5">Passwords match.</string>
+    <string name="input_new_password_confirm_input_new_password_hint_6">Input timed out. Please try again.</string>
+    <string name="input_new_password_message_email_error">Please check your email address again.</string>
+
+    <string name="dialog_secure_password_title">Change Security Password </string>
+    <string name="login_error_title">Login</string>
+    <string name="select_user_limit_error_title">Up to 10 user can be registered.</string>
+    <string name="setting_result_title_no">No.</string>
+    <string name="service_question_select_hint">Please select</string>
+    <string name="service_question_select_confirm">Submit Inquiry</string>
+
+    <string name="impedance_check_title_text">Impedance check is in progress. Please follow the supervisor\'s instruction.\n The vibration function automatically adjusts the electrodes position upon activation.</string>
+    <string name="impedance_check_title_text_n110">Impedance check is in progress.\nPlease follow the supervisor\'s instruction.</string>
+
+    <string name="isync_wave_upgrade_sub_title">iSyncWave Version Upgrade</string>
+    <string name="isync_wave_upgrade_percent">Upgrade Progress</string>
+    <string name="fragment_patient_medical_history_radio_all">All</string>
+    <string name="replay_eeg_signal_sub_title">EEG Results</string>
+
+    <string name="create_patient_not_hand">Not clear</string>
+    <string name="create_user_password_hint">4 digits</string>
+
+    <string name="item_list_patient_search_last_check_therapy_title">Recent Care</string>
+    <string name="measure_title">Measurement</string>
+    <string name="threapy_title">NIR-LED Care</string>
+
+    <string name="patient_info_save_message">Client information has been updated.</string>
+
+    <string name="delete_user_dialog_content">Do you wish to delete %1$s account?\n The result from this account could only be accessed by the Administrator account after the deletion</string>
+    <string name="delete_user_dialog_content_success">Item has been successfully deleted.</string>
+
+    <string name="empty_list_title">No registered list can be found.</string>
+    <string name="result_disease_code">Disease code</string>
+
+    <string name="result_detail_text_title">%d. Brain Activity Analysis</string>
+    <string name="result_detail_text_sub_title">&#160; Brain source image</string>
+    <string name="result_detail_second_text_sub_title">&#160; Mapping Brain Area to Functions</string>
+
+    <string name="result_detail_info_text">Through cutting-edge Brain Engineering technologies, mapping between EEG signals and the source Cerebral cortex locations has been performed. Brainwaves are the electrical signals caused by electrical activities of neurons. Measurement of brainwaves is a powerful tool to evaluate brain functions and their anomaly rather than to evaluate structural damages in Brain. Specifically, it is difficult to detect neurotransmitter deficiency or early stages of neuro-degenerative diseases by imaging methods such as MRI whereas 3D brainwave analysis can provide significantly useful data and information about the neurological conditions mentioned above.</string>
+    <string name="result_detail_info_text_normal">Advances in computer analysis of EEG(brainwave) signals allow precise mapping of functional performance on the cerebral cortex.\n3D brainwave analysis highlights the functional, rather than the structural, status of key brain areas, offering special insights into cortical dysfunction or compensatory activity.\n\nThis brain map highlights areas where the balance between slow (theta, 4\-8Hz) waves and fast (beta, 15\-20Hz) waves differs from that expected based on age and sex-matched normal healthy population. Red indicates lower\-than\-expected levels of function while blue indicates higher\-than\-expected levels.</string>
+
+    <string name="result_detail_analysis_text_title">%1$s. Findings on brain aging EEG analysis </string>
+    <string name="result_detail_analysis_text_subinfo_01">Standardized Brain Function Score %1$s</string>
+    <string name="result_detail_analysis_text_subinfo_02">The calculated Z score reflects standardized deviation from the age/sex matched norm.</string>
+
+    <string name="result_detail_analysis_score_high">higher</string>
+    <string name="result_detail_analysis_score_normal">average</string>
+    <string name="result_detail_analysis_score_bad">lower</string>
+
+    <string name="result_detail_analysis_score">The score of %1$s on this EEG analysis indicates %2$s brainwave patterns when compared to average healthy people in of the same sex in your age range.</string>
+
+    <string name="result_detail_analysis_score_high_s">higher</string>
+    <string name="result_detail_analysis_score_normal_s">average</string>
+    <string name="result_detail_analysis_score_bad_s">lower</string>
+
+    <string name="result_detail_analysis_define_text">Understanding 3D brainwave analysis</string>
+
+    <string name="result_detail_brain_point_mean_text">Analyzing Brain Function by Hemisphere</string>
+    <string name="result_detail_brain_reason_text">2) The causes of relatively greater theta wave power</string>
+
+    <string name="result_detail_brain_point_mean_detail_text">Each lobal function score is calculated by theta to beta ratio and standardized comparing to same age/sex normative reference DB. Taking 50 as the average, scores below 50 indicate relatively lower functioning, while scores above 50 indicate relatively higher functioning.\n\nSuppressed score could be caused by drowsiness, dopamine deficiency, concussion, neurodegeneration (e.g., Alzheimer\'s or Parkinson\'s disease), infarction or ischemic injury.</string>
+    <string name="result_detail_brain_reason_detail_text">1. A deficiency of neurotransmitter such as dopamine.\n2. Brain injury caused by concussion or Whiplash injury.\n3. Incubation or progression of neurodegenerative diseases such as Alzheimer\’s or Parkinson’s disease.\n4. Ischemic injury caused by stroke.</string>
+
+    <string name="result_detail_third_title_brain">Brain Lobe</string>
+
+    <string name="result_detail_third_title_function">Functions</string>
+    <string name="result_detail_third_title_left_brain">Left</string>
+    <string name="result_detail_third_title_right_brain">Right</string>
+
+    <string name="result_detail_third_title_brain_frontal_lobe">Frontal</string>
+    <string name="result_detail_third_title_function_temporia_lobe">Temporal</string>
+    <string name="result_detail_third_title_parietal_lobe">Parietal</string>
+    <string name="result_detail_third_title_occipital_lobe">Occipital</string>
+
+    <string name="result_detail_third_title_brain_frontal_lobe_english">Frontal Lobe</string>
+    <string name="result_detail_third_title_function_temporia_lobe_english">Temporal Lobe</string>
+    <string name="result_detail_third_title_parietal_lobe_english">Parietal Lobe</string>
+    <string name="result_detail_third_title_occipital_lobe_english">Occipital Lobe</string>
+
+    <string name="result_detail_third_title_brain_ex">Voluntary movement, expressive language, High level executive function</string>
+    <string name="result_detail_third_title_function_ex">Auditory processing, memory encoding</string>
+    <string name="result_detail_third_title_parietal_ex">Sensory processing, integration. Learning</string>
+    <string name="result_detail_third_title_occipital_ex">Visual perception</string>
+
+    <string name="result_detail_second_row_02">Underactive</string>
+    <string name="result_detail_second_high_02">Active</string>
+    <string name="result_detail_second_balance_02">Overactive</string>
+
+    <string name="server_error">Server maintenance is in progress</string>
+
+    <string name="create_patient_year">YYYY</string>
+    <string name="create_patient_month">MM</string>
+    <string name="create_patient_day">DD</string>
+
+    <string name="measure_guide_fragment">User\'s measurement guide</string>
+    <string name="result_setting_chart_text">EEG Replay</string>
+
+    <string name="result_patient_account_hand_right">Right-handed</string>
+    <string name="result_patient_account_hand_left">Left-handed</string>
+    <string name="result_patient_account_hand_both">Ambidextrous</string>
+
+    <string name="setting_main_user">User Setting</string>
+    <string name="setting_main_language">Language</string>
+    <string name="setting_main_time">Measurement time</string>
+    <string name="setting_main_service">Service Inquiry</string>
+    <string name="setting_main_app_version">App version</string>
+
+    <string name="setting_main_terms_of_service">Terms of Service</string>
+    <string name="setting_main_terms_of_service_title">Terms of Service</string>
+    <string name="setting_main_privacy_policy">Privacy policy</string>
+    <string name="setting_main_privacy_policy_title">Privacy policy</string>
+
+    <string name="setting_main_guide">Operation guide</string>
+    <string name="setting_main_license">Register device</string>
+    <string name="error_file_not_found">The file could not be found.</string>
+    <string name="setting_main_isyncwave">iSyncWave Setting</string>
+    <string name="setting_main_my_point">My Point</string>
+    <string name="setting_main_isyncwave_update">iSyncWave update</string>
+
+    <string name="result_patient_name">%1$s \'s</string>
+    <string name="result_patient_result_score">EEG analysis result</string>
+    <string name="result_patient_birthday_age">%1$s</string>
+
+    <string name="result_patient_chart_description">* Scores are standardized. The bottom 16%ile of normal values are equivalent to 1 standard deviations below the average.</string>
+
+    <string name="result_setting_second_30">30sec</string>
+    <string name="result_setting_second_60">60sec</string>
+    <string name="result_setting_second_90">90sec</string>
+    <string name="result_setting_second_120">120sec</string>
+    <string name="result_setting_second_150">150sec</string>
+
+    <string name="isync_userlist_select_all">Display All</string>
+    <string name="isync_userlist_select_name">Name</string>
+    <string name="isync_userlist_select_departure">Department</string>
+    <string name="isync_userlist_select_id">ID</string>
+
+
+    <string name="isync_edit_user_success">user information has been edited</string>
+    <string name="isync_edit_user_title">User information</string>
+    <string name="isync_edit_result_state">Analysis</string>
+
+    <string name="isync_edit_result_state_success">SUCCESS</string>
+    <string name="isync_edit_result_state_progress">PROGRESS</string>
+    <string name="isync_edit_result_state_ready">READY</string>
+    <string name="isync_edit_result_state_fail">FAIL</string>
+
+    <string name="isync_impedance_motor">Vibration</string>
+
+    <string name="scan_error_already_connect_bluetooth_classic_title">WARNING</string>
+    <string name="scan_error_already_connect_bluetooth_classic_description">To use BLE (Bluetooth Low Energy), the Bluetooth Classic connection history must be deleted.\nGo to the tablet\'s [Settings > General management > Reset > Reset network settings] screen and initialize Bluetooth settings and then run iSyncWave again.</string>
+
+    <string name="login_error_contents">failed token</string>
+    <string name="create_service_type_select">please select your request type</string>
+    <string name="create_service_confirm">your inquiry has been submitted</string>
+    <string name="create_service_status_wait">waiting for submission</string>
+    <string name="create_service_confirm_complete">your inquiry has been answered</string>
+    <string name="create_service_update_complete">Submit Inquiry</string>
+
+    <string name="create_patient_auto_chartnumber_maker">Generate automatic chart number</string>
+    <string name="select_patient_type_title">Select client</string>
+
+    <string name="setting_change_lanuage_title">Do you want to go to the language settings page?\nPlease change the language settings and restart the app.</string>
+    <string name="result_page_eeg_brain_check_title">EEG</string>
+    <string name="result_page_hrv_brain_check_title">HRV</string>
+    <string name="result_page_mci_brain_check_title">MCI</string>
+    <string name="result_page_sub_title">summary</string>
+
+    <string name="result_ppg_sub_title_1">Parasympathetic</string>
+    <string name="result_ppg_sub_title_2">Depression, lethargy\nindigestion, neurasthenia, polypnea</string>
+    <string name="result_ppg_sub_title_3">Sympathetic</string>
+    <string name="result_ppg_sub_title_4">Anxiousness, tense, nervousness, agitation, headache</string>
+
+    <string name="result_ppg_description_sns">* SNS : Sympathetic activity</string>
+    <string name="result_ppg_description_pns">* PNS : Parasympathetic activity</string>
+
+    <string name="setting_client_information">Client information</string>
+    <string name="setting_client_information_edit">detail</string>
+
+    <string name="input_new_pin_number_hint_1">please enter 4 digit PIN code</string>
+    <string name="input_new_pin_number_hint_2">your PIN code have to be a number</string>
+    <string name="input_new_pin_number_hint_3">your PIN code does not match</string>
+
+    <string name="select_create_user_pin_error">create administrator PIN code</string>
+    <string name="input_pin_number_title">PIN code</string>
+    <string name="input_pin_number_sub_title">enter your PIN code</string>
+    <string name="new_user_account_title">new user registration</string>
+
+    <string name="upload_fail_message_title">failed to upload</string>
+    <string name="upload_fail_message_description">you have failed to upload.\nPlease try again after checking your WI-FI connection</string>
+
+    <string name="eeg_analyst_third_page_result_description">Reference</string>
+    <string name="eeg_result_file_error">failed to locate the file</string>
+    <string name="create_patient_success">user registration has been completed</string>
+
+    <string name="therapy_freq_title">frequency setting</string>
+    <string name="therapy_freq_description_01">Please enter frequency value between 1Hz~45Hz</string>
+    <string name="therapy_freq_description_02">enter frequency</string>
+    <string name="result_ppg_data_error">no result of HRV </string>
+    <string name="alert_user_device_error">your account is currently logged into another device. Do you want to connect to this device?</string>
+    <string name="alert_user_device_connect_error">Your account has been logged in from another device</string>
+
+    <string name="device_connect_message">please check your device power state before pressing connect button</string>
+
+
+    <string name="setting_point_list_title">my points</string>
+    <string name="setting_point_list_organization">Name of hospital in use : </string>
+    <string name="setting_point_list_remain_point">remaining point : </string>
+    <string name="setting_point_list_charge_history">Point purchase history</string>
+    <string name="setting_point_list_charge_history_date">chage date</string>
+    <string name="setting_point_list_charge_history_amount">chaged amount</string>
+    <string name="setting_point_list_charge_history_point">charged point</string>
+    <string name="setting_point_list_charge_history_point_remain">total remaining point</string>
+    <string name="setting_point_list_description">Used points</string>
+    <string name="setting_point_list_description_datail">Client can confirm their current point and purchase more at iMediSync website</string>
+
+    <string name="create_patient_year_date_message">please select current date</string>
+    <string name="wave_update_message">update is required. Switch screen to update page?</string>
+    <string name="wave_update_cur_message">you are currently using the latest version</string>
+
+    <string name="wave_update_connecting">in progress</string>
+    <string name="wave_update_connecting_success">complete</string>
+    <string name="wave_update_connecting_fail">Fail</string>
+
+    <string name="result_detail_text_ppg_first_page_title">1. The autonomic nervous system analysis</string>
+    <string name="result_detail_text_ppg_first_page_sub_title">%s\'s Analysis report (age group/gender)</string>
+    <string name="result_detail_text_ppg_first_page_description">autonomic nerve is a "Automatic system" that drives to control physiological equilibrium of our body.\nsympathetic nerve is what accelarates the the electronic signal from neurons while parasympathetic nerve puts break on electronic signals if necessary</string>
+
+    <string name="result_detail_text_ppg_case_force">nervous system</string>
+    <string name="result_detail_text_ppg_state">sympathetic + parasympathetic = 100%</string>
+
+    <string name="result_detail_text_ppg_second_page_title">2. (AI) analysis on five stages of stress</string>
+    <string name="result_detail_text_ppg_second_page_title_4">4. (AI) analysis on five stages of stress</string>
+
+    <string name="result_detail_text_ppg_third_page_title">3. (AI) sensitivity analysis</string>
+    <string name="result_detail_text_ppg_third_page_title_5">5. (AI) sensitivity analysis</string>
+
+
+    <string name="result_detail_text_ppg_third_page_depression_01">normal</string>
+    <string name="result_detail_text_ppg_third_page_depression_02">mildly depressed</string>
+    <string name="result_detail_text_ppg_third_page_depression_03">depressed</string>
+
+    <string name="result_detail_text_ppg_third_page_anxiety_01">normal</string>
+    <string name="result_detail_text_ppg_third_page_anxiety_02">mildly anxious</string>
+    <string name="result_detail_text_ppg_third_page_anxiety_03">anxious</string>
+
+    <string name="result_detail_text_ppg_third_page_patient_depression_title">%1$s\'s depression score is %2$s</string>
+    <string name="result_detail_text_ppg_third_page_patient_depression_description">Sense of feeling depressed is like the weather.\nSome days you may experience your sense of mood is filled with sunny days and a cool breeze is blowing. Some days you may feel like gloomy days are continuing with gray clouds in the sky.\nIf you feel depressed most of the time as if gloomy days are continuing, there is a possibility that you are experiencing clinical depression.\nHowever, your state of mind could always turn toward the positive side as weathers change, so please pay close attention to your depression weather forecast.</string>
+
+    <string name="result_detail_text_ppg_third_page_patient_anxiety_title">%1$s\'s anxiety score is %2$s</string>
+    <string name="result_detail_text_ppg_third_page_patient_anxiety_description">Anxiety could happen to any one of us whether we are performing an important task or just living everyday lives.\nAs so, feeling anxious does not necessarily connect to disease or sickness. Enough amount of anxiety could lead to an increase in efficiency and improved task solving.\nBut if you experience that anxiety negatively affects you, keep a watchful eye on your mind to find balance.</string>
+
+    <string name="result_detail_text_ppg_gas_01">stage I. : Homeostasis</string>
+    <string name="result_detail_text_ppg_gas_02">stage II. : Alarm</string>
+    <string name="result_detail_text_ppg_gas_03">stage III. : Resistance</string>
+    <string name="result_detail_text_ppg_gas_04">stage IV. : Exhaustion</string>
+    <string name="result_detail_text_ppg_gas_05">stage V. : Burn-out</string>
+
+    <string name="result_detail_text_ppg_agency_gas_description_01">You are in stable condition with almost no stress. Your body and mind is clinically balanced in this stage.</string>
+    <string name="result_detail_text_ppg_agency_gas_description_02">A slight increase in stress level has been detected. Your mind and body are still in balance.\nA slight amount of stress could increase productivity and keep you in focus. If you maintain a healthy lifestyle you could increase resistance to stress.</string>
+    <string name="result_detail_text_ppg_agency_gas_description_03">The stress level has increased to a significant amount which now is a burden to your body and mind.\nWe recommend you to take enough relaxation and to exercise to find balance again by decreasing stress.\nIf this state of the condition continues, the burden to your body and mind will be heavier.</string>
+    <string name="result_detail_text_ppg_agency_gas_description_04">The stress is now significantly accumulated in your body and mind.\nYou may experience sore muscle, sleep disorder, lack of focus, and productivity.\nWe recommend you find the origin of your stress and take immediate rest. Exercise and meditation could aid you to rediscover your balance by recovering inner stability and stamina. This state of condition could expose you to possible clinical danger.</string>
+    <string name="result_detail_text_ppg_agency_gas_description_05">You are now experiencing a \'Burnout\'. Due to chronic stress, your energy and stamina have drowned.\nYou are in absolute need of relaxation and recovery. You may also require a professional treatment program to regain health. If this state of the condition continues, you may face exposure to clinical depression, chronic fatigue, chronic pain, Intermittent explosive disorder, metabolic disease.</string>
+
+    <string name="result_detail_text_ppg_gas_description_01">You are in stable condition with zero to little stress.\nA clinically balanced state of mind may cause you to feel a sense of dullness from time to time.</string>
+    <string name="result_detail_text_ppg_gas_description_02">Your body is still in balance, yet a slight increase in stress level has been detected. Your heart will increase its variability to adapt to the initial stress.\nThe sympathetic nervous system will increase its activity, yet the parasympathetic nervous system will show less activeness in comparison.\nOverall, your autonomic nervous system is trying to counter stress by activating its defense system.</string>
+    <string name="result_detail_text_ppg_gas_description_03">The stress level has increased to a noticeable amount. This can be a possible threat to your health.\nThe body is increasing its variability to a maximum to decrease the burden of the stress.\nThe autonomic nervous system activity also follows the heart rate variability increase.\nThe sympathetic nervous system shows a steady increase, and parasympathetic nervous values show declination.\nYou may experience sharpened senses, anxiety, and nervousness due to the factors described above.</string>
+    <string name="result_detail_text_ppg_gas_description_04">The stress is now significantly accumulated in your body.\nYou may experience tension in your body including sore muscle, sleep disorder, or a lack of focus.\nThe maximized heart rate variability will slowly decline as your body is unable to keep up with the current environment.\nThe autonomic nervous system activity and the parasympathetic nervous system decrease.\nHowever, the sympathetic nervous system values start to increase.</string>
+    <string name="result_detail_text_ppg_gas_description_05">You are now experiencing burnout.\nDue to chronic stress, your energy and stamina have drowned.\nHeart rate variability displays a dramatic decrease, and the autonomic nervous system shows low activity.\nThe sympathetic/parasympathetic nervous system may show minimized underactive values.\nYou are in absolute need of relaxation and recovery to avoid the danger as in facing the danger of clinical illness.</string>
+
+    <string name="result_detail_text_ppg_status">current condition</string>
+    <string name="patient_card_measure_history_title">EEG history</string>
+    <string name="patient_card_therapy_history_title">NIR-LED Care history</string>
+    <string name="search_measure_patient_check">History</string>
+    <string name="move_patient_card_edit_mode">edit</string>
+    <string name="isyncwave_deivce_number_qr_scan">QR scan</string>
+
+    <string name="create_patient_account_select_doctor">select your user</string>
+
+    <string name="replay_filter_remove">Ear Reference</string>
+
+    <string name="result_detail_text_ppg_title">1. Comprehensive HRV analysis</string>
+    <string name="result_detail_text_ppg_sub_title">Balance in Autonomic nervous system</string>
+
+    <string name="result_detail_text_ppg_title_second">2. HRV measurement 2D analysis</string>
+    <string name="result_detail_text_ppg_title_2_second">3. HRV Histogram</string>
+
+    <string name="result_detail_text_ppg_title_2_title">Findings on HRV analysis</string>
+    <string name="result_ppg_sub_second_title_1">This 2D Plot displays the standard distribution for peers in the same age range and sex.  Your current heart condition will be superimposed on the normative database for display.</string>
+    <string name="result_ppg_sub_second_title_2">This histogram shows the heart rate variability(HRV).\nA wide and low histogram implies active heart dynamicity and excellent adaptiveness to the changing environment.\nIf the histogram displays sharp and high triangle, your HRV is relatively unstable, implying poor adaptability to changing environments.</string>
+
+    <string name="result_ppg_case_contour_1">in sympathetic overload.\n\nYour heart rate is beating fast, yet the variability of your heart rate is relatively low. If your heart rate continues to beat at the current rate, it is likely to cause a burden in your heart, leading to possible heart disease. We recommend yoga and meditation at the beginning and the end of the day, diagnosis by a doctor is critical at this stage.</string>
+    <string name="result_ppg_case_contour_2">in a sustained state of alert.\n\nYour heart rate is beating fast, yet the variability of your heart rate is relatively low. If your heart rate continues to beat at the current rate, it is likely to cause a burden in your heart, leading to possible heart disease. We recommend yoga and meditation at the beginning and the end of the day.</string>
+    <string name="result_ppg_case_contour_3">excellent. Heart rate is beating slow, and the variability is relatively high. Hearts in this condition should recover balance quickly, even after intense physical exercise. The recommended regular enhancement programs involve hiking, riding a bicycle, and cardio exercises for 150 minutes per week.</string>
+    <string name="result_ppg_case_contour_4">functioning in a stable, well manner. It is important to balance periods of rest, exercise, and regular stress reduction to maintain such a stable state.\nThe recommended regular enhancement programs involve hiking, riding a bicycle, and cardio exercises for 150 minutes per week to improve your heart condition from well to excellent.</string>
+    <string name="result_ppg_case_contour_5">not performing as well as expected for your age. The heart rate is slow, and the variability is also low. The heart pattern suggests there may be difficulty in adapting quickly to changing circumstances. To enhance your heart condition, the recommended regular enhancement programs involve hiking, riding a bicycle, and cardio exercises for 150 minutes per week.</string>
+    <string name="result_ppg_case_contour_6">underperforming, based on expected performance for your age. The heart rate is slow, and the variability is also low.\n\nThe heart pattern suggests there may be difficulty in adapting quickly to changing circumstances. The recommended regular enhancement programs involve hiking, riding a bicycle, and cardio exercises for 150 minutes per week.</string>
+    <string name="result_ppg_case_contour_7">performing normally. The heart rate and the variability is also performing in average.\nBased on expected performance for your age. However, recommended regular enhancement programs involve hiking, riding a bicycle, and cardio exercises for 150 minutes per week to improve your heart condition from normal to well.</string>
+    <string name="result_ppg_case_contour_8">exhausted. The heart rate is beating fast, and the variability is also high.\nHowever, the resilience of the heart is excellent, and a quick recovery is expected. To enhance your heart condition, recommended regular programs involve hiking, riding a bicycle, and cardio exercises for 150 minutes per week.</string>
+
+    <string name="result_ppg_case_histogram_1">This HRV histogram analysis indicates your heart\’s performance is excellent. Compared with your peers, your HRV is more dynamic and active.\n\nYour heart shows an excellent level of adaptiveness to the new and changing environment.</string>
+    <string name="result_ppg_case_histogram_2">This HRV histogram analysis indicates your heart\’s performance is average. Compared with your peers, your HRV shows normal levels of dynamics and activity.\n\nYour heart shows a normal level of adaptiveness to the new and changing environment.</string>
+    <string name="result_ppg_case_histogram_3">This HRV histogram analysis indicates your heart\’s performance is relatively poor. Compared with your peers, your HRV is less dynamic and inactive.\n\nYour heart shows a lack of adaptiveness to the new and changing environment.</string>
+
+    <string name="result_detail_second_row">Underactive</string>
+    <string name="result_detail_second_high">Overactive</string>
+    <string name="result_detail_second_balance">Balanced</string>
+
+    <string name="result_detail_text_ppg_third_page_depression_01_description">You may feel mildly depressed from time to time. But in clinical terms, you should not be concerned.</string>
+    <string name="result_detail_text_ppg_third_page_depression_02_description">You may feel sense of depression from time to time. We recommend you to regain energy by starting regular exercise and meditation.</string>
+    <string name="result_detail_text_ppg_third_page_depression_03_description">You are experiencing a severe depression in your daily lives. We recommend actively engaging a series of exercise, hobby, mindfulness activities to regain balance in mind and body. Also a clinical diagnoses from a Doctor is critical.</string>
+
+    <string name="result_detail_text_ppg_third_page_anxiety_01_description">You may experience mild anxiety from time to time. But in clinical terms, you should not be concerend.</string>
+    <string name="result_detail_text_ppg_third_page_anxiety_02_description">You may feel sense of anxiety from time to time. We recommand you to regain balance in mind and body through regular exercise and mediation.</string>
+    <string name="result_detail_text_ppg_third_page_anxiety_03_description">You are experiencing a anxiety for no clear causes in your daily lives. This may affect you to have insomnia and hyperventilation. We recommend a clinical diagnosis from the Doctor for treatment.</string>
+
+    <string name="result_detail_eeg_text_full_notice"> All results are processed by the iSyncBrain® , which is the registered SaMD in South Korea [Not in US or EU]. It can\’t be the substitute of medical diagnosis by certified specialist. | © 2021 iMediSync,Inc. All rights reserved.</string>
+    <string name="result_detail_ppg_text_full_notice">The following test result is provided by "iSyncHeart", a medical device approved by South Korea\'s Ministry of Food and Drug Safety.\nThe EEG and HRV test results reflect the condition of the client/patient at the time. It does not replace a clinical diagnosis from a doctor. | © 2021 iMediSync,Inc. All rights reserved.</string>
+    <string name="result_detail_mci_text_full_notice">The iSyncBrain MCI Classifier is an AI-powered, EEG-based software analysis tool (20-750) proven to be over 90% accurate in screening for MCI (sensitivity, 93%; specificity 90%; source: collaborative clinical trial by Chungang, Bundang, and Kangwon University Hospitals). | © 2021 iMediSync,Inc. All rights reserved.</string>
+
+    <string name="result_detail_analysis_score_2">Your calculated percetile score %1$s measured by the EEG testing indicates that you are in %2$s standarized norm.</string>
+
+    <string name="result_detail_analysis_result_2">Each score for each brain area is plotted in the graph. The shaded contour lines represent peers, matched to your age and sex. The farther each colored dot is from the center of the contours, the more your brain function differs from that of your peers. Dots in the upper left indicate higher-than-normal function for an area of your brain. Dots in the lower right indicate lower-than-normal function.</string>
+
+
+    <string name="chart_replay_download_file_text">Failed to download the data</string>
+    <string name="dialog_wait_popup">Moving battery information</string>
+
+
+    <string name="montage_car">Common Average Reference</string>
+    <string name="montage_banana">Longitudinal</string>
+    <string name="reply_edf_montage_select_title">Montage</string>
+    <string name="transverse_montage">Transverse</string>
+
+    <string name="setting_filter_title">Notch filter setting</string>
+
+    <string name="setting_filter_title_1">Frequency setting per country</string>
+    <string name="setting_filter_contents_1">Please refer to the list below and set the notch filter.\nPlease note that the notch filter value in Japan may vary depending on the region.</string>
+
+    <string name="setting_filter_50hz_country">Vietnam(VN), Australia(AU), Japan(JP), China(CN), Thailand(TH), Netherlands(NL), Germany(DE), Russia(RU), Switzerland(CH), Spain(ES),\nUnited Kingdom(GB), Austria(AT), Czech Republic(CZ), Poland(PL), France(FR), Syria(SY), Oman(OM), Jordan(JO), Iraq(IQ), Iran(IR),\nIsrael(IL), Qatar(QA), Kuwait(KW), Turkey(TR), Japan(Tokyo,Kawasaki,Sapporo,Yokohama,Sendai)</string>
+
+    <string name="setting_filter_60hz_country">South Korea(KR), United States(US), Canada(CA), Philippines(PH), Saudi Arabia(SA)\nJapan (Okinawa ,Osaka ,Kyoto ,Kobe ,Nagoya ,Hiroshima)</string>
+
+    <string name="setting_filter_title_2">Notch filter setting\nPlease check the frequency of the country where you are using the device, set the notch filter accordingly, and click Save.</string>
+    <string name="setting_filter_50">50Hz</string>
+    <string name="setting_filter_60">60Hz</string>
+
+    <string name="setting_50hz_country">Countries with 50Hz standard</string>
+    <string name="setting_60hz_country">Countries with 60Hz standard</string>
+
+    <string name="setting_country_dialog_1">Please change the notch filter setting manually according to your country\'s Hz standard.</string>
+    <string name="setting_country_dialog_button">setting</string>
+    <string name="setting_filter_error">Select your notch filter value</string>
+    <string name="setting_filter_save">The changes made has been saved</string>
+    <string name="setting_service_location">The notch filtering system is activated based on the client\'s current location. Please check your current location.</string>
+    <string name="setting_service_location_1">The notch filtering system is activated based on the client\'s current location. Please turn on your location information to activate the automatic notch filtering.</string>
+
+    <string name="therapy_select_time">Time</string>
+    <string name="therapy_select_time_1">Frequency</string>
+    <string name="therapy_select_text">Select part/length,frequency for LED therapy</string>
+    <string name="therapy_select_text_time">Select frequency</string>
+    <string name="therapy_select_text_area">On the screen, select where you would like to receive care</string>
+    <string name="start_result_page">Results</string>
+    <string name="setting_gps_text">Please set your notch filter to match the frequency of the country in which you use the device.</string>
+
+    <string name="therapy_result_title">Care Details</string>
+
+    <string name="therapy_time_text">Treatment Length : </string>
+    <string name="therapy_supervisor_text">user : </string>
+    <string name="therapy_hz_text">Frequency : </string>
+
+    <string name="therapy_minute"> min</string>
+    <string name="therapy_second"> sec</string>
+
+    <string name="therapy_last_time">Previous therapy date</string>
+    <string name="therapy_previous_time">Previous therapy date</string>
+    <string name="therapy_date">Therapy date : </string>
+
+    <string name="therapy_doctor_time">Recommend time : </string>
+    <string name="therapy_client_time">Duration : </string>
+
+
+    <string name="row_point_message">Please recharge your points to use the following feature.</string>
+    <string name="clear_connect">Reinitialization</string>
+    <string name="loading_gps">Receiving GPS Signal</string>
+
+    <string name="result_detail_mci_title">AI EEG Analysis Report</string>
+    <string name="result_detail_mci_sub_title_01">Understanding iSyncBrain-M</string>
+    <string name="result_detail_mci_sub_title_02">Five Stages of iSyncBrain-M</string>
+
+    <string name="result_detail_mci_description">iSyncBrain-M is an AI-powered screening solution for aMCI. It combines big data sets with machine learning to provide EEG-based analyses of unparalleled precision. Specially trained machine learning algorithms can process quantitative EEG to identify subtle evidence of aMCI, thus enabling early interventions that have the greatest potential for delaying or preventing the progression of aMCI to Alzheimer’s disease.  </string>
+    <string name="result_detail_mci_result_title_01">This analysis indicates there is a %2$s%% probability that %1$s has MCI.</string>
+    <string name="result_detail_mci_result_title_02">MCI stage \(based on probability range: %1$s\):[%2$s]</string>
+
+    <string name="result_detail_mci_result_level_text_01">Stage 1</string>
+    <string name="result_detail_mci_result_level_text_02">Stage 2</string>
+    <string name="result_detail_mci_result_level_text_03">Stage 3</string>
+    <string name="result_detail_mci_result_level_text_04">Stage 4</string>
+    <string name="result_detail_mci_result_level_text_05">Stage 5</string>
+
+    <!--    <string name="result_detail_mci_result_level_detail_01">Normal\nMCI</string>-->
+    <!--    <string name="result_detail_mci_result_level_detail_02">Preclinical\nMCI</string>-->
+    <string name="result_detail_mci_result_level_detail_03">Non-Alzheimer\'s\nMCI</string>
+    <string name="result_detail_mci_result_level_detail_04">Prodromal\nAlzheimer\'s MCI</string>
+    <string name="result_detail_mci_result_level_detail_05">Alzheimer\’s\nDisease Dementia</string>
+
+    <string name="result_detail_mci_result_level_01">Normal</string>
+    <string name="result_detail_mci_result_level_02">Preclinical MCI</string>
+    <string name="result_detail_mci_result_level_03">Non-Alzheimer\'s MCI</string>
+    <string name="result_detail_mci_result_level_04">Prodromal Alzheimer\'s MCI</string>
+    <string name="result_detail_mci_result_level_05">Alzheimer\’s Disease Dementia</string>
+
+    <string name="result_detail_mci_result_level_description_01">Recommendation: Follow these tips to help you maintain \'Normal\' brain status.</string>
+
+    <string name="result_detail_mci_result_level_description_02">Recommendation: further assessments, e.g., SNSB, MRI, amyloid PET, and regular examination by a physician within 6 months.</string>
+    <string name="result_detail_mci_result_level_description_03">Recommendation: further assessments, e.g., SNSB, MRI, amyloid PET, and regular examination by a physician within 3 months.</string>
+    <string name="result_detail_mci_result_level_description_04">Recommendation: A possible SNSB, MRI, Amyloid PET, monitoring through regular examination and Doctor’s diagnoses within 3 months is recommended.</string>
+
+    <string name="result_detail_mci_result_info">* Results produced by the iSyncBrain MCI Classifier, a software-based medical device approved by South Korea\'s Ministry of Food and Drug Safety. This report does not replace a clinical diagnosis from a licensed physician. | © 2021 iMediSync,Inc. All rights reserved.</string>
+
+    <string name="result_detail_mci_result_guide_01">&#160;1. Improve Memory: Develop a habit of memorizing simple things.For example, begin with memorizing phone numbers.</string>
+    <string name="result_detail_mci_result_guide_02">&#160;2. Improve Connectivity: Read to stimulate the brain. Regular reading stimulates connectivity of brain regions and enhances learning capacity.</string>
+    <string name="result_detail_mci_result_guide_03">&#160;3. Improve Adaptiveness: Challenge new things by getting out of your comfort zone. There is great capacity for discovery and renewal when we approach familiar situations in new ways, going beyond complacency.</string>
+
+    <string name="therapy_recent_icon">recent</string>
+    <string name="therapy_previous_icon">previous</string>
+    <string name="time_stamp_string">time stamp</string>
+
+
+    <string name="result_detail_eeg_frontal_title">Advanced 3D brainwave analysis on frontal lobe</string>
+    <string name="result_detail_eeg_frontal_sub_title">The frontal lobe is a region responsible for high-level executive functions such as memory, cognition, deduction, planning, and organizing, problem-solving.</string>
+    <string name="result_detail_eeg_frontal_description">It also controls and manages the amount of information received from other regions of the brain.\nThe primary motor cortex (F10) located in the frontal lobe is responsible for managing voluntary movement.\nObserved symptoms from functional decline are fragmentation and lack of logic in a person\'s movement and action, decrease in focus, and difficulty controlling impulses.\nThis advanced analysis displays each segment of the frontal lobe and evaluates the healthiness and functionality according to the subject\'s age-sex matched norm data in relative values.\nThe measurement suggests a relative declination in the functional performance as the numbers get lower.\n</string>
+
+    <string name="result_detail_eeg_temporia_title"> Advanced 3D brainwave analysis on the temporal lobe.</string>
+    <string name="result_detail_eeg_temporia_sub_title"> The temporal lobe is mainly responsible for auditory processing, memory encoding.</string>
+    <string name="result_detail_eeg_temporia_description">It also contributes to facial recognition, object recognition, and temporal awareness.\nThe limbic system in the temporal lobe controls the expression of emotion and storing memories. Observed symptoms from functional decline include memory loss and a wide range of cognitive impairment diseases.\nWhen the temporal lobe is damaged/declined, a person may show symptoms such as delusion, auditory hallucination, depression, or uncontrolled rage, all of which fall in the category of a mood disorder.\nThis advanced analysis displays each segment of temporal lobes and evaluates the healthiness and functionality according to the subject\’s age-sex matched norm data in relative values.\nThe measurement suggests a relative declination in the functional performance as the numbers get lower.</string>
+
+    <string name="result_detail_eeg_parietal_title">Advanced 3D brainwave analysis on the parietal lobe.</string>
+    <string name="result_detail_eeg_parietal_sub_title">The parietal lobe is mainly responsible for integrating general information received in the brain.</string>
+    <string name="result_detail_eeg_parietal_description">The parietal lobe is also able to perform a self-assessment about the current body condition.\nDecline in the function can leads to apraxia, aphasia, agnosia, or amusia. The person may also display a lack of emotion and be unable to sympathize with others.\n\nThis advanced analysis displays each segment of parietal lobes and evaluates the healthiness and functionality according to the subject\'s age-sex matched norm data in relative values.\n\nThe measurement suggests a relative declination in the functional performance as the numbers get lower.</string>
+    <string name="result_detail_eeg_occipital_title">Advanced 3D brainwave analysis on the occipital lobe.</string>
+    <string name="result_detail_eeg_occipital_sub_title">The occipital lobe is mainly responsible for visual perception.</string>
+    <string name="result_detail_eeg_occipital_description">Observed symptoms from functional decline include a person not being able to receive and process information using their eyes although there are no clinical issues with their vision.\nA seizure related to the occipital lobe may cause a visual hallucination.\nThis advanced analysis displays each segment of occipital lobes and evaluates the healthiness and functionality according to the subject\’s age-sex matched norm data in relative values.\nThe measurement suggests a relative declination in the functional performance as the numbers get lower.\n</string>
+    <string name="select_country"><font size="18">Select your country</font></string>
+    <string name="select_client_info">information</string>
+    <string name="result_page_test_date">Test date</string>
+
+    <string name="no_stamp_data">You have not saved any data in the timestamp yet.</string>
+
+    <string name="result_detail_mci_result_level_context_text_01">physical exam needed in\n: one year</string>
+    <string name="result_detail_mci_result_level_context_text_02">physical exam needed in\n: 6 month</string>
+    <string name="result_detail_mci_result_level_context_text_03">physical exam needed in\n: 3 month, F/U</string>
+
+    <string name="result_page_not_found">Analysis was unsuccessful.</string>
+
+    <!--    EEG  고급    -->
+    <string name="eeg_fourth_title">Related functions and symptoms</string>
+    <string name="eeg_fourth_title_lt">Lt</string>
+    <string name="eeg_fourth_title_rt">Rt</string>
+
+    <string name="eeg_fourth_title_f1">F1</string>
+    <string name="eeg_fourth_title_f2">F2</string>
+    <string name="eeg_fourth_title_f3">F3</string>
+    <string name="eeg_fourth_title_f4">F4</string>
+    <string name="eeg_fourth_title_f5">F5</string>
+    <string name="eeg_fourth_title_f6">F6</string>
+    <string name="eeg_fourth_title_f7">F7</string>
+    <string name="eeg_fourth_title_f8">F8</string>
+    <string name="eeg_fourth_title_f9">F9</string>
+    <string name="eeg_fourth_title_f10">F10</string>
+    <string name="eeg_fourth_title_f11">F11</string>
+    <string name="eeg_fourth_title_f12">F12</string>
+    <string name="eeg_fourth_title_f13">F13</string>
+
+    <string name="eeg_fourth_title_t1">T1</string>
+    <string name="eeg_fourth_title_t2">T2</string>
+    <string name="eeg_fourth_title_t3">T3</string>
+    <string name="eeg_fourth_title_t4">T4</string>
+    <string name="eeg_fourth_title_t5">T5</string>
+    <string name="eeg_fourth_title_t6">T6</string>
+    <string name="eeg_fourth_title_t7">T7</string>
+    <string name="eeg_fourth_title_t8">T8</string>
+    <string name="eeg_fourth_title_t9">T9</string>
+    <string name="eeg_fourth_title_t10">T10</string>
+
+    <string name="eeg_fourth_title_p1">P1</string>
+    <string name="eeg_fourth_title_p2">P2</string>
+    <string name="eeg_fourth_title_p3">P3</string>
+    <string name="eeg_fourth_title_p4">P4</string>
+    <string name="eeg_fourth_title_p5">P5</string>
+    <string name="eeg_fourth_title_p6">P6</string>
+
+    <string name="eeg_fourth_title_o1">O1</string>
+    <string name="eeg_fourth_title_o2">O2</string>
+    <string name="eeg_fourth_title_o3">O3</string>
+    <string name="eeg_fourth_title_o4">O4</string>
+
+    <string name="eeg_fourth_contents_title_1">Key functions</string>
+    <string name="eeg_fourth_contents_title_2">Examples</string>
+    <string name="eeg_fourth_contents_title_3">Observed symptoms from functional decline</string>
+
+    <string name="eeg_fourth_frontal_pole">Frontal Pole</string>
+    <string name="eeg_fourth_frontal_pole_contents_1">- Plan and organize for action. Predict outcomes based on current events.</string>
+    <string name="eeg_fourth_frontal_pole_contents_2">- Monitor and evaluate outcomes.</string>
+    <string name="eeg_fourth_frontal_pole_contents_3">- Maintain or transition attention.</string>
+    <string name="eeg_fourth_frontal_pole_contents_4">- Making conscious decisions such as deciding which direction to go or which clothing to buy.</string>
+    <string name="eeg_fourth_frontal_pole_contents_5">- Self-evaluation on the decision-making to generate ideal outcomes for the next encounter.</string>
+    <string name="eeg_fourth_frontal_pole_contents_6">- Difficulties in planning and making decisions.</string>
+    <string name="eeg_fourth_frontal_pole_contents_7">- Tendency to repeat similar mistakes.</string>
+
+    <string name="eeg_fourth_pars_opercularis">Pars Opercularis</string>
+    <string name="eeg_fourth_pars_orbitalis">Pars Orbitalis</string>
+    <string name="eeg_fourth_pars_triangularis">Pars Triangularis</string>
+    <string name="eeg_fourth_pars_opercularis_contents_1">- F3 (Pars Orbitalis): Construct sentences for communication.</string>
+    <string name="eeg_fourth_pars_opercularis_contents_2">- F4 (Pars Triangularis): Generate intentional dialogue.</string>
+    <string name="eeg_fourth_pars_opercularis_contents_3">- F2 (Par Opercularis): Transmit motor signals to the motor area o vocalize composed sentences.</string>
+    <string name="eeg_fourth_pars_opercularis_contents_4">- Understanding language and responding verbally and/or non-verbally.</string>
+    <string name="eeg_fourth_pars_opercularis_contents_5">- Functional decline in the left side (Broca\'s area) leads to difficulties in the expression of words.</string>
+    <string name="eeg_fourth_pars_opercularis_contents_6">- Functional decline in the right side leads to difficulties in the expression of intentions.</string>
+
+
+    <string name="eeg_fourth_rostral_middle_frontal">Rostral Middle Frontal</string>
+    <string name="eeg_fourth_caudal_middle_frontal">Caudal Middle Frontal</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_1">- Responsible for working memory, concentration, execution, and emotional control. </string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_2">- Left hemisphere is responsible for: planning, evaluating, focusing, problem-solving, controlling emotional impulse, storing episodic memory.</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_3">- The left hemisphere is responsible for working memory. </string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_4">- Middle frontal lobe is known to activate when a person puts an effort to achieve short/long term goals. It also contributes to controlling emotions, focus, and execution.</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_5">- Episodic memory refers to remembering going to a specific place to see cherry blossoms in April, the start of Spring.</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_6">- Spatial memory refers to remembering a specific box that was left on a table.</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_7">- Poor concentration and executive function.</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_8">- Poor working memory.</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_9">- Left side: Poor regulation and control of emotions/impulses, poor episodic memory.</string>
+    <string name="eeg_fourth_rostral_middle_frontal_contents_10">- Right: Struggling to understand context and lowered metaphorical thoughts. Poor spatial memory.</string>
+
+    <string name="eeg_fourth_superior_frontal">Superior Frontal</string>
+    <string name="eeg_fourth_superior_frontal_contents_1">- Responsible for higher cognition related to working memory.</string>
+    <string name="eeg_fourth_superior_frontal_contents_2">- Simulation and planning of sophisticated and complex body control.</string>
+    <string name="eeg_fourth_superior_frontal_contents_3">- The left hemisphere is essentially responsible for working memory.</string>
+    <string name="eeg_fourth_superior_frontal_contents_4">- The right hemisphere analyzes and processes spatial information.</string>
+
+    <string name="eeg_fourth_superior_frontal_contents_5">- Remembering a phone number while dialing it.</string>
+    <string name="eeg_fourth_superior_frontal_contents_6">- Difficulties in the execution of complex movements.</string>
+    <string name="eeg_fourth_superior_frontal_contents_7">- Left side: Relatively poor working memory.</string>
+    <string name="eeg_fourth_superior_frontal_contents_8">- Right side: Spatial processing difficulties</string>
+
+    <string name="eeg_fourth_medial_orbitofrontal">Medial\nOrbitofrontal</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_1">- Reinforced in situations related to rewards, contributes to positive decision making.</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_2">- Responsible for self-control, emotional regulation, and social behaviors.</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_3">- When an identical wine is presented with two different price tags, people believe that the expensive wine tastes better as the medial orbital prefrontal cortex activates.\nA part that stores positive memory boosts the expectation on higher price equals higher quality.</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_4">- Desensitized to rewards.</string>
+    <string name="eeg_fourth_medial_orbitofrontal_contents_5">- Difficulties in making decisions through positive thinking.</string>
+
+    <string name="eeg_fourth_Lateral_orbitofrontal">Lateral Orbitofrontal</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_1">- Activated for situations concerning punishment, control negative decision making.</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_2">- Responsible for self-control, emotional, and social behavior regulations.</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_3">- People do not steal from one another. This is due to activation of the lateral orbitofrontal cortex, which controls impulsive behavior, reminding us that theft will lead to punishment.</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_4">- Desensitized to punishments.</string>
+    <string name="eeg_fourth_Lateral_orbitofrontal_contents_5">- Difficulties in controlling decisions through negative thinking.</string>
+
+    <string name="eeg_fourth_precentral">Precentral</string>
+    <string name="eeg_fourth_precentral_contents_1">- The Primary motor cortex. Voluntary movement by established sequence.</string>
+    <string name="eeg_fourth_precentral_contents_2">- People voluntarily perform and execute their movement in steps in a given sequence. Such as wearing socks before putting on shoes.</string>
+    <string name="eeg_fourth_precentral_contents_3">- Declined voluntary motor control of the contralateral side.</string>
+
+    <string name="eeg_fourth_paracentral">Paracentral</string>
+    <string name="eeg_fourth_paracentral_contents_1">- Responsible for lower body movements along with the precentral motor cortex.</string>
+    <string name="eeg_fourth_paracentral_contents_1_1">- Voluntary control of defecation and urination.</string>
+
+    <string name="eeg_fourth_paracentral_contents_2">- Planning of voluntary and spontaneous sequential movements.</string>
+    <string name="eeg_fourth_paracentral_contents_3">- Voluntary suppression of urination or defecation, even in urgent situations</string>
+    <string name="eeg_fourth_paracentral_contents_4">- Difficult voluntary control of defecation or urination.</string>
+    <string name="eeg_fourth_paracentral_contents_5">- Difficult voluntary control of low extremity.</string>
+
+    <string name="eeg_fourth_rostal_anterior_cingulate">Rostal Anterior Cingulate</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_1">- A region related to emotions such as empathy, attention, monitoring, and emotional control.</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_2">- Also connected to the autonomic nervous system, regulating blood pressure and heart rate responses to stressors.</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_3">- Emotionally empathizing with others\' sadness and happiness</string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_4">- Difficulties in controlling/sympathizing with others\' emotions </string>
+    <string name="eeg_fourth_rostal_anterior_cingulate_contents_5">- Difficult in controlling stress response.</string>
+
+    <string name="eeg_fourth_caudal_anterior_cingulate">Caudal Anterior Cingulate</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_1">- A region related to cognitive function, which includes attention and motor control.</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_2">- Detects errors from inconsistency and controls automatic reflexes.</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_3">- Also connected to the autonomic nervous system, regulating blood pressure and heart rate responses to stressors.</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_4">- A cognitive function training instructs you to press the button of the right color regardless of the word displayed i.e) pressing the red button when the displayed word \'green\' is written in red. In other words, the region detects errors in discrepancies and controls impulsive response.</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_5">- Decreased attention and cognitive function.</string>
+    <string name="eeg_fourth_caudal_anterior_cingulate_contents_6">- Difficult in controlling stress response.</string>
+
+    <string name="eeg_fourth_temporal_pole">Temporal Pole</string>
+    <string name="eeg_fourth_temporal_pole_contents_1">- A region for perceiving others\' feelings or intentions. It also relates to moral behavior.</string>
+    <string name="eeg_fourth_temporal_pole_contents_2">- The left side is responsible to process the meaning of words.</string>
+    <string name="eeg_fourth_temporal_pole_contents_3">- The right side is responsible for response to auditory stimuli.</string>
+    <string name="eeg_fourth_temporal_pole_contents_4">- The left side: Semantic processing, such as imagining a cat when you hear the word cat. Through this, we can understand the words and use them appropriately. </string>
+    <string name="eeg_fourth_temporal_pole_contents_5">- The right side: Identifying the voice of a familiar person.</string>
+    <string name="eeg_fourth_temporal_pole_contents_6">- Poor social relationships.</string>
+    <string name="eeg_fourth_temporal_pole_contents_7">- The Left side: Difficult to process meaning of the words.</string>
+    <string name="eeg_fourth_temporal_pole_contents_8">- The right side: Difficult to respond to auditory stimuli.</string>
+
+    <string name="eeg_fourth_superior_temporal">Superior Temporal</string>
+    <string name="eeg_fourth_superior_temporal_contents_1">- Responsible for auditory perception and signal processing, which enables the understanding of speech as language.</string>
+    <string name="eeg_fourth_superior_temporal_contents_2">- Listening and understanding during conversations with family or colleagues.</string>
+    <string name="eeg_fourth_superior_temporal_contents_3">- May result in tinnitus.</string>
+    <string name="eeg_fourth_superior_temporal_contents_4">- Deterioration of the left side (Wernicke\'s area) results in poor understanding of language and difficulties in speaking according to the context. </string>
+    <string name="eeg_fourth_superior_temporal_contents_5">- Deterioration of the right side results in difficulties in understanding the meaning or context or words.</string>
+
+    <string name="eeg_fourth_middle_temporal">Middle Temporal</string>
+    <string name="eeg_fourth_middle_temporal_contents_1">- Perceives visual and auditory information and processes language.</string>
+    <string name="eeg_fourth_middle_temporal_contents_2">- The left side is responsible for semantic processing.</string>
+    <string name="eeg_fourth_middle_temporal_contents_3">- The right side is responsible for integrating the tunes and rhythms of speech.</string>
+    <string name="eeg_fourth_middle_temporal_contents_4">- The left side: Semantic processing, such as imagining a cat when you hear the word cat. Through this, a person can create appropriate words and sentences that enable effective communication.</string>
+    <string name="eeg_fourth_middle_temporal_contents_5">- The right side: Integrating the tunes and rhythm when reading a poem.</string>
+    <string name="eeg_fourth_middle_temporal_contents_6">- Fails to integrate received visual and auditory information, causing difficulties in verbal comprehension.</string>
+    <string name="eeg_fourth_middle_temporal_contents_7">- Deterioration of the left side: Difficulties in processing the meaning of the speech.</string>
+    <string name="eeg_fourth_middle_temporal_contents_8">- Deterioration of the right side: Difficulties in the integration of the tunes and rhythms of speech</string>
+
+    <string name="eeg_fourth_inferior_temporal">Inferior Temporal</string>
+    <string name="eeg_fourth_inferior_temporal_contents_1">- involved in high-level processing of visual information such as objects, places, faces, colors, letters, and characters.</string>
+    <string name="eeg_fourth_inferior_temporal_contents_2">- The left hemisphere is responsible for semantic processing.</string>
+    <string name="eeg_fourth_inferior_temporal_contents_3">- The right hemisphere is responsible for instantaneous information storage and retrieval from working memory.</string>
+    <string name="eeg_fourth_inferior_temporal_contents_4">- The left hemisphere: Semantic processing, such as imagining a cat when you hear the word cat. Through this, we create appropriate words which enables effective communication.</string>
+    <string name="eeg_fourth_inferior_temporal_contents_5">- The right hemisphere: Working memory. A typical example is having the phone number in mind while making a call.</string>
+    <string name="eeg_fourth_inferior_temporal_contents_6">- Deterioration of the left hemisphere: difficulties in semantic processing. Difficulties in comprehension of objects.</string>
+    <string name="eeg_fourth_inferior_temporal_contents_7">- Deterioration of the right hemisphere: Difficulties in  melody integration. Difficulties locating objects. </string>
+
+    <string name="eeg_fourth_transverse_temporal">Transverse Temporal</string>
+    <string name="eeg_fourth_transverse_temporal_contents_1">- Primary auditory cortex. the auditory stimulus entered through the ear is transmitted to the lateral temporal lobe for analysis of loudness.</string>
+    <string name="eeg_fourth_transverse_temporal_contents_2">- When a person hears loud sounds or noise in their environment, they react automatically to find the source of origin.</string>
+    <string name="eeg_fourth_transverse_temporal_contents_3">- Unable to hear clearly, resulting in communication difficulties.</string>
+    <string name="eeg_fourth_transverse_temporal_contents_4">- Possible hearing loss for severe cases.</string>
+
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus">Banks of Superior Temporal Sulcus</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_1">- Responsible for general lingual function.</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_2">- A region highly involved with theory of mind, gestures, face, and voice. Recognizes other people\'s feelings or intentions.</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_3">- Once the upper temporal sulcus fails to function, we can not notice expressions and gestures the other person makes (i.e. gestures made by a friend that they want to eat).</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_4">- Unable to recognize faces or voices.</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_5">- Lingual dysfunction.</string>
+    <string name="eeg_fourth_banks_of_superior_temporal_sulcus_contents_6">- Autism in severe cases.</string>
+
+    <string name="eeg_fourth_fusiform">Fusiform</string>
+    <string name="eeg_fourth_fusiform_contents_1">- Responsible for facial recognition.</string>
+    <string name="eeg_fourth_fusiform_contents_1_1">- Involved in the analysis of others’ emotions based on their facial gestures.</string>
+
+    <string name="eeg_fourth_fusiform_contents_2">- The left side identifies individual faces.</string>
+    <string name="eeg_fourth_fusiform_contents_3">- The right side identifies individual emotions behind the faces.</string>
+    <string name="eeg_fourth_fusiform_contents_4">- Recognizing your friend and knowing if they are in a bad mood before they say anything.</string>
+    <string name="eeg_fourth_fusiform_contents_5">- Deterioration of the left side: poor recognition of faces.</string>
+    <string name="eeg_fourth_fusiform_contents_6">- Deterioration of the right side: poor comprehension of facial expression of emotions.</string>
+
+    <string name="eeg_fourth_entorhinal">Entorhinal</string>
+    <string name="eeg_fourth_entorhinal_contents_1">- It is essential to combine spatial information (where) in the hippocampus and temporal information (when) in the entorhinal cortex for episodic memory.</string>
+    <string name="eeg_fourth_entorhinal_contents_2">- The entorhinal cortex is crucial for memory consolidation and retrieval and acts as a hub for various cognitive networks.</string>
+    <string name="eeg_fourth_entorhinal_contents_3">- The left side is responsible for verbal memory.</string>
+    <string name="eeg_fourth_entorhinal_contents_4">- The right side is responsible for visual memory. </string>
+    <string name="eeg_fourth_entorhinal_contents_5">- Remembering cherry blossoms at a specific place in April is an example of episodic memory. </string>
+    <string name="eeg_fourth_entorhinal_contents_6">- Poor episodic memory.</string>
+    <string name="eeg_fourth_entorhinal_contents_7">- Deterioration of the left side: Difficult to recall words and sentences.</string>
+    <string name="eeg_fourth_entorhinal_contents_8">- Deterioration of the right side: Difficult to recall visual information such as location, shape, and pattern.</string>
+
+    <string name="eeg_fourth_parahippocampal">Parahippocampal</string>
+    <string name="eeg_fourth_parahippocampal_contents_1">- It is essential to register and recall spatial information (where) in the hippocampus for episodic memory.</string>
+    <string name="eeg_fourth_parahippocampal_contents_2">- The left side is responsible for non-spatial information such as objects and people. </string>
+    <string name="eeg_fourth_parahippocampal_contents_3">- The right side is responsible for spatial information such as the venue, location, relationship between locations, and direction.</string>
+    <string name="eeg_fourth_parahippocampal_contents_4">- We may not recognize our colleagues from work once we run into them on the streets. This is due to the information about a colleague being stored along with the spatial information, the office.</string>
+    <string name="eeg_fourth_parahippocampal_contents_5">- Poor memory recall.</string>
+    <string name="eeg_fourth_parahippocampal_contents_6">- Deterioration of the left side: Difficult to recall non-spatial information such as objects and people.</string>
+    <string name="eeg_fourth_parahippocampal_contents_7">- Deterioration of the right side: Difficult to recall spatial information such as the venue, location, relationship between locations, and direction.</string>
+
+    <string name="eeg_fourth_insula">Insula</string>
+    <string name="eeg_fourth_insula_contents_1">- Involved in the control of internal sensations, hand-eye coordination, swallowing, and gastrointestinal motility.</string>
+    <string name="eeg_fourth_insula_contents_2">- A region that participates in various homeostatic functions related to survival, such as taste, visceral sense, and autonomic control.</string>
+    <string name="eeg_fourth_insula_contents_3">- Involved in recognition and understanding of internal and external situations, which enables self-awareness and social interaction.</string>
+    <string name="eeg_fourth_insula_contents_4">- Interoceptive processes help you identify what’s happening in your body, including whether you are hungry or full, cold or hot, or have a full bladder.</string>
+    <string name="eeg_fourth_insula_contents_5">- person evaluates themselves whether they are being treated fairly in society i.e.) feeling displeasure when your colleagues ignore your messages.</string>
+    <string name="eeg_fourth_insula_contents_6">- Poor control of emotions.</string>
+    <string name="eeg_fourth_insula_contents_7">- Possible autonomic ataxia.</string>
+    <string name="eeg_fourth_insula_contents_8">- A very slight touch may feel like a great pain.</string>
+    <string name="eeg_fourth_insula_contents_9">- Painful sensation when touching something cold or hot.</string>
+
+    <string name="eeg_fourth_postcentral">Postcentral</string>
+    <string name="eeg_fourth_postcentral_contents_1">- Processes somatosensory signals coming from all areas of the body.</string>
+    <string name="eeg_fourth_postcentral_contents_2">- Somatosensory sensations involve instantaneously removing our hands from hot objects such as a hot cup of tea, or momentarily avoiding objects approaching you suddenly such as a flying football.</string>
+    <string name="eeg_fourth_postcentral_contents_3">- Numb to pain.</string>
+    <string name="eeg_fourth_postcentral_contents_4">- Poor recognition of three-dimensional shapes.</string>
+    <string name="eeg_fourth_postcentral_contents_5">- Numb limbs.</string>
+
+    <string name="eeg_fourth_superior_parietal">Superior Parietal</string>
+    <string name="eeg_fourth_superior_parietal_contents_1">- Plays an important role in the integration of sensory input and motor movements, through recognition and maintenance of the body\'s current movement. </string>
+    <string name="eeg_fourth_superior_parietal_contents_2">- The left side is responsible for writing letters within the given space. </string>
+    <string name="eeg_fourth_superior_parietal_contents_3">- The right site is responsible for spatiotemporal processing</string>
+    <string name="eeg_fourth_superior_parietal_contents_4">- The left side: Writing letters.</string>
+    <string name="eeg_fourth_superior_parietal_contents_5">- The right side: Identifying spatial information to park a car.</string>
+    <string name="eeg_fourth_superior_parietal_contents_6">- Difficulties in sensory perception and translating it to movements.</string>
+    <string name="eeg_fourth_superior_parietal_contents_7">- The left side: Difficult to write letters in a line.</string>
+    <string name="eeg_fourth_superior_parietal_contents_8">- The right side: Poor awareness of spatial information and directional movement.</string>
+
+    <string name="eeg_fourth_inferior_parietal">Inferior Parietal</string>
+    <string name="eeg_fourth_inferior_parietal_contents_1">- Receives sensory information and processes actions, through the use of various cognitive functions including attention, language, and behavior processing.</string>
+    <string name="eeg_fourth_inferior_parietal_contents_2">- The left side is responsible for language-related functions such as generating and reading sentences or numeric comprehension.</string>
+    <string name="eeg_fourth_inferior_parietal_contents_3">- The right hemisphere is responsible for spatiotemporal processing through visual information.</string>
+    <string name="eeg_fourth_inferior_parietal_contents_4">- When the direction sign does not match where a person decides to go, they would consider the appropriate actions before turning the steering wheel.</string>
+    <string name="eeg_fourth_inferior_parietal_contents_5">- The left side: calculation or comprehension of texts from books.</string>
+    <string name="eeg_fourth_inferior_parietal_contents_6">- The right side: Identify the given space we can observe with our eyes.</string>
+    <string name="eeg_fourth_inferior_parietal_contents_7">- The left side: Difficult to process numbers and read text. </string>
+    <string name="eeg_fourth_inferior_parietal_contents_8">- The right side: Difficult to perform assembling tasks such as drawing or assembling toy blocks (constructional apraxia).</string>
+
+    <string name="eeg_fourth_supramarginal">Supramarginal</string>
+    <string name="eeg_fourth_supramarginal_contents_1">- Interprets touch sensation, perceives body position in space.</string>
+    <string name="eeg_fourth_supramarginal_contents_2">- The left side is responsible for word selection and language processing.</string>
+    <string name="eeg_fourth_supramarginal_contents_3">- The right side is responsible for empathizing with others\' emotions.</string>
+    <string name="eeg_fourth_supramarginal_contents_4">- When we enter our houses with the lights off, we can identify our location by touching the walls with our hands.</string>
+    <string name="eeg_fourth_supramarginal_contents_5">- Poor spatial perception.</string>
+    <string name="eeg_fourth_supramarginal_contents_6">- The left side: Difficulty selecting appropriate words.</string>
+    <string name="eeg_fourth_supramarginal_contents_7">- The right side: Difficulty understanding others’ emotions.</string>
+
+    <string name="eeg_fourth_precuneus">Precuneus</string>
+    <string name="eeg_fourth_precuneus_contents_1">- Related to self-image and self-esteem.</string>
+    <string name="eeg_fourth_precuneus_contents_2">- The left hemisphere is responsible for episodic memory.</string>
+    <string name="eeg_fourth_precuneus_contents_3">- The right hemisphere is responsible for spatiotemporal processing.</string>
+    <string name="eeg_fourth_precuneus_contents_4">- Responsible for spatiotemporal processing, such as how we see and identify spaces to park a car.</string>
+    <string name="eeg_fourth_precuneus_contents_5">- The experience and specific place we have been to on a holiday falls under episodic memory.</string>
+    <string name="eeg_fourth_precuneus_contents_6">- Self-consciousness you have about yourself, such as ‘I am tall’ and ‘I have high self-esteem.</string>
+    <string name="eeg_fourth_precuneus_contents_7">- Difficulties in self-insight.</string>
+    <string name="eeg_fourth_precuneus_contents_8">- The left side: Difficulty integrating memory and environmental information.</string>
+    <string name="eeg_fourth_precuneus_contents_9">- The right side: Difficulties in spatiotemporal processing.</string>
+
+    <string name="eeg_fourth_posterior_cingulate">Posterior Cingulate</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_1">- Metacognition (active when relaxed and immersed in your inner thoughts and feelings ).</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_2">- Also Involved in learning, memory, reward, and task participation. Performance of working memory decreases once the posterior cingulate cortex is activated.</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_3">- The left side is responsible for semantic processing.</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_4">- The right side is responsible for episodic processing.</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_5">- The left side: Semantic processing of the word \'cat\'.</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_6">- The right side: Episodic processing of how the cat\'s fur felt on the skin.</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_7">- The left side: Poor memory.</string>
+    <string name="eeg_fourth_posterior_cingulate_contents_8">- The right side: Poor spatial perception.</string>
+
+    <string name="eeg_fourth_lateral_occipital">Lateral Occipital</string>
+    <string name="eeg_fourth_lateral_occipital_contents_1">- Recognition of an object and imagining its shape.</string>
+    <string name="eeg_fourth_lateral_occipital_contents_2">- We have an image that naturally comes to our minds when we hear the word ‘apple’.</string>
+    <string name="eeg_fourth_lateral_occipital_contents_3">- Poor visual perception.</string>
+
+    <string name="eeg_fourth_cuneus">Cuneus</string>
+    <string name="eeg_fourth_cuneus_contents_1">- Processes light intensity of an object along with other visuospatial analysis.</string>
+    <string name="eeg_fourth_cuneus_contents_2">- Responsible for visuospatial working memory.</string>
+    <string name="eeg_fourth_cuneus_contents_3">- We can immediately recognize an apple on a table.</string>
+    <string name="eeg_fourth_cuneus_contents_4">- Poor visual perception.</string>
+    <string name="eeg_fourth_cuneus_contents_5">- Possible hallucinations in severe cases.</string>
+
+    <string name="eeg_fourth_pericalcarine">Pericalcarine</string>
+    <string name="eeg_fourth_pericalcarine_contents_1">- Responsible for primary processing of visual information.</string>
+    <string name="eeg_fourth_pericalcarine_contents_2">- Able to recognize whether an object is moving or stationary, as well as its shape, color, and texture.</string>
+    <string name="eeg_fourth_pericalcarine_contents_3">- Information such as the movement, shape, and color of an object can be recognized. i.e.) a green car is entering the right alley at high-speed</string>
+    <string name="eeg_fourth_pericalcarine_contents_4">- Poor visual perception.</string>
+    <string name="eeg_fourth_pericalcarine_contents_5">- Poor recognition of the shape and movement of objects.</string>
+
+    <string name="eeg_fourth_lingual">Lingual</string>
+    <string name="eeg_fourth_lingual_contents_1">- Recognize the letters and texts we use.</string>
+    <string name="eeg_fourth_lingual_contents_2">- Responsible for matching visual information with the previously memorized information.It is crucial for the identification and recognition of the word.</string>
+    <string name="eeg_fourth_lingual_contents_3">- Contributes to visualization of a person\'s dream.</string>
+    <string name="eeg_fourth_lingual_contents_4">- If the intelligence level is developed normally, the person feels comfortable reading and writing letters.</string>
+    <string name="eeg_fourth_lingual_contents_5">- Difficulties reading text i.e., dyslexia.</string>
+    <string name="eeg_fourth_lingual_contents_6">- Visual snow syndrome.</string>
+
+    <string name="input_delete_client_message">Enter password</string>
+    <string name="create_user_info_contents">A new supervisor has been registered.\n An ID/Password will be sent to the registered Email.</string>
+    <string name="create_user_info_error_message">The license number limits are up to 50 characters.</string>
+    <string name="delete_user_message">The account has been successfully deleted.</string>
+
+    <string name="select_date_error">The start date must be before the end date</string>
+    <string name="qna_backpressed_error">The content will not be saved if you leave this page. Do you want to continue?</string>
+    <string name="select_search_message">Please select your search condition</string>
+
+    <string name="alert_dialog_screen_ratio">Please adjust your screen size for a proper compatibility with iSyncWave at .\n [Setting] > [Display] > {Screen zoom] > [2nd Size]</string>
+    <string name="secure_therapy_pw_dialog_message">Enter the administrator\'s password to begin NIR-LED Care</string>
+
+    <string name="edf_loading_dialog_1">Generating PPG EDF file</string>
+    <string name="edf_loading_dialog_2">Generating EC EDF file</string>
+    <string name="edf_loading_dialog_3">Generating EO EDF file</string>
+    <string name="edf_loading_dialog_4">Uploading data</string>
+    <string name="edf_loading_dialog_5">Downloading data</string>
+
+    <string name="service_title">You can file for detailed inquiry and questions for device and warrenties at our website\'s Customer Support</string>
+
+    <string name="service_phone_title">Contact us at</string>
+    <string name="page_qna_title">File an inquiry at</string>
+
+    <string name="service_phone_title_1">+82-1533-4080</string>
+    <string name="service_phone_title_2">Operating hours are from 9:00am - 18:00pm KST (Lunch between 12:00 - 13:00 pm)</string>
+
+    <string name="service_qna_contents">You can file for inquiry through iSyncBrain website at [Community - Answers - File new inquiry]</string>
+    <string name="service_qna_contents_url">https://www.imedisync.com/supports/customer-support/</string>
+
+    <string name="main_upload_message_fail">No files have been selected for upload</string>
+    <string name="main_upload_message_success">Upload has been completed successfully</string>
+    <string name="main_upload_title">data upload</string>
+    <string name="main_upload_sub_title">There is data that has not been uploaded</string>
+    <string name="personal_info_agreement_sign_draw_error">The application require your signature to confirm the consent in regard to the Privacy Act</string>
+    <string name="therapy_stop_message">Are you sure you want to stop therapy?</string>
+    <string name="select_all_text">Select all Area</string>
+    <string name="select_cancle_all_text">Deselect</string>
+
+    <string name="therapy_backpressed_text">Would you like to quit NIR-LED Care?</string>
+    <string name="remaining_time">Remaining time</string>
+    <string name="data_upload_title_upload">Upload</string>
+    <string name="data_upload_title_upload_title">You have been disconnected due to a weak signal connection. An existing data still needs to be uploaded.</string>
+    <string name="data_upload_title_uploading">Previously selected data is still uploading</string>
+    <string name="data_upload_title_uploading_sucess">Upload has been completed successfully</string>
+
+    <string name="therapy_hint_text_select_time"><![CDATA[<font color=\'#3ebcbd\'>In the Custom Mode,</font>]]><![CDATA[<font color=\'#ffffff\'> you can select "<br>"the frequency, NIR-LED Care time and BGM.</font>]]></string>
+    <string name="therapy_hint_text_select_radio">The preferrerd area will be activated\nonce the selection is made.</string>
+    <string name="therapy_hint_text_select_all">
+        <![CDATA[<font color=\'#ffffff\'>Click the </font>]]>
+        <![CDATA[<font color=\'#3ebcbd\'>Select all Area </font>]]>
+        <![CDATA[<font color=\'#ffffff\'>option "<br>"if you would like NIR-LED Care for all areas.</font>]]>
+    </string>
+    <string name="therapy_hint_text_select_start">
+        <![CDATA[<font color=\'#ffffff\'>Once set up is complete, "<br>"NIR-LED Care will begin by pressing"<br/>"</font>]]>
+        <![CDATA[<font color=\'#3ebcbd\'>Start. </font>]]>
+    </string>
+
+    <string name="app_authority_popup_select_title">"<b>"Setting > Application Management > iSync-Device"</b>"You can change permission settings</string>
+    <string name="therapy_text_user_select">Custom Mode</string>
+    <string name="therapy_text_user_doctor_doctor">Prescription Mode</string>
+    <string name="therapy_text_1">Select the suitable mode for your client.</string>
+
+    <string name="bgm_title">BGM</string>
+    <string name="bgm_sub_1">BGM OFF</string>
+    <string name="bgm_sub_2">BGM ON</string>
+
+    <string name="therapy_select_bgm">Select the BGM</string>
+    <string name="therapy_select_time_message">Select the time</string>
+    <string name="alert_agree_end_message">Do you want to finish the Consent for the Use of Personal Information?</string>
+
+    <string name="therapy_backpressed_text_end">Would you like to quit NIR-LED Care?</string>
+
+    <string name="button_department_text">Management of department/team</string>
+    <string name="page_add_department_text">Adding new a department/team</string>
+    <string name="page_add_department_title_text_2">Registered department/team status</string>
+    <string name="page_add_department_title_text_delete">Delete</string>
+    <string name="page_add_department_title_text_1">Department/Team</string>
+    <string name="page_add_department_title_hint"><font size="16">Please type in the division or department/team.</font></string>
+
+    <string name="page_add_department_title_ex">Please type in the contents.</string>
+    <string name="page_add_department_text_title">Adding a department/team</string>
+    <string name="page_add_department_text_input_name">Name of the\ndepartment/team</string>
+    <string name="page_add_department_confrim">Registration</string>
+
+    <string name="create_user_email_title">Email (ID)</string>
+    <string name="create_user_email_hint"><font size="16">Please enter your email. (Same as ID)</font></string>
+    <string name="create_email_error_message">Invalid email address.</string>
+    <string name="create_user_division_title">Division</string>
+    <string name="create_user_position_title">Position</string>
+
+    <string name="create_user_name_title">Name</string>
+    <string name="confirm_email_double_check">Double check</string>
+    <string name="email_hint_dialog_text">A temporary password will be\nsent to your email.</string>
+    <string name="confirm_input_name">Please Input your name.</string>
+    <string name="dropdown_select_hint">Please select an item.</string>
+    <string name="create_phone_error_message">Invalid phone number.</string>
+    <string name="create_name_error_message">Incorrect input.</string>
+    <string name="email_hint_double_check_error">Please double check your email.</string>
+    <string name="email_hint_double_check_success">Your email is available.</string>
+    <string name="create_phone_hint"><font size="16">Please enter the phone number without "-"</font></string>
+    <string name="setting_user_id_title">id</string>
+    <string name="setting_user_move_card">edit</string>
+    <string name="patient_card_delete_button">delete</string>
+    <string name="patient_card_delete_text">Do you want to delete the patient?</string>
+    <string name="department_limit_text">Department name can be from 2 to 20 characters.</string>
+    <string name="button_department_text_add"><font size="16">Management of\ndepartment/team</font></string>
+    <string name="create_user_back_pressed">There is content being written. Do you want to cancel and return?</string>
+    <string name="select_product_title">Select analysis</string>
+    <string name="select_product_button">Select</string>
+
+    <string name="payment_enable_model_410101">After registering your card, you can use the service.</string>
+    <string name="payment_enable_model_410102">After purchasing the package, you can use the service.</string>
+    <string name="payment_enable_model_410103">Service unavailable due to unpaid.</string>
+    <string name="payment_enable_model_410103_contents">There is an unpaid record.</string>
+    <string name="payment_enable_model_contents">Service expiration date</string>
+
+    <string name="enum_eeg">EEG analysis</string>
+    <string name="enum_egn">EEG Norm</string>
+    <string name="enum_ees">EEG summary</string>
+    <string name="enum_pes">EEG summary report for public Institutions</string>
+    <string name="enum_phs">HRV summary report for public Institutions</string>
+    <string name="enum_3d">EEG 3D &amp; ROI</string>
+    <string name="enum_n3r">EEG Norm 3D &amp; ROI</string>
+    <string name="enum_aes">Advanced summary</string>
+    <string name="enum_mci">Prediction of MCI</string>
+    <string name="enum_hrv">HRV analysis</string>
+    <string name="enum_hrs">HRV summary</string>
+    <string name="enum_edf">EDF</string>
+
+    <string name="enum_eeg_EEG">EEG analysis</string>
+    <string name="enum_egn_EGN">EEG Norm</string>
+    <string name="enum_ees_EES">EEG summary</string>
+    <string name="enum_3d_3D">EEG 3D &amp; ROI</string>
+    <string name="enum_n3r_N3R">EEG Norm 3D &amp; ROI</string>
+    <string name="enum_aes_AES">Advanced EEG summary</string>
+    <string name="enum_mci_MCI">Prediction of MCI</string>
+    <string name="enum_hrv_HRV">HRV analysis</string>
+    <string name="enum_hrs_HRS">HRV summary</string>
+    <string name="enum_edf_EDF">EDF</string>
+    <string name="enum_pes_PES">EEG summary report for public Institutions</string>
+    <string name="enum_phs_PHS">HRV summary report for public Institutions</string>
+
+    <string name="select_product_package_type">PRE</string>
+    <string name="select_product_package_type_count_title">Remaining number of uses</string>
+    <string name="select_product_package_type_button">Proceed</string>
+    <string name="select_product_package_type_error">No item selected.</string>
+    <string name="select_product_package_type_count_error">The purchased package has expired.</string>
+    <string name="eeg_result_select_product_title">Analysis items</string>
+    <string name="eeg_result_message">※ The summary report provides analysis results based on the information at the time of measurement. If you change customer\'s personal information after completion of analysis, please reanalyze through iSyncBrain and check the result.</string>
+    <string name="eeg_result_hrv_error_message_alert">The measured HRV data cannot be analyzed. Please measure again.</string>
+
+    <string name="sign_up_institute_name">Institute Name</string>
+    <string name="sign_up_hospital_name">Hospital(institute) Name</string>
+    <string name="sign_up_personal_user">Individual User</string>
+    <string name="sign_up_required_hospital_name">Hospital (institution) name is required.</string>
+    <string name="sign_up_Owner_name">Name</string>
+    <string name="sign_up_first_name">First Name</string>
+    <string name="sign_up_last_name">Last Name</string>
+    <string name="sign_up_required_first_name">First Name value required.</string>
+    <string name="sign_up_required_last_name">Last name value required.</string>
+    <string name="sign_up_hint_email_address">Enter your email (ID)</string>
+    <string name="sign_up_check_email_address">Please check your email address.</string>
+    <string name="sign_up_send_verification">Send verification code</string>
+    <string name="sign_up_verification_code">Verification code</string>
+    <string name="sign_up_password">Password</string>
+    <string name="sign_up_confirm">Password Confirmation</string>
+    <string name="sign_up_confirm_password">Password Confirmation</string>
+    <string name="sign_up_check_password">Passwords must be 8 to 30 characters long by combining all three special characters/numbers/English characters.</string>
+    <string name="sign_up_re_enter_password">Please re-enter password.</string>
+    <string name="sign_up_country">Country</string>
+    <string name="sign_up_mandatory_country">Country selection is mandatory.</string>
+    <string name="sign_up_phone_number">Phone number</string>
+    <string name="sign_up_hint_phone_number">Phone number</string>
+    <string name="sign_up_required_phone_number">Phone number value required.</string>
+    <string name="sign_up_address">Address</string>
+    <string name="sign_up_required_address">Address value required.</string>
+    <string name="sign_up_industry">Industry Category</string>
+    <string name="sign_up_required_industry">Industry Category selection is mandatory.</string>
+    <string name="sign_up_required_industry_detail">Detailed Industry Category selection is mandatory.</string>
+    <string name="sign_up_industry_detail">Detailed Industry Category</string>
+    <string name="sign_up_business_license_number">Business license number</string>
+    <string name="sign_up_enter_business_license_number">Business license number</string>
+    <string name="sign_up_nursing_institution_number">Nursing Institution Number</string>
+    <string name="sign_up_enter_nursing_institution_number">Nursing Institution Number</string>
+    <string name="sign_up_master_registration">Master Registration</string>
+    <string name="sign_up_registration_description_1">Membership registration has been completed with your email address.\n%s</string>
+    <string name="sign_up_registration_description_2">After logging in with the given email (ID) and password, you can use the service by connecting to iSyncWave(Helmet).</string>
+
+    <string name="sign_up_privacy_policy_agreement">I agree to the collection and use personal information above(required)</string>
+    <string name="sign_up_terms_policy_agreement">I agree to the terms &amp; conditions</string>
+
+
+    <string name="sign_up_send_verification_email_alert_message">A verification code has been send to your email</string>
+    <string name="sign_up_privacy_ploicy_agree_alert_message">You cannot come with access to the payment site.</string>
+    <string name="sign_up_terms_ploicy_agree_alert_message">Please agree to our terms of service.</string>
+    <string name="sign_up_verification_alert_message">Verification has failed. Please check the verification code again</string>
+    <string name="sign_up_verification_expired_message">The validity period has expired.</string>
+    <string name="sign_up_verification_complete_message">Verification has been completed.</string>V
+    <string name="sign_up_title">Master Profile</string>
+    <string name="find_email_title">Find ID (Email)</string>
+    <string name="warning_null_verification_number">Enter verification code.</string>
+    <string name="alert_sign_up_end_message">Are you sure you want to exit the "Enter the user information" page?</string>
+    <string name="alert_find_email_end_message">Are you sure you want to exit the "Find your email(ID)" page?</string>
+
+    <string name="measurement_start">Measurement</string>
+
+    <string name="measurement_recording_time">Recording time</string>
+    <string name="measurement_set_scale">Scale Adjustment</string>
+
+    <string name="check_mode_therapy_start_button">It is currently set to prescription mode. Would you like to begin NIR-LED Care?</string>
+    <string name="therapy_start_button_not_found_mode">There is no record of prior prescriptions.\nPlease check again.</string>
+
+    <string name="error_find_email_not_found_user">No users were found matching the information provided.</string>
+    <string name="error_sign_up_email_already_exists">This email already exists.</string>
+
+    <string name="eeg_result_eeg_error_message_alert">The measured EEG data cannot be analyzed.\nPlease measure again.</string>
+    <string name="eeg_result_mci_error_message_alert">The measured MCI data cannot be analyzed.\nPlease measure again.</string>
+
+    <string name="page_not_fond">The following page could not be found. Please try it later.</string>
+
+    <string name="local_chart_sub_date">Recorded date</string>
+    <string name="local_chart_sub_analysis">Analysis items</string>
+    <string name="isync_edit_result_upload">Start analyzing</string>
+    <string name="low_data_list_property">Subject</string>
+    <string name="isync_edit_result_delete">Delete</string>
+    <string name="low_data_list_file_name">File name</string>
+    <string name="low_data_list_replay_eeg">EEG replay</string>
+    <string name="low_data_list_replay">Replay</string>
+    <string name="pop_up_message_chart_data_delete">Would you like to delete the file?</string>
+    <string name="pop_up_message_chart_data_upload">Would you like to analyze the file?</string>
+
+    <string name="security_error_room_chart_data_message">The saved file has been damaged by external access.</string>
+    <string name="search_date_error_message">Invalid date format</string>
+    <string name="select_data_error_message">Please select an item.</string>
+
+    <string name="measure_file_make_complete_upload_popup">The file has been saved.\nDo you want to analyze it right away?\n(You can analyze it in the EEG measurement menu later.)</string>
+    <string name="low_data_user_name">Name</string>
+    <string name="low_data_chart_number">Chart No.</string>
+    <string name="setting_service_location_ble">Location information is needed to use Bluetooth.\nThe location information button is off, so please turn on the location information.</string>
+
+
+    <string name="ble_raw_save_title">EEG Data</string>
+    <string name="select_width_title">Horizontal</string>
+    <string name="select_height_title">Vertical</string>
+
+    <string name="measure_eeg_title">EEG Test</string>
+    <string name="measure_start_info_toast_text">Measuring recording</string>
+
+    <string name="stop_measure_toast_message">Stop measuring</string>
+    <string name="start_measure_toast_message">Measuring Start</string>
+    <string name="stop_measure_start_info_toast_text">Stop Recording</string>
+    <string name="measure_end_title_text">Stop recording and save?</string>
+    <string name="measure_min_time_fail_text">You must record at least 30 sec. before saving.</string>
+
+    <string name="measure_min_time_fail_text_EC">EC must be recorded at least 30 sec. before saving.</string>
+    <string name="measure_min_time_fail_text_EO">EO must be recorded at least 30 sec. before saving.</string>
+    <string name="measure_min_time_fail_text_PPG">PPG must be recorded at least 30 sec. before saving.</string>
+
+    <string name="alert_save_type_override">Overwrite</string>
+    <string name="alert_save_type_new">Save New</string>
+    <string name="alert_save_file_name">File Name</string>
+    <string name="alert_save_file_name_hint">Please enter a file name.</string>
+    <string name="alert_save_file_name_error_hint">up to 50 characters</string>
+
+    <string name="alert_save_file_name_error_empty">This name is not allowed.</string>
+    <string name="alert_save_file_name_error_exist">File already exist.</string>
+
+    <string name="alert_save_file_name_title">File name : </string>
+
+    <string name="eeg_measure_setting_tab_mode_title">Mode</string>
+
+    <string name="eeg_measure_setting_time_title">Time Setting</string>
+    <string name="eeg_measure_setting_countup_title">Continuous measurement</string>
+    <string name="eeg_measure_setting_time_countup_title">Time measurement</string>
+
+    <string name="eeg_measure_setting_ppg_radio">View PPG</string>
+    <string name="eeg_measure_setting_scale_title">Scale</string>
+
+    <string name="change_measure_type_eo">Eye Open</string>
+    <string name="change_measure_type_ec">Eye Close</string>
+
+    <string name="tab_record_type">R\nE\nC\nO\nR\nD\nI\nN\nG\n\nS\nT\nA\nR\nT</string>
+    <string name="tab_close_type">E\nY\nE\n\nC\nL\nO\nS\nE</string>
+    <string name="tab_open_type">E\nY\nE\n\nO\nP\nE\nN</string>
+
+    <string name="not_recording">NOT\nRECORDING</string>
+    <string name="notch_filter">Notch Filter</string>
+
+    <string name="width_basic">1 X</string>
+    <string name="impedance_red_dialog">The impedance is high so it is showing red. If the impedance is high, measurement errers or brain wave signal quality may decrease. Would you like to stop the impedance check and continue?</string>
+
+    <string name="last_measure_date">Last Measurement</string>
+    <string name="list_chart_num">Chart No.</string>
+
+    <string name="input_name_hint">enter it</string>
+    <string name="measure_exit">Stop measuring without saving?</string>
+    <string name="change_range_alert">Do you want to save your changes?</string>
+    <string name="data_save_dialog_message">Data saving</string>
+
+    <string name="send_email_info_error">%s\'s e-mail is not registered.\nWould you like to continue after registration?</string>
+    <string name="send_email_info">Would you like to send measurment results to %s by e-mail ?</string>
+    <string name="send_email_info_toast">E-mail sent.</string>
+
+    <string name="dialog_confirm_guide_text">Before starting a measurement, please make sure the name(\'%s\') of the test subject once again.</string>
+    <string name="chart_number_input_hint">Enter a chart number.</string>
+    <string name="chart_email_input_hint">Enter your email address.</string>
+
+    <string name="isync_create_input_phone_hint"><font size="18">Enter your phone number.</font></string>
+    <string name="tab_2">Raw data</string>
+
+    <string name="search_country_none">The country is not available on the list</string>
+    <string name="search_hint">Search</string>
+
+
+    <string name="edit_save">Complete</string>
+    <string name="edit_button">Edit</string>
+
+    <string name="edit_delete_message">Are you sure you want to permanently delete the selected area?</string>
+    <string name="edit_save_range_message">Save your edits.</string>
+    <string name="edit_save_select_range_message">Save New with selected area?\nOverwrite?</string>
+    <string name="edit_save_message">Save is complete.\nContinue analyzing?</string>
+    <string name="edit_post_request">Analysis</string>
+
+    <string name="eeg_measure_setting_title">setting</string>
+    <string name="eeg_measure_setting_sub_title1">Setting type</string>
+    <string name="eeg_measure_setting_select1">continuous measurement</string>
+    <string name="eeg_measure_setting_select2">timer measurement</string>
+    <string name="eeg_measure_setting_sub_title2">Selection of measurement item</string>
+    <string name="eeg_measure_setting_sub_title3">During measurement, the status of EC,EO can be changed through the event function.</string>
+    <string name="eeg_measure_setting_contents_title1">Measurement contents</string>
+    <string name="eeg_measure_setting_contents_eo">Measuring with EEG EO</string>
+    <string name="eeg_measure_setting_contents_ec">Measuring with EEG EC</string>
+    <string name="eeg_measure_setting_contents_title2">Set</string>
+    <string name="eeg_measure_setting_contents_title3">Measuring time</string>
+    <string name="eeg_measure_setting_sub_title4">Controller</string>
+    <string name="eeg_measure_setting_contents_title4">Vertical Controller</string>
+    <string name="eeg_measure_setting_contents_title5">Horizontal Controller</string>
+
+    <string name="eeg_measure_sub_title">View Edit</string>
+
+    <string name="eeg_edit_hint_title">Select Area</string>
+    <string name="eeg_edit_hint_contents"><![CDATA[<font color=\'#5FC9C5\'>Touch 1 </font>]]><![CDATA[<font color=\'#444b52\'>and</font>]]>
+    <![CDATA[<font color=\'#FF6A6A\'>2</font><font color=\'#444b52\'>of the desired part of the measurement screen graph to select the area.</font>]]></string>
+
+    <string name="eeg_never_see_title">Do not watch it again.</string>
+
+    <string name="eeg_edit_duplicate_range">Already been selected.</string>
+    <string name="eeg_edit_cut_alert_msg">Cuts the selected area.\nContinue?</string>
+    <string name="eeg_edit_cut_done">Cutting</string>
+    <string name="eeg_edit_cut_cancel">Cancel</string>
+    <string name="eeg_edit_save_alert_msg">Saved the edited data.\nPlease select a storage method.</string>
+    <string name="eeg_edit_restore_alert_msg">The edited data will be restored.\nDo you want to proceed?</string>
+    <string name="eeg_edit_restore_done">Restore</string>
+    <string name="eeg_edit_restore_cancel">Cancel</string>
+
+    <string name="eeg_edit_data_length_error_few">Data needs at least 30 sec. to analyze</string>
+    <string name="eeg_edit_data_length_error_many">Please choose less than 4 min.</string>
+
+    <string name="result_menu_analysis">Analysis Results</string>
+    <string name="result_menu_led_care">NIR-LED Care</string>
+    <string name="result_menu_measure">Measurement Results</string>
+
+    <string name="result_item_replay_cleaned_eeg">Cleaned EEG</string>
+    <string name="result_item_replay_raw_eeg">Raw EEG</string>
+
+
+    <string name="eeg_setting_ec_eo_error">Choose one more of EC or EO.</string>
+
+    <string name="eeg_notch_filter_text">Notch filter</string>
+    <string name="eeg_measure_skip_msg">Do you want to skip the remaining time and preceed to the next mode ?</string>
+    <string name="eeg_measure_skip_yes">change</string>
+    <string name="eeg_measure_skip_no">Cancel</string>
+
+    <string name="select_preview_title"><![CDATA[<font color=\'#4E5D6A\'>Preview selected area </font>]]><![CDATA[<font color=\'#10CFC9\'>to save</font>]]></string>
+    <string name="select_preview_hint">Preview of selected area.</string>
+    <string name="select_preview_close_button">Close</string>
+    <string name="select_preview_close_save">Save</string>
+
+    <string name="delete_preview_title">Preview excluding deleted areas.</string>
+    <string name="delete_preview_hint">Preview excluding unnecessary areas</string>
+
+    <string name="controller_to_be">coming soon</string>
+    <string name="select_height_scale_title">Vertical Scale</string>
+    <string name="setting_dialog_title">Settings</string>
+    <string name="setting_dialog_measure_type">Setting type</string>
+    <string name="measure_timestamp_soon">More functions are coming soon.</string>
+
+    <string name="event_text_title">Event</string>
+    <string name="event_more_title">View More</string>
+    <string name="eeg_cut_success">Cut it</string>
+    <string name="eeg_cut_save_success">Save collected area.\nContinue?</string>
+    <string name="eeg_cut_save_preview">Preview</string>
+    <string name="file_save_error">Please Try Again</string>
+
+    <string name="event_title">Measurement Status</string>
+    <string name="event_dialog_contents">More functions are coming soon.</string>
+
+    <string name="local_upload_title">Server upload</string>
+
+    <string name="local_upload_title_status_s">Complete</string>
+
+    <string name="setting_result_eeg_title">Analysis Results</string>
+    <string name="setting_cleaned_eeg">In preparing</string>
+
+    <string name="ic_setting_result_delete">Delete</string>
+    <string name="ic_setting_result_upload">Upload</string>
+    <string name="upload_select_hint">Please, Select items</string>
+    <string name="im_start_measure_button">Start</string>
+    <string name="eceo_convert_soon">The mode will be convert soon. </string>
+
+    <string name="ec_first">Please select the Eyes Closed</string>
+    <string name="eo_first">Please select the Eyes Opened</string>
+
+    <string name="eeg_eyes_order">Choose the\nEC or EO</string>
+    <string name="eeg_eye_close_first">EEG EC First</string>
+    <string name="eeg_eye_open_first">EEG EO First</string>
+
+    <string name="ongoing_led_care_stop">Are you sure you want to stop the LED care in progress?</string>
+    <string name="ongoing_led_care_end">Do you want to exit the NIR-LED care in progress and return to the previous screen?</string>
+
+    <string name="therapy_timer_dialog_text">Time</string>
+    <string name="therapy_fragment_hz_text">Frequency</string>
+
+    <string name="therapy_pause_toast">During pause frequency, time, and prescription parts can be changed</string>
+    <string name="therapy_backpress_befor_start">Are you sure you want to go previous screen?</string>
+    <string name="therapy_backpress_complete">LED care has been completed. Would you like to go back to the previous screen?</string>
+    <string name="therapy_stop">Stop</string>
+    <string name="result_ile">%ile</string>
+    <string name="result_ppg_case_contour_title">This 2D HRV analysis indicates your heart is</string>
+
+
+    <string name="group_setting">"그룹 설정"</string>
+    <string name="isync_eeg_pbm_information_mode_doctor">"처방된 모드로 근적외선-LED 케어를 진행합니다\niSyncWave(을)를 밀착되도록 착용해 주세요."</string>
+
+</resources>

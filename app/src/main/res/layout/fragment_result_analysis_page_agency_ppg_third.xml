@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.resultMenu.treatmentAnalysisPage.detail.ppgAgency.ResultAgencyPPGAnalysisPageThird" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/profileFragment_Layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:clickable="true"
+        android:onClick="@{fragment::menuBack}"
+        android:paddingLeft="@dimen/iMeisync_DP_150"
+        android:paddingRight="@dimen/iMeisync_DP_150"
+        android:splitMotionEvents="false">
+
+        <TextView
+            android:id="@+id/summary_title_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_030"
+            android:fontFamily="@font/notobold"
+            android:text="@string/result_detail_text_ppg_third_page_title"
+            android:textColor="@color/color_4e5d6a"
+            android:textSize="@dimen/iMeisync_DP_024" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/summary_title_3"
+            android:layout_marginLeft="@dimen/iMeisync_DP_030"
+            android:layout_marginTop="@dimen/iMeisync_DP_010"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/layout_01"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginRight="@dimen/iMeisync_DP_007"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/depression_img"
+                        android:layout_width="@dimen/iMeisync_DP_155"
+                        android:layout_height="@dimen/iMeisync_DP_161"
+                        android:layout_gravity="center"
+                        android:fontFamily="@font/notobold"
+                        android:gravity="center"
+                        android:text="@string/result_ppg_sub_title_3"
+                        android:textColor="@color/common_white"
+                        android:textSize="@dimen/iMeisync_DP_018" />
+
+                    <TextView
+                        android:id="@+id/depression_img_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/iMeisync_DP_020"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="-26dp"
+                        android:fontFamily="@font/notobold"
+                        android:gravity="center"
+                        android:text="@string/result_detail_text_ppg_third_page_depression_01"
+                        android:textColor="@color/color_40a798"
+                        android:textSize="@dimen/iMeisync_DP_015" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_050"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/depression_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_015"
+                        android:fontFamily="@font/notobold"
+                        android:text="@string/result_detail_text_ppg_third_page_patient_depression_title"
+                        android:textColor="@color/color_44a5a6"
+                        android:textSize="@dimen/iMeisync_DP_019" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/depression_description"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/notobold"
+                            android:lineHeight="@dimen/iMeisync_DP_028"
+                            android:text=""
+                            android:textColor="@color/color_3c4b58"
+                            android:textSize="@dimen/iMeisync_DP_018" />
+
+                    </LinearLayout>
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_010"
+                        android:lineHeight="@dimen/iMeisync_DP_028"
+                        android:text="@string/result_detail_text_ppg_third_page_patient_depression_description"
+                        android:textColor="@color/color_191a17"
+                        android:textSize="@dimen/iMeisync_DP_018" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layout_02"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="@dimen/iMeisync_DP_030"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/anxiety_img"
+                            android:layout_width="@dimen/iMeisync_DP_155"
+                            android:layout_height="@dimen/iMeisync_DP_161"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/notobold"
+                            android:gravity="center"
+                            android:text="@string/result_ppg_sub_title_3"
+                            android:textColor="@color/common_white"
+                            android:textSize="@dimen/iMeisync_DP_018" />
+
+                        <TextView
+                            android:id="@+id/anxiety_img_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/iMeisync_DP_020"
+                            android:layout_gravity="center"
+                            android:layout_marginTop="-26dp"
+                            android:fontFamily="@font/notobold"
+                            android:gravity="center"
+                            android:text="@string/result_detail_text_ppg_third_page_anxiety_01"
+                            android:textColor="@color/color_40a798"
+                            android:textSize="@dimen/iMeisync_DP_015" />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_050"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/anxiety_text"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/iMeisync_DP_005"
+                            android:fontFamily="@font/notobold"
+                            android:text="@string/result_detail_text_ppg_third_page_patient_anxiety_title"
+                            android:textColor="@color/color_44a5a6"
+                            android:textSize="@dimen/iMeisync_DP_019" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/iMeisync_DP_010"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/anxiety_description"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/notobold"
+                                android:lineHeight="@dimen/iMeisync_DP_028"
+                                android:text=""
+                                android:textColor="@color/color_3c4b58"
+                                android:textSize="@dimen/iMeisync_DP_018" />
+
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/iMeisync_DP_013"
+                            android:lineHeight="@dimen/iMeisync_DP_028"
+                            android:text="@string/result_detail_text_ppg_third_page_patient_anxiety_description"
+                            android:textColor="@color/color_191a17"
+                            android:textSize="@dimen/iMeisync_DP_018" />
+
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+    </RelativeLayout>
+</layout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/create_account_button_center_color" />
+            <stroke android:width="@dimen/iMeisync_DP_001_5" android:color="@color/color_dbe2ed" />
+            <corners android:radius="@dimen/iMeisync_DP_010" />
+        </shape>
+    </item>
+</selector>

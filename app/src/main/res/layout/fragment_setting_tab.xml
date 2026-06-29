@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/productBox"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/iMeisync_DP_024"
+        android:background="#DBE2ED"
+        android:paddingLeft="@dimen/iMeisync_DP_020"
+        android:paddingRight="@dimen/iMeisync_DP_020"
+        android:paddingBottom="@dimen/iMeisync_DP_010">
+
+        <TextView
+            android:id="@+id/modeTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_016"
+            android:text="@string/eeg_measure_setting_tab_mode_title"
+            android:textColor="#4E5D6A"
+            android:textSize="@dimen/iMeisync_DP_011"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <CheckBox
+            android:id="@+id/eegCheckBox"
+            android:layout_width="@dimen/iMeisync_DP_017"
+            android:layout_height="@dimen/iMeisync_DP_017"
+            android:layout_marginTop="@dimen/iMeisync_DP_010"
+            android:background="@drawable/selector_number_tog_check"
+            android:button="@null"
+            android:checked="true"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/modeTitle" />
+
+        <TextView
+            android:id="@+id/eegTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/iMeisync_DP_010"
+            android:textColor="@drawable/selector_title_setting_font_color"
+            android:textSize="@dimen/iMeisync_DP_013"
+            app:layout_constraintBottom_toBottomOf="@+id/eegCheckBox"
+            app:layout_constraintLeft_toRightOf="@+id/eegCheckBox"
+            app:layout_constraintTop_toTopOf="@+id/eegCheckBox" />
+
+        <RadioGroup
+            android:id="@+id/ecEoRadioGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_010"
+            android:orientation="horizontal"
+            android:duplicateParentState="true"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/eegCheckBox">
+
+            <RadioButton
+                android:id="@+id/ecRadioButton"
+                android:layout_width="@dimen/iMeisync_DP_088"
+                android:layout_height="@dimen/iMeisync_DP_032"
+                android:background="@drawable/selector_ec_radio_button_check"
+                android:button="@null"
+                android:checked="true"
+                android:gravity="center"
+                android:textColor="@drawable/selector_eceo_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_011"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/eoRadioButton"
+                android:layout_width="@dimen/iMeisync_DP_088"
+                android:layout_height="32dp"
+                android:background="@drawable/selector_eo_radio_button_check"
+                android:button="@null"
+                android:gravity="center"
+                android:textColor="@drawable/selector_eceo_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_011"
+                android:textStyle="bold" />
+        </RadioGroup>
+
+        <CheckBox
+            android:id="@+id/ppgCheckBox"
+            android:layout_width="@dimen/iMeisync_DP_017"
+            android:layout_height="@dimen/iMeisync_DP_017"
+            android:layout_marginTop="@dimen/iMeisync_DP_010"
+            android:background="@drawable/selector_number_tog_check"
+            android:button="@null"
+            android:checked="true"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ecEoRadioGroup" />
+
+        <TextView
+            android:id="@+id/ppgCheckTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/iMeisync_DP_010"
+            android:textColor="@drawable/selector_title_setting_font_color"
+            android:textSize="@dimen/iMeisync_DP_013"
+            app:layout_constraintBottom_toBottomOf="@+id/ppgCheckBox"
+            app:layout_constraintLeft_toRightOf="@+id/ppgCheckBox"
+            app:layout_constraintTop_toTopOf="@+id/ppgCheckBox" />
+
+
+        <TextView
+            android:id="@+id/timeSettingTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_030"
+            android:text="@string/eeg_measure_setting_time_title"
+            android:textColor="#4E5D6A"
+            android:textSize="@dimen/iMeisync_DP_011"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/ppgCheckBox" />
+
+        <RadioGroup
+            android:id="@+id/timeRadioGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_010"
+            android:orientation="vertical"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/timeSettingTitle">
+
+            <RadioButton
+                android:id="@+id/infinityMeasure"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:button="@drawable/selector_time_radio_button"
+                android:checked="true"
+                android:layoutDirection="ltr"
+                android:paddingLeft="@dimen/iMeisync_DP_010"
+                android:text="@string/eeg_measure_setting_countup_title"
+                android:textColor="@drawable/selector_title_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_013" />
+
+
+            <RadioButton
+                android:id="@+id/unInfinityMeasure"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_011"
+                android:button="@drawable/selector_time_radio_button"
+                android:paddingLeft="@dimen/iMeisync_DP_010"
+                android:text="@string/eeg_measure_setting_select2"
+                android:textColor="@drawable/selector_title_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_013" />
+        </RadioGroup>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/limitTimeLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/timeRadioGroup"
+            android:visibility="gone"
+            >
+
+            <TextView
+                android:id="@+id/eegEcTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_008"
+                android:textColor="@drawable/selector_title_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_009"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/ecTimeTextView"
+                android:layout_width="@dimen/iMeisync_DP_082"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_003"
+                android:background="@drawable/replay_eeg_chart_storage_box"
+                android:gravity="center"
+                android:paddingTop="@dimen/iMeisync_DP_009"
+                android:paddingBottom="@dimen/iMeisync_DP_009"
+                android:textColor="@drawable/selector_eceo_setting_font_color"
+                android:textFontWeight="700"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/eegEcTitle" />
+
+            <TextView
+                android:id="@+id/eegEoTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_015"
+                android:textColor="@drawable/selector_title_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_009"
+                app:layout_constraintLeft_toRightOf="@+id/ecTimeTextView"
+                app:layout_constraintTop_toTopOf="@+id/eegEcTitle" />
+
+            <TextView
+                android:id="@+id/eoTimeTextView"
+                android:layout_width="@dimen/iMeisync_DP_082"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_015"
+                android:layout_marginTop="@dimen/iMeisync_DP_003"
+                android:background="@drawable/replay_eeg_chart_storage_box"
+                android:gravity="center"
+                android:paddingTop="@dimen/iMeisync_DP_009"
+                android:paddingBottom="@dimen/iMeisync_DP_009"
+                android:textColor="@drawable/selector_eceo_setting_font_color"
+                android:textFontWeight="700"
+                app:layout_constraintLeft_toRightOf="@+id/ecTimeTextView"
+                app:layout_constraintTop_toBottomOf="@+id/eegEoTitle" />
+
+            <TextView
+                android:id="@+id/timesTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_008"
+                android:textColor="@drawable/selector_title_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_009"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/ecTimeTextView" />
+
+            <TextView
+                android:id="@+id/timesText"
+                android:layout_width="@dimen/iMeisync_DP_082"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_003"
+                android:background="@drawable/replay_eeg_chart_storage_box"
+                android:gravity="center"
+                android:paddingTop="@dimen/iMeisync_DP_009"
+                android:paddingBottom="@dimen/iMeisync_DP_009"
+                android:textColor="@drawable/selector_eceo_setting_font_color"
+                android:textFontWeight="700"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/timesTitle" />
+
+            <TextView
+                android:id="@+id/totalTimeTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_008"
+                android:textColor="@drawable/selector_title_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_009"
+                app:layout_constraintLeft_toLeftOf="@+id/eoTimeTextView"
+                app:layout_constraintTop_toBottomOf="@+id/eoTimeTextView" />
+
+            <TextView
+                android:id="@+id/totalTimeTextView"
+                android:layout_width="@dimen/iMeisync_DP_082"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_003"
+                android:background="@drawable/replay_eeg_chart_storage_box"
+                android:gravity="center"
+                android:paddingTop="@dimen/iMeisync_DP_009"
+                android:paddingBottom="@dimen/iMeisync_DP_009"
+                android:textColor="@drawable/selector_eceo_setting_font_color"
+                android:textFontWeight="700"
+                app:layout_constraintLeft_toLeftOf="@+id/totalTimeTitle"
+                app:layout_constraintTop_toBottomOf="@+id/timesTitle" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

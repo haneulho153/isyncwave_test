@@ -1,0 +1,243 @@
+import java.text.SimpleDateFormat
+
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+apply plugin: 'kotlin-kapt'
+
+ext {
+    applicationName = "iSyncTestingApp"
+}
+
+android {
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.imedisync.isynctesting"
+        minSdkVersion 26
+        targetSdkVersion 33
+        versionCode 7
+        versionName "0.1.5"
+        multiDexEnabled true
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+
+        debug {
+            debuggable true
+            minifyEnabled false
+            multiDexEnabled true
+            shrinkResources false
+            buildConfigField "boolean", "DEBUG_MODE", "true"
+            buildConfigField "boolean", "IS_PRODUCT", "true"
+            buildConfigField "String", "SERVER_DOMAIN", "\"wave.isyncbrain.com\""
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro', 'proguard-rules.pro'
+            applicationIdSuffix ".debug"
+            resValue "string", "app_name", "iSyncTesting_debug"
+            signingConfig signingConfigs.debug
+        }
+
+        release {
+            debuggable false
+            minifyEnabled true
+            multiDexEnabled true
+            shrinkResources true
+            buildConfigField "boolean", "DEBUG_MODE", "false"
+            buildConfigField "boolean", "IS_PRODUCT", "true"
+            buildConfigField "String", "SERVER_DOMAIN", "\"wave.isyncbrain.com\""
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro', 'proguard-rules.pro'
+            signingConfig signingConfigs.debug
+            resValue "string", "app_name", "iSyncTesting"
+            applicationIdSuffix ""
+        }
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all {
+            def buildTypeName = variant.buildType.name.capitalize()
+
+            // 앱 이름 가져오기
+            def appName = project.ext.applicationName ?: "AppName"
+
+            // 날짜 및 시간 포맷 설정
+            def dateFormat = new SimpleDateFormat("yyyyMMdd", Locale.getDefault())
+            def timeFormat = new SimpleDateFormat("HHmmss", Locale.getDefault())
+            def date = new Date()
+
+            // APK 파일 이름에 앱 이름, 버전, 생성 연도, 월, 일 추가
+            outputFileName = "${appName}_${buildTypeName}_${defaultConfig.versionName}_" +
+                    "${dateFormat.format(date)}_${timeFormat.format(date)}.apk"
+        }
+    }
+
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        dataBinding true
+        viewBinding true
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    packagingOptions {
+        resources {
+            excludes += ['META-INF/DEPENDENCIES', 'META-INF/NOTICE', 'META-INF/LICENSE', 'META-INF/LICENSE.txt', 'META-INF/NOTICE.txt', 'META-INF/ASL2.0', 'META-INF/MPL-2.0.txt', 'META-INF/LGPL-2.1.md', 'META-INF/LICENSES.md', 'build.xml', 'META-INF/LICENSE.md', 'META-INF/LICENSE-notice.md', 'org/jfree/base/log/module.properties']
+        }
+    }
+
+    testOptions {
+        // mocked get MainLooper
+        unitTests.returnDefaultValues = true
+    }
+    namespace 'com.imedisync.isyncwave'
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    def kotlin_version = "1.3.50"
+
+    implementation fileTree(dir: "libs", include: ["*.jar"])
+    implementation platform('com.google.firebase:firebase-bom:29.3.0')
+    implementation 'androidx.core:core-ktx:1.8.0'
+    implementation 'androidx.appcompat:appcompat:1.4.2'
+    implementation 'com.google.android.material:material:1.6.1'
+    implementation 'androidx.annotation:annotation:1.4.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.lifecycle:lifecycle-extensions:2.2.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+
+    // 난독화 옵션 변경
+    compileOnly 'org.projectlombok:lombok:1.18.24'
+    // 난독화 옵션 변경
+    annotationProcessor "org.projectlombok:lombok:1.18.24"
+
+    // Event Bus
+    implementation 'com.squareup:otto:1.3.8'
+    // Event Bus
+    implementation 'com.github.badoo:android-weak-handler:1.3'
+
+    implementation 'com.android.support:multidex:1.0.3'
+
+    //recyclerview
+    implementation "androidx.recyclerview:recyclerview:1.2.1"
+
+    //glide
+    implementation 'com.github.bumptech.glide:glide:4.13.2'
+
+    //http
+    implementation 'com.squareup.okhttp3:okhttp:4.8.1'
+
+    //json parsing
+    implementation "com.fasterxml.jackson.core:jackson-core:2.11.1"
+    implementation "com.fasterxml.jackson.core:jackson-annotations:2.11.1"
+    implementation "com.fasterxml.jackson.core:jackson-databind:2.11.1"
+    implementation "com.fasterxml.jackson.module:jackson-module-kotlin:2.11.1"
+
+    //json parsing gson
+    implementation 'com.google.code.gson:gson:2.9.0'
+
+    //TreeView Lib
+    implementation 'com.github.bmelnychuk:atv:1.2.9'
+
+    //personal sign lib
+    implementation 'com.github.gcacace:signature-pad:1.3.1'
+
+    //DFU Update
+    implementation 'no.nordicsemi.android:dfu:2.0.3'
+
+    implementation 'com.google.firebase:firebase-messaging'
+    implementation 'com.google.firebase:firebase-analytics'
+
+
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+
+    implementation 'no.nordicsemi.android.support.v18:scanner:1.6.0'
+
+    implementation 'io.github.ParkSangGwon:tedimagepicker:1.2.8'
+    implementation 'com.github.chrisbanes:PhotoView:2.3.0'
+
+
+
+    //pdf merge
+    implementation 'com.github.librepdf:openpdf:1.3.29'
+    implementation 'com.github.andob:android-awt:1.0.0'
+
+    //QR Code
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+
+    //room
+//    implementation "android.arch.persistence.room:runtime:1.1.1"
+//    kapt "android.arch.persistence.room:compiler:1.1.1"
+//    kaptTest "android.arch.persistence.room:testing:1.1.1"
+
+    kapt 'androidx.room:room-compiler:2.4.2'
+    implementation 'androidx.room:room-runtime:2.4.2'
+    implementation 'androidx.room:room-ktx:2.4.2'
+    testImplementation 'androidx.room:room-testing:2.4.2'
+
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3'
+    testImplementation 'org.jetbrains.kotlinx:kotlinx-coroutines-test:1.7.3'
+
+    // jetpack
+    def lifecycle_version = "2.5.0"
+    implementation "androidx.lifecycle:lifecycle-livedata-ktx:$lifecycle_version"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycle_version"
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:$lifecycle_version"
+
+    //fast ble
+    implementation 'com.github.Jasonchenlijian:FastBle:2.4.0'
+
+    implementation "androidx.security:security-crypto:1.0.0"
+    implementation 'androidx.work:work-runtime-ktx:2.7.1'
+    implementation "androidx.fragment:fragment-ktx:1.5.4"
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'androidx.test.ext:junit-ktx:1.1.4'
+    testImplementation "org.hamcrest:hamcrest-all:1.3"
+    testImplementation "androidx.test:core-ktx:1.5.0"
+    testImplementation "org.robolectric:robolectric:4.3.1"
+    testImplementation "androidx.arch.core:core-testing:2.1.0"
+    testImplementation "com.nhaarman.mockitokotlin2:mockito-kotlin:2.1.0" //Mockito-Kotlin
+    testImplementation 'org.mockito:mockito-inline:2.21.0'
+    testImplementation 'org.powermock:powermock-api-mockito:1.7.4'
+    testImplementation 'org.mockito:mockito-core:3.10.0'
+    implementation 'com.alex-zaitsev:meternumberpicker:1.0.5'
+    implementation 'com.google.android.flexbox:flexbox:3.0.0'
+    implementation 'io.github.ShawnLin013:number-picker:2.4.13'
+
+    //Kotlin의 클래스는 기본이 final입니다. mocktio-inline을 추가해주거나 클래스를 open으로 선언해야 합니다.
+
+//    androidTestImplementation 'androidx.test:monitor:1.6.0'
+//    androidTestImplementation 'androidx.test:runner:1.5.1'
+
+    androidTestImplementation 'androidx.test.ext:junit:1.1.4'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.0'
+
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:latest.release'
+    implementation 'com.afollestad.material-dialogs:core:3.3.0'
+    implementation('com.github.psambit9791:jdsp:2.0.1') {
+        exclude group: 'org.apache.maven.surefire', module: 'common-java5'
+        exclude group: 'org.apache.maven.surefire', module: 'surefire-api'
+        exclude group: 'jfree', module: 'jcommon'
+        exclude group: 'jfree', module: 'jfreechart'
+    }
+
+    implementation 'com.orhanobut:logger:2.2.0'
+    implementation 'org.apache.commons:commons-collections4:4.4'
+
+    //    //JTransforms
+    implementation group: 'com.github.wendykierp', name: 'JTransforms', version: '3.1'
+    implementation(platform("org.jetbrains.kotlin:kotlin-bom:1.8.0"))
+
+}

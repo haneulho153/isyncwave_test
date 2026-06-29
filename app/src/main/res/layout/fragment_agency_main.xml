@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="activity"
+            type="com.imedisync.isyncwave.view.main.selectMain.AgencyMainFragment" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/main_background_color"
+        android:fitsSystemWindows="true"
+        android:onClick="@{activity::menuDown}">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:fitsSystemWindows="true"
+            android:onClick="@{activity::userChange}"
+            android:visibility="visible">
+
+            <ImageView
+                android:visibility="gone"
+                android:id="@+id/profile_image"
+                android:layout_width="@dimen/iMeisync_DP_080"
+                android:layout_height="@dimen/iMeisync_DP_080"
+                android:layout_marginTop="@dimen/iMeisync_DP_050"
+                android:layout_marginRight="@dimen/iMeisync_DP_060"
+                android:background="@drawable/shadow_profile"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/profile_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/profile_image"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/iMeisync_DP_008"
+                android:text=""
+                android:textColor="@color/impedance_info_text_color"
+                android:textSize="16dp"
+                android:textStyle="bold"
+                app:layout_constraintLeft_toLeftOf="@+id/profile_image"
+                app:layout_constraintRight_toRightOf="@+id/profile_image"
+                app:layout_constraintTop_toBottomOf="@+id/profile_image" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/iMeisync_DP_050">
+
+            <ImageView
+                android:id="@+id/brain_image"
+                android:layout_width="@dimen/iMeisync_DP_445"
+                android:layout_height="@dimen/iMeisync_DP_440"
+                android:background="@drawable/tablet_selector_eeg_test"
+                android:clickable="true"
+                android:layout_marginLeft="@dimen/iMeisync_DP_060"
+                android:onClick="@{activity::moveSelectPatient}"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintLeft_toRightOf="@+id/therapy_image"
+                app:layout_constraintTop_toTopOf="parent"
+                />
+
+            <ImageView
+                android:id="@+id/therapy_image"
+                android:layout_width="@dimen/iMeisync_DP_445"
+                android:layout_height="@dimen/iMeisync_DP_440"
+                android:background="@drawable/tablet_selector_therapy"
+                android:clickable="true"
+                android:onClick="@{activity::moveSearchPatientTherapyFragment}"
+                android:translationX="-50dp"
+                app:layout_constraintLeft_toRightOf="@+id/brain_image"
+                app:layout_constraintTop_toTopOf="parent"
+                />
+
+            <TextView
+                android:layout_width="@dimen/iMeisync_DP_350"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/brain_image"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/iMeisync_DP_050"
+                android:layout_marginBottom="@dimen/iMeisync_DP_090"
+                android:fontFamily="@font/notobold"
+                android:gravity="center"
+                android:text="@string/main_info_eeg_text"
+                android:textColor="#6abcd5"
+                android:textSize="@dimen/iMeisync_DP_024"
+                android:translationX="50dp"
+                app:layout_constraintBottom_toBottomOf="@+id/brain_image"
+                app:layout_constraintLeft_toLeftOf="parent" />
+
+            <TextView
+                android:layout_width="@dimen/iMeisync_DP_350"
+                android:layout_height="wrap_content"
+                android:layout_alignBottom="@+id/therapy_image"
+                android:layout_centerInParent="true"
+                android:layout_marginBottom="@dimen/iMeisync_DP_090"
+                android:fontFamily="@font/notobold"
+                android:gravity="center"
+                android:text="@string/main_info_therapy_text"
+                android:textColor="@color/color_7ac4af"
+                android:textSize="@dimen/iMeisync_DP_024"
+                android:translationX="-60dp"
+                app:layout_constraintBottom_toBottomOf="@+id/therapy_image"
+                app:layout_constraintLeft_toLeftOf="@+id/therapy_image"
+                app:layout_constraintRight_toRightOf="@+id/therapy_image" />
+
+
+            <ImageView
+                android:visibility="gone"
+                android:id="@+id/custom_image"
+                android:layout_width="@dimen/iMeisync_DP_318"
+                android:layout_height="@dimen/iMeisync_DP_288"
+                android:layout_marginLeft="@dimen/iMeisync_DP_030"
+                android:background="@drawable/tablet_selector_custom"
+                android:clickable="true"
+                android:onClick="@{activity::movePatientAccountFragment}"
+                android:translationY="-50dp"
+                android:translationX="30dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toLeftOf="@+id/result_image"
+                app:layout_constraintTop_toBottomOf="@+id/brain_image"
+
+                />
+
+            <ImageView
+                android:visibility="gone"
+                android:id="@+id/result_image"
+                android:layout_width="@dimen/iMeisync_DP_318"
+                android:layout_height="@dimen/iMeisync_DP_288"
+                android:background="@drawable/tablet_selector_result"
+                android:clickable="true"
+                android:onClick="@{activity::moveResultListFragment}"
+                android:translationX="-30dp"
+                android:translationY="-50dp"
+                app:layout_constraintLeft_toRightOf="@+id/custom_image"
+                app:layout_constraintRight_toLeftOf="@+id/setting_image"
+                app:layout_constraintTop_toBottomOf="@+id/brain_image" />
+
+            <ImageView
+                android:visibility="gone"
+                android:id="@+id/setting_image"
+                android:layout_width="@dimen/iMeisync_DP_318"
+                android:layout_height="@dimen/iMeisync_DP_288"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/tablet_selector_setting"
+                android:clickable="true"
+                android:onClick="@{activity::moveSettingMain}"
+                android:translationX="-90dp"
+                android:translationY="-50dp"
+                app:layout_constraintHorizontal_chainStyle="packed"
+                app:layout_constraintLeft_toRightOf="@+id/result_image"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/brain_image"
+
+                />
+
+            <TextView
+                android:visibility="gone"
+                android:layout_width="223dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_040"
+                android:fontFamily="@font/notobold"
+                android:gravity="center"
+                android:text="@string/home_tab_patient_managemnet_text"
+                android:textColor="@color/color_748a9d"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:translationY="-18dp"
+                android:translationX="30dp"
+                app:layout_constraintBottom_toBottomOf="@+id/custom_image"
+                app:layout_constraintLeft_toLeftOf="@+id/custom_image"
+                app:layout_constraintTop_toTopOf="@+id/custom_image" />
+
+
+            <TextView
+                android:visibility="gone"
+                android:layout_width="223dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_040"
+                android:fontFamily="@font/notobold"
+                android:gravity="center"
+                android:text="@string/home_tab_result_managemnet_text"
+                android:textColor="@color/color_748a9d"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:translationX="-30dp"
+                android:translationY="-18dp"
+                app:layout_constraintBottom_toBottomOf="@+id/result_image"
+                app:layout_constraintLeft_toLeftOf="@+id/result_image"
+                app:layout_constraintTop_toTopOf="@+id/result_image" />
+
+
+            <TextView
+                android:visibility="gone"
+                android:layout_width="223dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="@dimen/iMeisync_DP_040"
+                android:fontFamily="@font/notobold"
+                android:gravity="center"
+                android:text="@string/home_tab_setting_text"
+                android:textColor="@color/color_748a9d"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:translationX="-90dp"
+                android:translationY="-18dp"
+                app:layout_constraintBottom_toBottomOf="@+id/setting_image"
+                app:layout_constraintLeft_toLeftOf="@+id/setting_image"
+                app:layout_constraintTop_toTopOf="@+id/setting_image" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/textView_version"
+            android:layout_centerInParent="true"
+            android:layout_alignParentBottom="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:textSize="20dp"
+            android:layout_marginBottom="50dp"
+
+            />
+
+    </RelativeLayout>
+</layout>

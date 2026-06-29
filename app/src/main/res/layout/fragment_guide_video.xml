@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.settingMenu.guideVideo.MeasureGuideFragment" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/container_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/color_dbe2ed"
+        android:clickable="true">
+
+        <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+            android:id="@+id/titleBar_Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RelativeLayout
+            android:id="@+id/setting_tab_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/iMeisync_DP_056"
+            android:layout_below="@id/titleBar_Layout"
+            android:background="@drawable/selector_list_top_white_bg_disable_main"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <Button
+                android:id="@+id/measure_time_button"
+                android:layout_width="@dimen/iMeisync_DP_214"
+                android:layout_height="@dimen/iMeisync_DP_056"
+                android:cursorVisible="true"
+                android:text="@string/home_tab_user_management_text"
+                android:textAllCaps="false"
+                android:textAlignment="center"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_021"
+                android:textStyle="bold"
+                android:onClick="@{fragment::startManagementUser}"/>
+
+            <Button
+                android:id="@+id/user_guide_button"
+                android:layout_width="@dimen/iMeisync_DP_214"
+                android:layout_height="@dimen/iMeisync_DP_056"
+                android:layout_marginLeft="@dimen/iMeisync_DP_006"
+                android:layout_toRightOf="@+id/measure_time_button"
+                android:background="@drawable/selector_list_top_white_bg"
+                android:cursorVisible="true"
+                android:text="@string/setting_main_guide"
+                android:textAllCaps="false"
+                android:textAlignment="center"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_021"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/setting_tab_layout"
+            android:background="@color/common_white"
+            android:orientation="vertical">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <VideoView
+                        android:id="@+id/screenVideoView"
+                        android:layout_width="@dimen/iMeisync_DP_706"
+                        android:layout_height="@dimen/iMeisync_DP_390"
+                        android:layout_centerHorizontal="true"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="@dimen/iMeisync_DP_065" />
+
+                    <TextView
+                        android:id="@+id/create_new_patient_next_button"
+                        android:layout_width="@dimen/iMeisync_DP_267"
+                        android:layout_height="@dimen/iMeisync_DP_067"
+                        android:layout_below="@+id/screenVideoView"
+                        android:layout_centerHorizontal="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginTop="@dimen/iMeisync_DP_040"
+                        android:background="@drawable/selector_round_button"
+                        android:clickable="true"
+                        android:gravity="center"
+                        android:text="@string/setting_result_indicator_after"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/iMeisync_DP_032"
+                        android:textStyle="bold" />
+
+
+                </RelativeLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+    </RelativeLayout>
+
+
+</layout>

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.settingMenu.filterSetting.SettingFilterFragment" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/container_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/eeg_background_color"
+        android:clickable="true">
+
+        <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+            android:id="@+id/titleBar_Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RelativeLayout
+            android:id="@+id/setting_tab_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/iMeisync_DP_056"
+            android:layout_below="@id/titleBar_Layout"
+            android:background="@color/color_dbe2ed"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/measure_time_button"
+                android:layout_width="@dimen/iMeisync_DP_214"
+                android:layout_height="@dimen/iMeisync_DP_056"
+                android:background="@drawable/selector_list_top_grey_bg"
+                android:cursorVisible="true"
+                android:onClick="@{fragment::startMeauserEEGTime}"
+                android:text="@string/setting_main_time"
+                android:textAllCaps="false"
+                android:textAlignment="center"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_021"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/update_button"
+                android:layout_width="@dimen/iMeisync_DP_214"
+                android:layout_height="@dimen/iMeisync_DP_056"
+                android:layout_marginLeft="@dimen/iMeisync_DP_006"
+                android:layout_toRightOf="@+id/measure_time_button"
+                android:background="@drawable/selector_list_top_grey_bg"
+                android:cursorVisible="true"
+                android:onClick="@{fragment::startiSyncWaveUpdate}"
+                android:text="@string/setting_main_isyncwave_update"
+                android:textAllCaps="false"
+                android:textAlignment="center"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_021"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/setting_fileter"
+                android:layout_width="@dimen/iMeisync_DP_214"
+                android:layout_height="@dimen/iMeisync_DP_056"
+                android:layout_marginLeft="@dimen/iMeisync_DP_006"
+                android:layout_toRightOf="@+id/update_button"
+                android:background="@drawable/selector_list_top_white_bg"
+                android:cursorVisible="true"
+                android:text="@string/setting_filter_title"
+                android:textAllCaps="false"
+                android:textAlignment="center"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_021"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/setting_tab_layout"
+            android:fadeScrollbars="false"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/setting_tab_layout"
+                android:background="@color/common_white"
+                android:orientation="vertical"
+                android:paddingLeft="@dimen/iMeisync_DP_150"
+                android:paddingTop="@dimen/iMeisync_DP_060"
+                android:paddingRight="@dimen/iMeisync_DP_100">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_008"
+                    android:fontFamily="@font/notobold"
+                    android:text="@string/setting_filter_title_1"
+                    android:textColor="@color/color_seek_bar_title"
+                    android:textSize="@dimen/iMeisync_DP_024" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/notobold"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_008"
+                    android:text="@string/setting_gps_text"
+                    android:textColor="@color/color_seek_bar_title"
+                    android:textSize="@dimen/iMeisync_DP_018" />
+
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/iMeisync_DP_240"
+                    android:scrollbarAlwaysDrawVerticalTrack="true"
+                    android:scrollbarSize="1dp"
+                    android:scrollbarThumbVertical="@color/colorPrimary"
+                    android:background="@color/color_f0f4f8"
+                    android:scrollbars="vertical">
+
+                    <LinearLayout
+                        android:padding="@dimen/iMeisync_DP_015"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:textStyle="bold"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/setting_filter_contents_1"
+                            android:textColor="@color/color_seek_bar_title"
+                            android:textSize="@dimen/iMeisync_DP_018" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/iMeisync_DP_010"
+                            android:layout_marginBottom="@dimen/iMeisync_DP_005"
+                            android:text="@string/setting_50hz_country"
+                            android:textStyle="bold"
+                            android:textColor="@color/color_seek_bar_title"
+                            android:textSize="@dimen/iMeisync_DP_018" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/iMeisync_DP_010"
+                            android:text="@string/setting_filter_50hz_country"
+                            android:textColor="@color/color_seek_bar_title"
+                            android:textSize="@dimen/iMeisync_DP_018" />
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/iMeisync_DP_005"
+                            android:text="@string/setting_60hz_country"
+                            android:textStyle="bold"
+                            android:textColor="@color/color_seek_bar_title"
+                            android:textSize="@dimen/iMeisync_DP_018" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="@dimen/iMeisync_DP_005"
+                            android:text="@string/setting_filter_60hz_country"
+                            android:textColor="@color/color_seek_bar_title"
+                            android:textSize="@dimen/iMeisync_DP_018" />
+
+                    </LinearLayout>
+                </ScrollView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_020"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_005"
+                    android:fontFamily="@font/notobold"
+                    android:text="@string/setting_filter_title_2"
+                    android:textColor="@color/color_4e5d6a"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+
+                <RadioGroup
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/filter50"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="@dimen/iMeisync_DP_030"
+                        android:button="@null"
+                        android:drawableLeft="@drawable/selector_monitoring_checkbox_toggle"
+                        android:drawablePadding="@dimen/iMeisync_DP_010"
+                        android:tag="50"
+                        android:text="@string/setting_filter_50"
+                        android:textColor="@color/color_common_list_title"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+
+                    <RadioButton
+                        android:id="@+id/filter60"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:button="@null"
+                        android:checked="false"
+                        android:drawableLeft="@drawable/selector_monitoring_checkbox_toggle"
+                        android:drawablePadding="@dimen/iMeisync_DP_010"
+                        android:src="@drawable/selector_scale_radio_button"
+                        android:tag="60"
+                        android:text="@string/setting_filter_60"
+                        android:textColor="@color/color_common_list_title"
+                        android:textSize="@dimen/iMeisync_DP_020" />
+                </RadioGroup>
+
+                <Button
+                    android:id="@+id/confirmButton"
+                    android:layout_width="@dimen/iMeisync_DP_250"
+                    android:layout_height="@dimen/iMeisync_DP_055"
+                    android:layout_centerHorizontal="true"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/selector_center_green_36_button"
+                    android:cursorVisible="true"
+                    android:text="@string/common_0006"
+                    android:textColor="@color/common_white"
+                    android:textSize="@dimen/iMeisync_DP_025"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+</layout>

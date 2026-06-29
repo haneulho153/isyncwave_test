@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+
+        <variable
+            name="deviceScanItem"
+            type="com.imedisync.isyncwave.view.bluetooth.scan.popupScan.adapter.DeviceScanDialogAdapter" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/iMeisync_DP_080"
+        android:background="@drawable/selector_list_ble_scan_device">
+
+        <LinearLayout
+            android:id="@+id/device_layout_h"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/iMeisync_DP_080"
+            android:layout_marginLeft="@dimen/iMeisync_DP_045"
+            android:layout_marginRight="@dimen/iMeisync_DP_045"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/device_image"
+                android:layout_width="@dimen/iMeisync_DP_045"
+                android:layout_height="@dimen/iMeisync_DP_045"
+                android:layout_marginTop="@dimen/iMeisync_SP_016"
+                android:src="@drawable/ic_ble_scan"/>
+
+            <LinearLayout
+                android:id="@+id/device_layout_v"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                android:layout_marginTop="@dimen/iMeisync_DP_017"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/device_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="salgkjeifje,kagrligjliefjliew"
+                    android:textColor="@color/scan_list_name_text_color"
+                    android:textSize="@dimen/iMeisync_SP_016" />
+
+                <TextView
+                    android:id="@+id/device_address"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_001"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="salgkjeifje,kagrligjliefjliew"
+                    android:textColor="@color/scan_list_address_text_color"
+                    android:textSize="@dimen/iMeisync_DP_014" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/device_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_030"
+                android:layout_marginRight="@dimen/iMeisync_DP_026"
+                android:layout_marginLeft="@dimen/iMeisync_DP_005"
+                android:textColor="@color/scan_list_address_text_color"
+                android:gravity="right"
+                android:textSize="@dimen/iMeisync_DP_012"
+                android:text="gaerkhfoeif"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/iMeisync_DP_001"
+            android:layout_alignParentBottom="true"
+            android:layout_marginLeft="@dimen/iMeisync_DP_045"
+            android:layout_marginRight="@dimen/iMeisync_DP_045"
+            android:background="@color/common_list_line" />
+
+    </RelativeLayout>
+
+
+</layout>

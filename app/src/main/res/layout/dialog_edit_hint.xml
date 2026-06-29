@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="dialog"
+            type="com.imedisync.isyncwave.common.layout.widget.MeasureSettingDialog" />
+    </data>
+
+
+    <RelativeLayout
+        android:background="@android:color/transparent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/dialog"
+            android:layout_width="@dimen/iMeisync_DP_400"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:layout_centerInParent="true"
+            android:background="@drawable/background_round_select_product_input">
+
+            <ImageView
+                android:id="@+id/exit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/iMeisync_DP_018"
+                android:layout_marginRight="@dimen/iMeisync_DP_019"
+                android:src="@drawable/edit_hint_exit"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/editHintTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_036"
+                android:layout_marginTop="@dimen/iMeisync_DP_035"
+                android:text="@string/eeg_edit_hint_title"
+                android:textColor="#444B52"
+                android:textFontWeight="700"
+                android:textSize="@dimen/iMeisync_DP_024"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/editHintTextView"
+                android:layout_width="325dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_036"
+                android:paddingRight="@dimen/iMeisync_DP_036"
+                android:text=""
+                android:layout_marginTop="@dimen/iMeisync_DP_018"
+                android:textColor="#444B52"
+                android:textFontWeight="700"
+                android:textSize="@dimen/iMeisync_DP_016"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/editHintTitle" />
+
+            <ImageView
+                android:id="@+id/editHintImage"
+                android:layout_width="325dp"
+                android:layout_height="195dp"
+                android:layout_marginLeft="@dimen/iMeisync_DP_036"
+                android:background="@drawable/select_area_hint"
+                android:textColor="#444B52"
+                android:textFontWeight="700"
+                android:layout_marginTop="@dimen/iMeisync_DP_027"
+                android:textSize="@dimen/iMeisync_DP_024"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/editHintTextView" />
+
+            <TextView
+                android:id="@+id/neverExit"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@+id/dialog"
+                android:textSize="@dimen/iMeisync_DP_018"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/editHintImage"
+                android:layout_marginBottom="@dimen/iMeisync_DP_046"
+                android:textColor="#444b52"
+                android:layout_marginTop="@dimen/iMeisync_DP_030"
+                android:text="@string/eeg_never_see_title"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </RelativeLayout>
+</layout>

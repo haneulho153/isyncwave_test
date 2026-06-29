@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/productBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/iMeisync_DP_024"
+        android:background="@drawable/eceo_dialog_background"
+        android:paddingBottom="@dimen/iMeisync_DP_013"
+        >
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_008"
+            android:text="@string/notch_filter"
+            android:textColor="#4E5D6A"
+            android:textFontWeight="700"
+            android:textSize="@dimen/iMeisync_DP_012"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/buttonScaleClose"
+            android:layout_width="@dimen/iMeisync_DP_011"
+            android:layout_height="@dimen/iMeisync_DP_011"
+            android:layout_marginRight="@dimen/iMeisync_DP_010"
+            android:background="@drawable/dialog_close"
+            app:layout_constraintBottom_toBottomOf="@id/title"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/title" />
+
+        <RadioGroup
+            android:id="@+id/ecEoRadioGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/iMeisync_DP_030"
+            android:layout_marginTop="@dimen/iMeisync_DP_010"
+            android:layout_marginRight="@dimen/iMeisync_DP_030"
+            android:orientation="horizontal"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/buttonScaleClose">
+
+            <RadioButton
+                android:id="@+id/ecRadioButton"
+                android:layout_width="@dimen/iMeisync_DP_088"
+                android:layout_height="@dimen/iMeisync_DP_032"
+                android:background="@drawable/selector_ec_radio_button_check"
+                android:button="@null"
+                android:checked="true"
+                android:gravity="center"
+                android:text="@string/setting_filter_50"
+                android:textColor="@drawable/selector_eceo_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_011"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/eoRadioButton"
+                android:layout_width="@dimen/iMeisync_DP_088"
+                android:layout_height="32dp"
+                android:background="@drawable/selector_ec_radio_button_check"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/setting_filter_60"
+                android:textColor="@drawable/selector_eceo_setting_font_color"
+                android:textSize="@dimen/iMeisync_DP_011"
+                android:textStyle="bold" />
+        </RadioGroup>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

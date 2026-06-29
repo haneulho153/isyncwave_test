@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <solid
+        android:color="@color/color_20a1a2"/>
+
+    <size
+        android:width="@dimen/iMeisync_DP_090"
+        android:height="@dimen/iMeisync_DP_090"/>
+</shape>

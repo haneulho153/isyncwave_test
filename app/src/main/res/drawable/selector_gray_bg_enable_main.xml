@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="false">
+        <shape>
+            <solid android:color="@color/color_a6bcd0" />
+
+            <corners
+                android:topLeftRadius="@dimen/iMeisync_DP_020"
+                android:topRightRadius="@dimen/iMeisync_DP_020"/>
+        </shape>
+    </item>
+</selector>

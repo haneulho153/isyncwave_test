@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.resultMenu.treatmentAnalysisPage.detail.eeg.adapter.ResultEEGAnalysisPageContentsSeventhAdapter" />
+    </data>
+
+
+    <RelativeLayout
+        android:id="@+id/contents"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:clickable="true">
+
+        <RelativeLayout
+            android:id="@+id/f7_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_020"
+            android:layout_marginBottom="@dimen/iMeisync_DP_020">
+
+            <RelativeLayout
+                android:id="@+id/left_contents_layout"
+                android:layout_width="@dimen/iMeisync_DP_250"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_015">
+
+                <TextView
+                    android:id="@+id/channel_label_2"
+                    android:layout_width="@dimen/iMeisync_DP_030"
+                    android:layout_height="@dimen/iMeisync_DP_030"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                    android:background="@drawable/selector_round_view_green_background"
+                    android:gravity="center"
+                    android:text="@string/eeg_fourth_title_f7"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/iMeisync_DP_015"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/title_text_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@+id/channel_label_2"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                    android:layout_toRightOf="@id/channel_label_2"
+                    android:fontFamily="@font/notobold"
+                    android:gravity="left"
+                    android:maxLines="3"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/channel_label_3"
+                    android:layout_width="@dimen/iMeisync_DP_030"
+                    android:layout_height="@dimen/iMeisync_DP_030"
+                    android:layout_below="@+id/title_text_2"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                    android:background="@drawable/selector_round_view_green_background"
+                    android:gravity="center"
+                    android:text="@string/eeg_fourth_title_f7"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/iMeisync_DP_015"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/title_text_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/title_text_2"
+                    android:layout_alignTop="@+id/channel_label_3"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                    android:layout_toRightOf="@id/channel_label_3"
+                    android:fontFamily="@font/notobold"
+                    android:gravity="left"
+                    android:maxLines="3"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/channel_label"
+                    android:layout_width="@dimen/iMeisync_DP_030"
+                    android:layout_height="@dimen/iMeisync_DP_030"
+                    android:layout_below="@+id/title_text_3"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                    android:background="@drawable/selector_round_view_green_background"
+                    android:gravity="center"
+                    android:text="@string/eeg_fourth_title_f7"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/iMeisync_DP_015" />
+
+                <TextView
+                    android:id="@+id/title_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/title_text_3"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                    android:layout_toRightOf="@+id/channel_label"
+                    android:fontFamily="@font/notobold"
+                    android:gravity="left"
+                    android:maxLines="3"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+
+                <ImageView
+                    android:id="@+id/image_1"
+                    android:layout_width="@dimen/iMeisync_DP_200"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/title_text"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/iMeisync_DP_020"
+                    android:adjustViewBounds="true" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/contents_layout"
+                android:layout_width="@dimen/iMeisync_DP_550"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/left_contents_layout"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/title_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/notobold"
+                    android:text="@string/eeg_fourth_contents_title_1"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+                <TextView
+                    android:id="@+id/title_contents"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_005"
+                    android:letterSpacing="0.001"
+                    android:autoSizeTextType="uniform"
+                    android:autoSizeStepGranularity="1dp"
+                    android:includeFontPadding="false"
+                    android:lineHeight="@dimen/iMeisync_DP_027"
+                    android:paddingLeft="@dimen/iMeisync_DP_012"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+                <TextView
+                    android:id="@+id/contents_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/title_1"
+                    android:layout_marginTop="@dimen/iMeisync_DP_010"
+                    android:layout_toRightOf="@id/image_1"
+                    android:fontFamily="@font/notobold"
+                    android:text="@string/eeg_fourth_contents_title_2"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+
+                <TextView
+                    android:id="@+id/ex_contents"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/title_1"
+                    android:letterSpacing="0.001"
+                    android:autoSizeTextType="uniform"
+                    android:autoSizeStepGranularity="1dp"
+                    android:includeFontPadding="false"
+                    android:layout_marginTop="@dimen/iMeisync_DP_005"
+                    android:layout_toRightOf="@id/image_1"
+                    android:lineHeight="@dimen/iMeisync_DP_027"
+                    android:paddingLeft="@dimen/iMeisync_DP_012"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+
+                <TextView
+                    android:id="@+id/contents_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/contents_1"
+                    android:layout_marginTop="@dimen/iMeisync_DP_010"
+                    android:layout_toRightOf="@id/image_1"
+                    android:fontFamily="@font/notobold"
+                    android:text="@string/eeg_fourth_contents_title_3"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+                <TextView
+                    android:id="@+id/low_contents"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/contents_1"
+                    android:layout_marginTop="@dimen/iMeisync_DP_005"
+                    android:layout_toRightOf="@id/image_1"
+                    android:lineHeight="@dimen/iMeisync_DP_027"
+                    android:letterSpacing="0.001"
+                    android:autoSizeTextType="uniform"
+                    android:autoSizeStepGranularity="1dp"
+                    android:includeFontPadding="false"
+                    android:paddingLeft="@dimen/iMeisync_DP_012"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="@dimen/iMeisync_DP_000_5"
+                android:layout_height="@dimen/iMeisync_DP_000_5"
+                android:layout_alignLeft="@+id/ile_layout"
+                android:layout_alignTop="@+id/ile_layout"
+                android:layout_alignBottom="@+id/ile_layout"
+                android:paddingLeft="@dimen/iMeisync_DP_010"
+                android:background="@color/color_dbe2ed" />
+
+            <LinearLayout
+                android:id="@+id/ile_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/contents_layout"
+                android:layout_alignBottom="@+id/contents_layout"
+                android:layout_toRightOf="@+id/contents_layout">
+
+                <TextView
+                    android:id="@+id/lt_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                    android:layout_weight="1"
+                    android:text="0.0%ile"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+                <TextView
+                    android:id="@+id/rt_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@+id/contents_layout"
+                    android:layout_alignBottom="@+id/contents_layout"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                    android:layout_toRightOf="@id/lt_1"
+                    android:layout_weight="1"
+                    android:text="0.0%ile"
+                    android:textColor="@color/color_3c4b58"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/iMeisync_DP_000_5"
+            android:layout_below="@+id/f7_layout"
+            android:background="@color/color_4e5d6a" />
+    </RelativeLayout>
+</layout>

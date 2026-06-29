@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="iconInfo"
+            type="com.imedisync.isyncwave.signal.view.IconBadQualityInfo" />
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bad_quality_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/back_border_bad_quality"
+        android:padding="8dp">
+
+        <ImageView
+            android:id="@+id/bad_quality_image_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:src="@{context.getDrawable(iconInfo.icon)}"
+            app:layout_constraintBottom_toTopOf="@id/bad_quality_type_text_view"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/bad_quality_type_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@{context.getString(iconInfo.type)}"
+            android:textAlignment="center"
+            android:textColor="#FFFFFF"
+            android:textFontWeight="700"
+            android:textSize="15dp"
+            app:layout_constraintBottom_toTopOf="@id/bad_quality_summary_text_view"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            tools:text="EEG" />
+
+        <TextView
+            android:id="@+id/bad_quality_summary_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@{context.getString(iconInfo.text)}"
+            android:textAlignment="center"
+            android:textColor="#FFFFFF"
+            android:textFontWeight="700"
+            android:textSize="14dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/bad_quality_image_view"
+            tools:text="Bad Quality" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

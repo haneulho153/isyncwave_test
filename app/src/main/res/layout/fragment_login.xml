@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.login.userLogin.LoginFragment" />
+    </data>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:fitsSystemWindows="true"
+        android:scrollbars="none">
+
+
+        <RelativeLayout
+            android:id="@+id/change_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:onClick="@{fragment::keyboardHide}">
+
+            <ImageView
+                android:id="@+id/background_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/login_background"
+                android:scaleType="fitXY" />
+
+            <ImageView
+                android:id="@+id/loginLogo_imageView"
+                android:layout_width="@dimen/iMeisync_DP_290"
+                android:layout_height="@dimen/iMeisync_DP_058"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/iMeisync_DP_120"
+                android:src="@drawable/login_logo_n" />
+
+            <CheckBox
+                android:id="@+id/checkbox_server"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/loginEmailEdit_layout"
+                android:text="Real Server"
+                android:visibility="gone" />
+
+
+            <RelativeLayout
+                android:id="@+id/loginEmailEdit_layout"
+                android:layout_width="@dimen/iMeisync_DP_414"
+                android:layout_height="@dimen/iMeisync_DP_066"
+                android:layout_below="@+id/loginLogo_imageView"
+                android:layout_alignLeft="@+id/loginLogo_imageView"
+                android:layout_marginLeft="@dimen/iMeisync_DP_250"
+                android:layout_marginTop="@dimen/iMeisync_DP_115"
+                android:background="@drawable/selector_login_email_button"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/loginEmail_imageView"
+                    android:layout_width="@dimen/iMeisync_DP_023"
+                    android:layout_height="@dimen/iMeisync_DP_023"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_022"
+                    android:src="@drawable/ic_login_email" />
+
+                <EditText
+                    android:id="@+id/loginEmail_editText"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/iMeisync_DP_066"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_060"
+                    android:layout_marginRight="1dp"
+                    android:layout_marginBottom="0dp"
+                    android:layout_toLeftOf="@+id/loginEmailDelete_imageView"
+                    android:background="@null"
+                    android:cursorVisible="true"
+                    android:fontFamily="@font/notolight"
+                    android:hint="@string/i_email"
+                    android:inputType="textEmailAddress"
+                    android:text=""
+                    android:textColor="@color/common_white"
+                    android:textColorHint="@color/color_common_login_email_text"
+                    android:textSize="@dimen/iMeisync_DP_021" />
+
+                <ImageView
+                    android:id="@+id/loginEmailDelete_imageView"
+                    android:layout_width="@dimen/iMeisync_DP_023"
+                    android:layout_height="@dimen/iMeisync_DP_023"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/iMeisync_DP_022"
+                    android:src="@drawable/selector_login_delete" />
+
+            </RelativeLayout>
+
+
+            <RelativeLayout
+                android:id="@+id/loginEmail_info_layout"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/iMeisync_DP_018"
+                android:layout_below="@+id/loginEmailEdit_layout"
+                android:layout_marginLeft="@dimen/iMeisync_DP_820"
+                android:layout_marginTop="@dimen/iMeisync_DP_002"
+                android:orientation="horizontal"
+                android:visibility="visible">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/iMeisync_DP_050"
+                    android:singleLine="true"
+                    android:text="@string/i_email_incorrect"
+                    android:textColor="@color/create_account_button_grey_color"
+                    android:textSize="@dimen/iMeisync_DP_012"
+                    android:visibility="gone" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/loginPasswordEdit_layout"
+                android:layout_width="@dimen/iMeisync_DP_414"
+                android:layout_height="@dimen/iMeisync_DP_066"
+                android:layout_below="@+id/loginEmail_info_layout"
+                android:layout_alignLeft="@+id/loginLogo_imageView"
+                android:layout_marginTop="@dimen/iMeisync_DP_010"
+                android:layout_marginLeft="@dimen/iMeisync_DP_250"
+                android:background="@drawable/selector_login_email_button"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/loginPassword_imageView"
+                    android:layout_width="@dimen/iMeisync_DP_023"
+                    android:layout_height="@dimen/iMeisync_DP_023"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_022"
+                    android:src="@drawable/ic_login_password" />
+
+                <EditText
+                    android:id="@+id/loginPassword_editText"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/iMeisync_DP_066"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_060"
+                    android:layout_toLeftOf="@+id/loginPasswordDelete_imageView"
+                    android:background="@null"
+                    android:cursorVisible="true"
+                    android:fontFamily="@font/notolight"
+                    android:hint="@string/i_password"
+                    android:imeOptions="actionDone"
+                    android:inputType="textPassword"
+                    android:singleLine="true"
+                    android:text=""
+                    android:textColor="@color/common_white"
+                    android:textColorHint="@color/color_common_login_email_text"
+                    android:textSize="@dimen/iMeisync_DP_021" />
+
+                <ImageView
+                    android:id="@+id/loginPasswordDelete_imageView"
+                    android:layout_width="@dimen/iMeisync_DP_023"
+                    android:layout_height="@dimen/iMeisync_DP_023"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/iMeisync_DP_022"
+                    android:src="@drawable/selector_login_delete" />
+
+            </RelativeLayout>
+
+            <!--            <RelativeLayout-->
+            <!--                android:id="@+id/login_auto_checkin_layout"-->
+            <!--                android:layout_width="match_parent"-->
+            <!--                android:layout_height="@dimen/iMeisync_DP_020"-->
+            <!--                android:layout_below="@+id/loginPasswordEdit_layout"-->
+            <!--                android:layout_marginTop="@dimen/iMeisync_DP_026"-->
+            <!--                android:layout_marginLeft="828dp"-->
+            <!--                android:layout_marginRight="@dimen/iMeisync_DP_200"-->
+            <!--                android:orientation="vertical"-->
+            <!--                android:visibility="visible">-->
+
+            <!--                <CheckBox-->
+            <!--                    android:id="@+id/login_auto_checkin_checkBox"-->
+            <!--                    android:layout_width="@dimen/iMeisync_DP_014"-->
+            <!--                    android:layout_height="@dimen/iMeisync_DP_014"-->
+            <!--                    android:button="@null"-->
+            <!--                    android:drawableLeft="@drawable/selector_login_tog_check"-->
+            <!--                    android:drawablePadding="@dimen/iMeisync_DP_006"-->
+            <!--                    android:text="@string/i_remember_me"-->
+            <!--                    android:textColor="@color/common_white"-->
+            <!--                    android:textSize="@dimen/iMeisync_DP_014" />-->
+
+            <!--            </RelativeLayout>-->
+
+            <RelativeLayout
+                android:id="@+id/login_auto_checkin_layout"
+                android:layout_width="@dimen/iMeisync_DP_414"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/loginPasswordEdit_layout"
+                android:layout_marginTop="@dimen/iMeisync_DP_013"
+                android:layout_marginLeft="@dimen/iMeisync_DP_250"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_alignLeft="@+id/loginLogo_imageView"
+                android:layout_centerHorizontal="true"
+                android:paddingTop="@dimen/iMeisync_DP_010"
+                android:paddingBottom="@dimen/iMeisync_DP_010">
+
+                <LinearLayout
+                    android:id="@+id/auto_login_layout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/iMeisync_DP_030"
+                    android:clickable="true"
+                    android:onClick="@{fragment::checkLayout}"
+                    android:orientation="horizontal">
+
+                    <CheckBox
+                        android:id="@+id/login_auto_checkin_checkBox"
+                        android:layout_width="@dimen/iMeisync_DP_020"
+                        android:layout_height="@dimen/iMeisync_DP_020"
+                        android:layout_centerVertical="true"
+                        android:layout_gravity="center"
+                        android:background="@drawable/selector_login_tog_check"
+                        android:button="@null" />
+
+                    <TextView
+                        android:id="@+id/login_auto_checkin_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_005"
+                        android:layout_toRightOf="@+id/login_auto_checkin_checkBox"
+                        android:gravity="center|left"
+                        android:text="@string/i_remember_me"
+                        android:textColor="@color/common_white"
+                        android:textSize="@dimen/iMeisync_DP_016"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/login_forgot_password_image"
+                    android:layout_width="@dimen/iMeisync_DP_016"
+                    android:layout_height="@dimen/iMeisync_DP_016"
+                    android:layout_centerVertical="true"
+                    android:visibility="invisible"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_047"
+                    android:layout_toRightOf="@+id/auto_login_layout"
+                    android:src="@drawable/ic_login_forgot_password" />
+
+                <TextView
+                    android:id="@+id/login_forgot_password_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                    android:layout_toRightOf="@+id/login_forgot_password_image"
+                    android:gravity="center_vertical"
+                    android:text="@string/isync_setting_account_password_find_text"
+                    android:textColor="@color/common_white"
+                    android:textSize="@dimen/iMeisync_DP_016"
+                    android:textStyle="bold"
+                    android:visibility="visible" />
+
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/loginButton_textView"
+                android:layout_width="@dimen/iMeisync_DP_414"
+                android:layout_height="@dimen/iMeisync_DP_054"
+                android:layout_below="@+id/login_auto_checkin_layout"
+                android:layout_alignLeft="@+id/loginLogo_imageView"
+                android:layout_marginLeft="@dimen/iMeisync_DP_250"
+                android:layout_marginTop="@dimen/iMeisync_DP_026"
+                android:layout_marginRight="@dimen/iMeisync_DP_050"
+                android:background="@drawable/selector_login_sign_button"
+                android:fontFamily="@font/notolight"
+                android:gravity="center"
+                android:text="@string/isync_login_title_uppper"
+                android:textColor="@color/color_common_login_button_text"
+                android:textSize="@dimen/iMeisync_DP_021" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/layout_sign_up"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:layout_width="@dimen/iMeisync_DP_414"
+                android:layout_height="@dimen/iMeisync_DP_054"
+                android:layout_below="@+id/loginButton_textView"
+                android:layout_alignLeft="@+id/loginLogo_imageView"
+                android:layout_marginLeft="@dimen/iMeisync_DP_250"
+                android:layout_marginTop="@dimen/iMeisync_DP_010">
+
+                <Button
+                    android:id="@+id/button_sign_up"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/iMeisync_DP_054"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="@font/notobold"
+                    android:gravity="center"
+                    android:letterSpacing="-0.01"
+                    android:text="@string/i_register"
+                    android:visibility="gone"
+                    android:textColor="@color/common_white"
+                    android:textSize="@dimen/iMeisync_SP_016"
+                    app:layout_constraintHorizontal_weight="1"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toStartOf="@+id/button_find_email"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <Button
+                    android:visibility="gone"
+                    android:id="@+id/button_find_email"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/iMeisync_DP_054"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="@font/notobold"
+                    android:gravity="center"
+                    android:letterSpacing="-0.01"
+                    android:text="@string/i_id_find"
+                    android:textColor="@color/common_white"
+                    android:textSize="@dimen/iMeisync_SP_016"
+                    app:layout_constraintHorizontal_weight="1"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/button_sign_up"
+                    app:layout_constraintEnd_toStartOf="@+id/button_find_password"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <Button
+                    android:visibility="gone"
+                    android:id="@+id/button_find_password"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/iMeisync_DP_054"
+                    android:background="@android:color/transparent"
+                    android:fontFamily="@font/notobold"
+                    android:gravity="center"
+                    android:letterSpacing="-0.01"
+                    android:text="@string/i_password_find"
+                    android:textColor="@color/common_white"
+                    android:textSize="@dimen/iMeisync_SP_016"
+                    app:layout_constraintHorizontal_weight="1"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/button_find_email"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+            <TextView
+                android:id="@+id/login_info_description_text"
+                android:layout_width="@dimen/iMeisync_DP_414"
+                android:layout_height="@dimen/iMeisync_DP_052"
+                android:layout_below="@+id/layout_sign_up"
+                android:layout_alignLeft="@+id/loginLogo_imageView"
+                android:layout_marginLeft="@dimen/iMeisync_DP_250"
+                android:layout_marginTop="@dimen/iMeisync_DP_021"
+                android:gravity="center"
+                android:text="@string/isync_login_contect_descriptioin_text"
+                android:textColor="@color/login_text_grey_color"
+                android:textSize="@dimen/iMeisync_DP_012" />
+        </RelativeLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</layout>

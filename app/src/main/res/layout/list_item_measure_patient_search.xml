@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="adapter"
+            type="com.imedisync.isyncwave.view.patientMenu.searchMeasurePatient.adapter.SearchMeasurePatientAdapter" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/list_item_contents"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/iMeisync_DP_053"
+            android:orientation="horizontal"
+            android:background="@color/common_white"
+            >
+
+            <TextView
+                android:id="@+id/num"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="@dimen/iMeisync_DP_098"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center_horizontal"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+            <TextView
+                android:id="@+id/name"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="@dimen/iMeisync_DP_170"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center_horizontal"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+            <TextView
+                android:id="@+id/chart_num"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="179dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center_horizontal"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+            <TextView
+                android:id="@+id/birthday_text"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="201dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center_horizontal"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+
+            <TextView
+                android:id="@+id/last_check"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="195dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center_horizontal"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+
+            <LinearLayout
+                android:layout_gravity="center"
+                android:layout_width="@dimen/iMeisync_DP_194"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:clickable="true"
+                >
+                <TextView
+                    android:id="@+id/edit_button"
+                    android:layout_width="@dimen/iMeisync_DP_160"
+                    android:layout_height="@dimen/iMeisync_DP_040"
+                    android:textColor="@drawable/selector_button_text"
+                    android:textSize="@dimen/iMeisync_DP_020"
+                    android:text="@string/edit_patient_card_left_button"
+                    android:layout_gravity="center"
+                    android:letterSpacing="-0.03"
+                    android:lineSpacingExtra="4sp"
+                    android:background="@drawable/selector_create_account_code_button"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout
+            android:background="@color/color_dce2ec"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="@dimen/iMeisync_DP_015"
+            android:layout_marginRight="@dimen/iMeisync_DP_015"
+            android:layout_height="0.5dp"/>
+    </LinearLayout>
+
+</layout>
+

@@ -1,0 +1,15 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:clipChildren="false"
+    android:fitsSystemWindows="true"
+    android:gravity="left">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/iMeisync_DP_020"
+        android:background="@drawable/email_hint_background"
+        android:textColor="@color/white"
+        android:text="@string/email_hint_dialog_text" />
+</RelativeLayout>

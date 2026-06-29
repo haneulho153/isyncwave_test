@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="@dimen/iMeisync_DP_015"
+        android:height="@dimen/iMeisync_DP_015"
+        android:drawable="@drawable/selector_time_radio_button_enable_true" />
+</layer-list>

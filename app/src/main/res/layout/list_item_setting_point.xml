@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+
+        <variable
+            name="adapter"
+            type="com.imedisync.isyncwave.view.settingMenu.settingPointList.adapter.SettingPointListAdapter" />
+    </data>
+
+    <LinearLayout
+        android:id="@+id/listLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:visibility="visible"
+            android:id="@+id/list_item_contents"
+            android:background="@color/white"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/iMeisync_DP_053"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/point_date"
+                android:gravity="center_horizontal"
+                android:text="20.03.02"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="@dimen/iMeisync_DP_200"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+
+            <TextView
+                android:id="@+id/point_amount"
+                android:gravity="center_horizontal"
+                android:text="50,000원"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="@dimen/iMeisync_DP_200"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+            <TextView
+                android:id="@+id/point_charge"
+                android:gravity="center_horizontal"
+                android:text="50 point"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="@dimen/iMeisync_DP_200"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+            <TextView
+                android:id="@+id/point_remain"
+                android:gravity="center_horizontal"
+                android:text="80 point"
+                android:textColor="@color/setting_main_title_background_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:layout_width="@dimen/iMeisync_DP_200"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="4sp"
+                />
+
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/line"
+            android:background="@color/color_dce2ec"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="@dimen/iMeisync_DP_015"
+            android:layout_marginRight="@dimen/iMeisync_DP_015"
+            android:layout_height="0.5dp"/>
+    </LinearLayout>
+
+</layout>
+

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.main.selectPatientType.SelectPatientTypeFragment" />
+    </data>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/main_background_color"
+        android:onClick="@{fragment::menuDown}">
+
+        <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+            android:id="@+id/titleBar_Layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RelativeLayout
+            android:id="@+id/eeg_test_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/titleBar_Layout"
+            android:layout_marginTop="@dimen/iMeisync_DP_070"
+            android:layout_centerInParent="true">
+
+            <RelativeLayout
+                android:id="@+id/new_patient"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:onClick="@{fragment::startNewPatientFragment}"
+                android:clickable="true"
+                >
+
+                <ImageView
+                    android:id="@+id/select_new_patient"
+                    android:layout_width="@dimen/iMeisync_DP_445"
+                    android:layout_height="@dimen/iMeisync_DP_444"
+                    android:background="@drawable/selector_new_patient"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_alignBottom="@+id/select_new_patient"
+                    android:fontFamily="@font/notobold"
+                    android:text="@string/main_new_patient_button"
+                    android:textColor="@color/color_748a9d"
+                    android:textSize="@dimen/iMeisync_DP_025"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_090"
+                    />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/iMeisync_DP_030"
+                android:layout_toRightOf="@+id/new_patient"
+                android:orientation="vertical"
+                android:onClick="@{fragment::startSearchPatientFragment}"
+                android:clickable="true"
+                >
+
+                <ImageView
+                    android:id="@+id/select_again_patient"
+                    android:layout_width="@dimen/iMeisync_DP_445"
+                    android:layout_height="@dimen/iMeisync_DP_444"
+                    android:background="@drawable/selector_visit_patient"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_alignBottom="@+id/select_again_patient"
+                    android:text="@string/main_again_patient_button"
+                    android:textColor="@color/color_748a9d"
+                    android:textSize="@dimen/iMeisync_DP_025"
+                    android:fontFamily="@font/notobold"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_090"
+                    />
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+</layout>

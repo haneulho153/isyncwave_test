@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_pressed="false" android:state_enabled="true" >
+        <shape>
+            <solid android:color="@color/login_sign_button_color" />
+            <corners android:radius="@dimen/iMeisync_DP_100" />
+        </shape>
+    </item>
+
+    <!-- 클릭했을 때 -->
+    <item android:state_pressed="true" android:state_enabled="true"  >
+        <shape>
+            <solid android:color="@color/color_257172" />
+            <corners android:radius="@dimen/iMeisync_DP_100" />
+        </shape>
+    </item>
+
+    <item android:state_enabled="false" >
+        <shape>
+            <solid android:color="@color/color_748B9D" />
+            <corners android:radius="@dimen/iMeisync_DP_100" />
+        </shape>
+    </item>
+</selector>

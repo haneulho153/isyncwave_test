@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.myInfo.myInfoSelectUser.MyInfoUserSelectFragment" />
+    </data>
+
+    <RelativeLayout
+        android:id="@+id/container_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/user_select_background"
+        android:fitsSystemWindows="true"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_marginTop="@dimen/iMeisync_DP_125"
+            android:id="@+id/user_select_logo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            >
+
+            <ImageView
+                android:id="@+id/ic_user_select_title"
+                android:layout_width="@dimen/iMeisync_DP_040"
+                android:layout_height="@dimen/iMeisync_DP_040"
+                android:layout_below="@+id/titleBar_Layout"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/ic_user_select_title" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/titleBar_Layout"
+                android:layout_centerHorizontal="true"
+                android:layout_marginLeft="@dimen/iMeisync_DP_014"
+                android:layout_toRightOf="@+id/ic_user_select_title"
+                android:letterSpacing="-0.03"
+                android:lineSpacingExtra="6sp"
+                android:text="@string/user_select_title_text"
+                android:textColor="@color/white"
+                android:textSize="@dimen/iMeisync_DP_036"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/user_select_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/user_select_logo"
+            android:layout_marginTop="@dimen/iMeisync_DP_100"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/profile_add_ImageView"
+                android:layout_width="@dimen/iMeisync_DP_150"
+                android:layout_height="@dimen/iMeisync_DP_150"
+                android:layout_marginLeft="@dimen/iMeisync_DP_090"
+                android:layout_marginRight="@dimen/iMeisync_DP_036"
+                android:onClick="@{fragment::startUserAddFragment}"
+                android:src="@drawable/selector_ac_add_btn" />
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/user_select_recyclerView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_toRightOf="@+id/profile_add_ImageView"
+                android:overScrollMode="never" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/shadow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:src="@drawable/user_select_background_shdow" />
+
+        <LinearLayout
+            android:id="@+id/logout_button_layout"
+            android:layout_width="@dimen/iMeisync_DP_125"
+            android:layout_height="@dimen/iMeisync_DP_043"
+            android:layout_below="@+id/user_select_layout"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/iMeisync_DP_090"
+            android:background="@drawable/selector_logout_36_button"
+            android:gravity="center_horizontal">
+
+            <ImageView
+                android:layout_width="@dimen/iMeisync_SP_016"
+                android:layout_height="@dimen/iMeisync_DP_014"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/ic_logout" />
+
+            <TextView
+                android:id="@+id/eeg_info_textview"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginLeft="@dimen/iMeisync_DP_010"
+                android:ellipsize="marquee"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:singleLine="true"
+                android:text="@string/isync_logout_title_uppper"
+                android:textColor="@color/common_white"
+                android:textSize="@dimen/iMeisync_SP_016" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</layout>

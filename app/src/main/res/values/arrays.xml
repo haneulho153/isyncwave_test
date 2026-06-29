@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="dropdownMonth">
+        <item>01</item>
+        <item>02</item>
+        <item>03</item>
+        <item>04</item>
+        <item>05</item>
+        <item>06</item>
+        <item>07</item>
+        <item>08</item>
+        <item>09</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+
+    <string-array name="dropdown_setting_user">
+        <item>@string/isync_userlist_select_all</item>
+        <item>@string/isync_userlist_select_name</item>
+        <item>@string/isync_userlist_select_id</item>
+        <item>@string/isync_userlist_select_departure</item>
+    </string-array>
+
+    <string-array name="dropdown_search_user">
+        <item>@string/isync_userlist_select_all</item>
+        <item>@string/create_patient_account_chart_num</item>
+        <item>@string/create_patient_account_name</item>
+        <item>@string/isync_profile_birthday</item>
+        <item>@string/create_patient_account_phone_num</item>
+    </string-array>
+
+    <string-array name="dropdown_search_search">
+        <item>@string/create_patient_account_name</item>
+        <item>@string/create_patient_account_chart_num</item>
+        <item>@string/isync_profile_birthday</item>
+    </string-array>
+
+    <string-array name="dropdown_search_low_data">
+        <item>@string/local_chart_sub_date</item>
+        <item>@string/low_data_user_name</item>
+        <item>@string/low_data_list_file_name</item>
+    </string-array>
+
+
+    <string-array name="select_ppg_depression_result">
+        <item>@string/result_detail_text_ppg_third_page_depression_01</item>
+        <item>@string/result_detail_text_ppg_third_page_depression_02</item>
+        <item>@string/result_detail_text_ppg_third_page_depression_03</item>
+    </string-array>
+
+    <string-array name="select_ppg_depression_result_description">
+        <item>@string/result_detail_text_ppg_third_page_depression_01_description</item>
+        <item>@string/result_detail_text_ppg_third_page_depression_02_description</item>
+        <item>@string/result_detail_text_ppg_third_page_depression_03_description</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_result">
+        <item>@string/result_detail_text_ppg_third_page_anxiety_01</item>
+        <item>@string/result_detail_text_ppg_third_page_anxiety_02</item>
+        <item>@string/result_detail_text_ppg_third_page_anxiety_03</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_result_description">
+        <item>@string/result_detail_text_ppg_third_page_anxiety_01_description</item>
+        <item>@string/result_detail_text_ppg_third_page_anxiety_02_description</item>
+        <item>@string/result_detail_text_ppg_third_page_anxiety_03_description</item>
+    </string-array>
+
+
+    <string-array name="select_ppg_depression_result_image">
+        <item>@drawable/ic_ppg_depression_01</item>
+        <item>@drawable/ic_ppg_depression_02</item>
+        <item>@drawable/ic_ppg_depression_03</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_result_image">
+        <item>@drawable/ic_ppg_anxiety_01</item>
+        <item>@drawable/ic_ppg_anxiety_02</item>
+        <item>@drawable/ic_ppg_anxiety_03</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_gas_title">
+        <item>@string/result_detail_text_ppg_gas_01</item>
+        <item>@string/result_detail_text_ppg_gas_02</item>
+        <item>@string/result_detail_text_ppg_gas_03</item>
+        <item>@string/result_detail_text_ppg_gas_04</item>
+        <item>@string/result_detail_text_ppg_gas_05</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_agency_gas_description">
+        <item>@string/result_detail_text_ppg_agency_gas_description_01</item>
+        <item>@string/result_detail_text_ppg_agency_gas_description_02</item>
+        <item>@string/result_detail_text_ppg_agency_gas_description_03</item>
+        <item>@string/result_detail_text_ppg_agency_gas_description_04</item>
+        <item>@string/result_detail_text_ppg_agency_gas_description_05</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_gas_description">
+        <item>@string/result_detail_text_ppg_gas_description_01</item>
+        <item>@string/result_detail_text_ppg_gas_description_02</item>
+        <item>@string/result_detail_text_ppg_gas_description_03</item>
+        <item>@string/result_detail_text_ppg_gas_description_04</item>
+        <item>@string/result_detail_text_ppg_gas_description_05</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_gas_image">
+        <item>@drawable/img_gas_phase_01</item>
+        <item>@drawable/img_gas_phase_02</item>
+        <item>@drawable/img_gas_phase_03</item>
+        <item>@drawable/img_gas_phase_04</item>
+        <item>@drawable/img_gas_phase_05</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_gas_image_en">
+        <item>@drawable/img_gas_phase_en_01</item>
+        <item>@drawable/img_gas_phase_en_02</item>
+        <item>@drawable/img_gas_phase_en_03</item>
+        <item>@drawable/img_gas_phase_en_04</item>
+        <item>@drawable/img_gas_phase_en_05</item>
+    </string-array>
+
+    <string-array name="select_ppg_anxiety_gas_image_ja">
+        <item>@drawable/img_gas_phase_ja_01</item>
+        <item>@drawable/img_gas_phase_ja_02</item>
+        <item>@drawable/img_gas_phase_ja_03</item>
+        <item>@drawable/img_gas_phase_ja_04</item>
+        <item>@drawable/img_gas_phase_ja_05</item>
+    </string-array>
+
+    <string-array name="select_filter_box">
+        <item>@string/replay_filter_remove</item>
+        <item>@string/montage_car</item>
+        <item>@string/montage_banana</item>
+        <item>@string/transverse_montage</item>
+    </string-array>
+
+    <string-array name="select_contour_result">
+        <item>@string/result_ppg_case_contour_1</item>
+        <item>@string/result_ppg_case_contour_2</item>
+        <item>@string/result_ppg_case_contour_3</item>
+        <item>@string/result_ppg_case_contour_4</item>
+        <item>@string/result_ppg_case_contour_5</item>
+        <item>@string/result_ppg_case_contour_6</item>
+        <item>@string/result_ppg_case_contour_7</item>
+        <item>@string/result_ppg_case_contour_8</item>
+    </string-array>
+
+    <string-array name="select_histogram_result">
+        <item>@string/result_ppg_case_histogram_1</item>
+        <item>@string/result_ppg_case_histogram_2</item>
+        <item>@string/result_ppg_case_histogram_3</item>
+    </string-array>
+
+    <string-array name="select_mci_result">
+        <item>@string/result_detail_mci_result_level_01</item>
+        <item>@string/result_detail_mci_result_level_02</item>
+        <item>@string/result_detail_mci_result_level_03</item>
+        <item>@string/result_detail_mci_result_level_04</item>
+        <item>@string/result_detail_mci_result_level_05</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <solid android:color="#C5CFDE" />
+        </shape>
+    </item>
+
+    <!--  left shadow -->
+<!--    <item>-->
+<!--        <shape android:shape="rectangle">-->
+<!--            <gradient-->
+<!--                android:angle="180"-->
+<!--                android:centerColor="#00FF0000"-->
+<!--                android:centerX="0.99"-->
+<!--                android:endColor="#5C000000"-->
+<!--                android:startColor="#00FF0000" />-->
+<!--        </shape>-->
+<!--    </item>-->
+<!--    &lt;!&ndash;  right shadow &ndash;&gt;-->
+<!--    <item>-->
+<!--        <shape android:shape="rectangle">-->
+<!--            <gradient-->
+<!--                android:angle="360"-->
+<!--                android:centerColor="#00FF0000"-->
+<!--                android:centerX="0.98"-->
+<!--                android:endColor="#5C000000"-->
+<!--                android:startColor="#00FF0000" />-->
+<!--        </shape>-->
+<!--    </item>-->
+<!--    &lt;!&ndash;  top shadow &ndash;&gt;-->
+<!--    <item>-->
+<!--        <shape android:shape="rectangle">-->
+<!--            <gradient-->
+<!--                android:angle="270"-->
+<!--                android:centerColor="#00FF0000"-->
+<!--                android:centerY="0"-->
+<!--                android:endColor="#00FF0000"-->
+<!--                android:startColor="#6B000000" />-->
+<!--        </shape>-->
+<!--    </item>-->
+<!--    &lt;!&ndash;  bottom shadow &ndash;&gt;-->
+<!--    <item>-->
+<!--    <shape android:shape="rectangle">-->
+<!--        <gradient-->
+<!--            android:angle="90"-->
+<!--            android:centerColor="#00FF0000"-->
+<!--            android:centerY="0.02"-->
+<!--            android:endColor="#00FF0000"-->
+<!--            android:startColor="#6B000000" />-->
+<!--    </shape>-->
+<!--    </item>-->
+
+</layer-list>

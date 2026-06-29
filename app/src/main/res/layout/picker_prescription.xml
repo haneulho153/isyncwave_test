@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@android:color/transparent"
+    android:gravity="center">
+
+
+    <LinearLayout
+        android:id="@+id/dialog_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/selector_background_round_white_10"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_030"
+            android:orientation="horizontal"
+            android:text="@string/group_setting"
+            android:textColor="@color/black"
+            android:textFontWeight="700"
+            android:textSize="@dimen/iMeisync_DP_028" />
+
+        <RelativeLayout
+            android:layout_width="@dimen/iMeisync_DP_500"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/iMeisync_DP_020">
+
+
+            <com.shawnlin.numberpicker.NumberPicker
+                android:id="@+id/picker"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/iMeisync_DP_160"
+                android:layout_centerInParent="true"
+                app:np_dividerColor="@color/color_EAE8EA"
+                app:np_selectedTextColor="@color/black"
+                app:np_selectedTextSize="@dimen/iMeisync_DP_020"
+                app:np_textColor="@color/color_EAE8EA"
+                app:np_value="1"
+                app:np_width="@dimen/iMeisync_DP_075" />
+
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/iMeisync_DP_050"
+            android:layout_marginTop="@dimen/iMeisync_DP_020"
+            android:layout_marginRight="@dimen/iMeisync_DP_050"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingBottom="@dimen/iMeisync_DP_030"
+            android:weightSum="2">
+
+            <TextView
+                android:id="@+id/dialogNeutral_button"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginRight="@dimen/iMeisync_DP_030"
+                android:textColor="@color/common_blue"
+                android:textSize="@dimen/iMeisync_DP_016"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/dialogNegative_button"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/iMeisync_DP_050"
+                android:layout_marginRight="@dimen/iMeisync_DP_015"
+                android:layout_weight="1"
+                android:background="@drawable/selector_popup_view_gray_button"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textFontWeight="700"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/dialogPositive_button"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/iMeisync_DP_050"
+                android:layout_marginLeft="@dimen/iMeisync_DP_015"
+                android:layout_weight="1"
+                android:background="@drawable/selector_round_button"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:textFontWeight="700"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:visibility="visible" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

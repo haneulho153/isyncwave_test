@@ -1,0 +1,111 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@android:color/transparent"
+    android:fitsSystemWindows="true"
+    android:paddingRight="@dimen/iMeisync_DP_050"
+    android:paddingLeft="@dimen/iMeisync_DP_050"
+    android:gravity="center">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/selector_background_round_white_10"
+        android:gravity="center"
+        android:minWidth="@dimen/iMeisync_DP_500"
+        android:orientation="vertical"
+        android:paddingLeft="@dimen/iMeisync_DP_060"
+        android:paddingTop="@dimen/iMeisync_DP_040"
+        android:paddingRight="@dimen/iMeisync_DP_060"
+        android:paddingBottom="@dimen/iMeisync_DP_040"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/dialogTitle_textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:text="알림"
+            android:textColor="@color/color_4e5d6a"
+            android:textSize="@dimen/iMeisync_DP_028"
+            android:textStyle="bold"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/line1"
+            android:layout_width="0dp"
+            android:layout_height="0.5dp"
+            android:layout_marginTop="@dimen/iMeisync_DP_020"
+            android:layout_marginBottom="@dimen/iMeisync_DP_024"
+            android:background="@color/color_dce2ec"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/dialogTitle_textView" />
+
+        <ScrollView
+            android:id="@+id/scroll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constrainedHeight="true"
+            app:layout_constraintHeight_max="@dimen/iMeisync_DP_250"
+            android:layout_marginTop="@dimen/iMeisync_DP_024"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:scrollbars="vertical"
+            android:scrollbarStyle="outsideOverlay"
+            style="@style/notice_scrollbar_style"
+            android:fadeScrollbars="false"
+            app:layout_constraintTop_toBottomOf="@+id/line1"
+            app:layout_constraintVertical_weight="1">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingRight="@dimen/iMeisync_DP_030"
+                >
+
+                <TextView
+                    android:id="@+id/dialogMessage_textView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/color_4e5d6a"
+                    android:textSize="@dimen/iMeisync_DP_022"
+                    android:textStyle="bold"
+                    android:scrollbars = "vertical"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/dialogMessageImage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_005"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/dialogMessage_textView" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/dialogPositive_button"
+            android:layout_width="@dimen/iMeisync_DP_200"
+            android:layout_height="@dimen/iMeisync_DP_050"
+            android:layout_marginTop="@dimen/iMeisync_DP_025"
+            android:background="@drawable/selector_round_button"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="@dimen/iMeisync_DP_020"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/scroll" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

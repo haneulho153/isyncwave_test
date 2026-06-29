@@ -1,0 +1,115 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@android:color/transparent"
+    android:clipChildren="false"
+    android:fitsSystemWindows="true"
+    android:gravity="center">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="true">
+
+        <LinearLayout
+            android:id="@+id/dialog_layout"
+            android:layout_width="@dimen/iMeisync_DP_500"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center_vertical"
+            android:background="@drawable/selector_background_round_white_10"
+            android:clipChildren="false"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingLeft="@dimen/iMeisync_DP_060"
+            android:paddingTop="@dimen/iMeisync_DP_040"
+            android:paddingRight="@dimen/iMeisync_DP_060"
+            android:paddingBottom="@dimen/iMeisync_DP_040">
+
+            <TextView
+                android:id="@+id/dialogTitle_textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/iMeisync_DP_025"
+                android:gravity="center"
+                android:text="알림"
+                android:textColor="@color/color_4e5d6a"
+                android:textSize="@dimen/iMeisync_DP_028"
+                android:textStyle="bold" />
+
+            <!-- 메시지, 버튼 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/dialogMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:text="미납 내역이 있습니다"
+                    android:textColor="@color/color_4e5d6a"
+                    android:textSize="@dimen/iMeisync_DP_021" />
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/iMeisync_DP_011"
+                    android:background="@color/color_f0f4f8"
+                    android:paddingLeft="@dimen/iMeisync_DP_015"
+                    android:paddingTop="@dimen/iMeisync_DP_010"
+                    android:paddingRight="@dimen/iMeisync_DP_015"
+                    android:paddingBottom="@dimen/iMeisync_DP_010">
+
+                    <TextView
+                        android:id="@+id/dialogMessageTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_horizontal"
+                        android:text="@string/payment_enable_model_contents"
+                        android:textColor="@color/color_748a9d"
+                        android:textSize="@dimen/iMeisync_DP_021"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/dialogMessage_textView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                        android:gravity="center_horizontal"
+                        android:text="2022.06.06"
+                        android:textColor="@color/color_a6bcd0"
+                        android:textSize="@dimen/iMeisync_DP_024"
+                        android:textStyle="bold" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <!-- 버튼 영역 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/iMeisync_DP_040"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/dialogPositive_button"
+                        android:layout_width="@dimen/iMeisync_DP_200"
+                        android:layout_height="@dimen/iMeisync_DP_050"
+                        android:background="@drawable/selector_round_button"
+                        android:gravity="center"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/iMeisync_DP_020"
+                        android:visibility="visible" />
+
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</RelativeLayout>

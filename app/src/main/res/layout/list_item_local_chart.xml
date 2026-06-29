@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="adapter"
+            type="com.imedisync.isyncwave.view.resultMenu.localChartList.adapter.LocalChartAdapter" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/bg_item_selected"
+                android:layout_width="0dp"
+                android:layout_height="45dp"
+                android:layout_centerInParent="true"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                android:background="@color/color_bg_raw_item_selected"
+                android:visibility="invisible" />
+
+            <LinearLayout
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                android:id="@+id/list_item_contents"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:visibility="visible">
+
+
+                <RelativeLayout
+                    android:layout_width="61dp"
+                    android:layout_height="match_parent">
+
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:id="@+id/result_checkBox"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                        android:layout_marginRight="@dimen/iMeisync_DP_020"
+                        android:background="@drawable/checkbox_raw_data"
+                        android:button="@null" />
+                </RelativeLayout>
+
+
+                <TextView
+                    android:id="@+id/result_date"
+                    android:layout_width="225dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center_horizontal"
+                    android:letterSpacing="-0.03"
+                    android:lineSpacingExtra="4sp"
+                    android:text="2022-00-00 21:11:01"
+                    android:textColor="@color/setting_main_title_background_color"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+
+                <TextView
+                    android:id="@+id/result_patient_name"
+                    android:layout_width="@dimen/iMeisync_DP_156"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingStart="@dimen/iMeisync_DP_010"
+                    android:paddingEnd="@dimen/iMeisync_DP_010"
+                    android:gravity="center_horizontal"
+                    android:letterSpacing="-0.03"
+                    android:text="name"
+                    android:textColor="@color/setting_main_title_background_color"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+                <TextView
+                    android:id="@+id/result_status"
+                    android:layout_width="@dimen/iMeisync_DP_095"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center_horizontal"
+                    android:letterSpacing="-0.03"
+                    android:lineSpacingExtra="4sp"
+                    android:text="PPG"
+                    android:textColor="@color/setting_main_title_background_color"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+                <TextView
+                    android:id="@+id/result_file_name"
+                    android:layout_width="426dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center_horizontal"
+                    android:paddingStart="@dimen/iMeisync_DP_010"
+                    android:paddingEnd="@dimen/iMeisync_DP_010"
+                    android:letterSpacing="-0.03"
+                    android:lineSpacingExtra="0sp"
+                    android:text="C-11-66666666_20221005_184858_EC.edf"
+                    android:textColor="@color/setting_main_title_background_color"
+                    android:textSize="@dimen/iMeisync_DP_020" />
+
+                <LinearLayout
+                    android:layout_gravity="center"
+                    android:layout_width="@dimen/iMeisync_DP_115"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/iMeisync_DP_008"
+                    android:layout_marginBottom="@dimen/iMeisync_DP_008"
+                    android:clickable="true">
+                    <TextView
+                        android:id="@+id/start_button"
+                        android:layout_width="123dp"
+                        android:layout_height="wrap_content"
+                        android:minHeight="@dimen/iMeisync_DP_040"
+                        android:paddingTop="@dimen/iMeisync_DP_003"
+                        android:paddingBottom="@dimen/iMeisync_DP_003"
+                        android:textColor="#748A9D"
+                        android:textSize="@dimen/iMeisync_DP_020"
+                        android:layout_gravity="center"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:gravity="center"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_gravity="center"
+                    android:layout_width="@dimen/iMeisync_DP_115"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:clickable="true">
+                    <TextView
+                        android:id="@+id/replay_button"
+                        android:layout_width="31dp"
+                        android:layout_height="@dimen/iMeisync_DP_032"
+                        android:textColor="@drawable/selector_button_text"
+                        android:textSize="@dimen/iMeisync_DP_020"
+                        android:layout_gravity="center"
+                        android:letterSpacing="-0.03"
+                        android:lineSpacingExtra="4sp"
+                        android:background="@drawable/ic_raw_eeg"
+                        android:gravity="center"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:background="@color/color_dce2ec"
+            android:layout_width="match_parent"
+            android:layout_marginLeft="@dimen/iMeisync_DP_005"
+            android:layout_marginRight="@dimen/iMeisync_DP_005"
+            android:layout_height="0.5dp"/>
+    </LinearLayout>
+</layout>
+

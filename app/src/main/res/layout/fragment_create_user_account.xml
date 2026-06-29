@@ -1,0 +1,465 @@
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.agencyTablet.createUserAccount.CreateUserAccountFragment" />
+    </data>
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/common_blue"
+            android:clipChildren="false"
+            android:orientation="vertical">
+
+            <com.imedisync.isyncwave.common.layout.base.TitleBarLayout
+                android:id="@+id/titleBar_Layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constraintLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@+id/titleBar_Layout"
+                android:background="@drawable/selector_list_top_white_bg_disable_main"
+                android:onClick="@{fragment::keyboardHide}">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <FrameLayout
+                        android:id="@+id/profileLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_105"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <ImageView
+                            android:id="@+id/image_user_profile"
+                            android:layout_width="@dimen/iMeisync_DP_190"
+                            android:layout_height="@dimen/iMeisync_DP_190"
+                            android:layout_marginTop="@dimen/iMeisync_DP_050"
+                            android:onClick="@{fragment::moveImagePicker}"
+                            android:src="@drawable/tablet_profile_default_img" />
+
+                        <ImageView
+                            android:layout_width="@dimen/iMeisync_DP_042"
+                            android:layout_height="@dimen/iMeisync_DP_042"
+                            android:layout_gravity="right|bottom"
+                            android:src="@drawable/ic_select_photo" />
+
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/textView_department"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_057"
+                        android:layout_marginTop="@dimen/iMeisync_DP_090"
+                        android:gravity="center"
+                        android:text="@string/isync_user_department"
+                        android:textColor="@color/color_4e5d6a"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        android:textStyle="bold"
+                        app:layout_constraintLeft_toRightOf="@+id/profileLayout"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <LinearLayout
+                        android:id="@+id/departmentLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="@+id/textView_department"
+                        app:layout_constraintLeft_toRightOf="@+id/textView_department"
+                        app:layout_constraintTop_toTopOf="@+id/textView_department">
+
+                        <RelativeLayout
+                            android:id="@+id/dropdown_department"
+                            android:layout_width="320dp"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                            android:background="@drawable/selector_center_grey_10_button"
+                            android:clickable="true"
+                            android:gravity="center_vertical"
+                            android:onClick="@{fragment::dropDownMenu}"
+                            android:paddingLeft="@dimen/iMeisync_DP_010"
+                            android:textColor="@color/setting_main_text_color"
+                            android:textSize="@dimen/iMeisync_DP_022">
+
+                            <TextView
+                                android:id="@+id/spinner_department"
+                                android:layout_width="@dimen/iMeisync_DP_315"
+                                android:layout_height="@dimen/iMeisync_DP_053"
+                                android:gravity="center_vertical"
+                                android:text=""
+                                android:textColor="@color/setting_main_text_color"
+                                android:textSize="@dimen/iMeisync_DP_021" />
+
+                            <ImageView
+                                android:layout_width="@dimen/iMeisync_DP_012"
+                                android:layout_height="@dimen/iMeisync_DP_008"
+                                android:layout_alignRight="@+id/spinner_department"
+                                android:layout_marginTop="@dimen/iMeisync_DP_025"
+                                android:layout_marginRight="@dimen/iMeisync_DP_013"
+                                android:src="@drawable/tablet_drop_down" />
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+
+                    <ImageView
+                        android:id="@+id/emailIcon"
+                        android:layout_width="@dimen/iMeisync_DP_020"
+                        android:layout_height="@dimen/iMeisync_DP_020"
+                        android:layout_marginRight="@dimen/iMeisync_DP_003"
+                        android:onClick="@{fragment::showEmailHintDialog}"
+                        android:src="@drawable/ic_create_user_info"
+                        app:layout_constraintBottom_toBottomOf="@+id/textView_email"
+                        app:layout_constraintRight_toLeftOf="@+id/textView_email"
+                        app:layout_constraintTop_toTopOf="@+id/textView_email" />
+
+                    <TextView
+                        android:id="@+id/textView_email"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_056"
+                        android:gravity="center"
+                        android:text="@string/isync_user_add_email"
+                        android:textColor="@color/color_4e5d6a"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        android:textStyle="bold"
+                        app:layout_constraintLeft_toLeftOf="@+id/textView_department"
+                        app:layout_constraintTop_toBottomOf="@+id/textView_department" />
+
+                    <LinearLayout
+                        android:id="@+id/emailLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical"
+                        app:layout_constraintBottom_toBottomOf="@+id/textView_email"
+                        app:layout_constraintLeft_toLeftOf="@+id/departmentLayout"
+                        app:layout_constraintTop_toTopOf="@+id/textView_email">
+
+                        <EditText
+                            android:id="@+id/editTextEmail"
+                            android:layout_width="320dp"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                            android:background="@drawable/selector_center_grey_10_button"
+                            android:gravity="center_vertical"
+                            android:hint="@string/create_user_email_hint"
+                            android:lines="1"
+                            android:maxLines="1"
+                            android:paddingLeft="@dimen/iMeisync_DP_010"
+                            android:singleLine="true"
+                            android:textColor="@color/setting_main_text_color"
+                            android:textColorHint="@color/color_a6bcd0"
+                            android:textSize="@dimen/iMeisync_DP_022" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/buttonEmailCheck"
+                        android:layout_width="@dimen/iMeisync_DP_152"
+                        android:layout_height="55dp"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                        android:background="@drawable/selector_square_button"
+                        android:gravity="center"
+                        android:onClick="@{fragment::emailDoubleCheck}"
+                        android:text="@string/confirm_email_double_check"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/iMeisync_DP_020"
+                        android:textStyle="bold"
+                        app:layout_constraintBottom_toBottomOf="@id/emailLayout"
+                        app:layout_constraintLeft_toRightOf="@id/emailLayout"
+                        app:layout_constraintTop_toTopOf="@id/emailLayout" />
+
+                    <TextView
+                        android:id="@+id/email_hint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_030"
+                        android:layout_marginTop="@dimen/iMeisync_DP_002"
+                        android:fontFamily="@font/notomedium"
+                        android:paddingLeft="@dimen/iMeisync_DP_020"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:textSize="@dimen/iMeisync_DP_014"
+                        app:layout_constraintLeft_toLeftOf="@+id/emailLayout"
+                        app:layout_constraintTop_toBottomOf="@+id/emailLayout" />
+
+                    <TextView
+                        android:id="@+id/textViewName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_056"
+                        android:gravity="center"
+                        android:text="@string/create_user_name_title"
+                        android:textColor="@color/color_4e5d6a"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        android:textStyle="bold"
+                        app:layout_constraintLeft_toLeftOf="@+id/textView_email"
+                        app:layout_constraintTop_toBottomOf="@+id/textView_email" />
+
+                    <EditText
+                        android:id="@+id/editText_user_last_name"
+                        android:layout_width="@dimen/iMeisync_DP_115"
+                        android:layout_height="@dimen/iMeisync_DP_053"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                        android:background="@drawable/selector_center_grey_10_button"
+                        android:gravity="center_vertical|left"
+                        android:hint="@string/create_patient_account_last_name"
+                        android:lines="1"
+                        android:maxLength="49"
+                        android:maxLines="1"
+                        android:paddingLeft="@dimen/iMeisync_DP_010"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@color/setting_main_text_color"
+                        android:textColorHint="@color/color_a6bcd0"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewName"
+                        app:layout_constraintLeft_toLeftOf="@+id/emailLayout"
+                        app:layout_constraintLeft_toRightOf="@+id/textViewName"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewName"
+                        app:layout_constraintTop_toTopOf="@+id/textViewName" />
+
+                    <TextView
+                        android:id="@+id/input_id_hint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_002"
+                        android:fontFamily="@font/notomedium"
+                        android:paddingLeft="@dimen/iMeisync_DP_020"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:textSize="@dimen/iMeisync_DP_014"
+                        app:layout_constraintLeft_toLeftOf="@+id/editText_user_last_name"
+                        app:layout_constraintTop_toBottomOf="@+id/editText_user_last_name" />
+
+                    <EditText
+                        android:id="@+id/editTextUserFirstName"
+                        android:layout_width="@dimen/iMeisync_DP_200"
+                        android:layout_height="@dimen/iMeisync_DP_053"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_008"
+                        android:background="@drawable/selector_center_grey_10_button"
+                        android:gravity="center_vertical"
+                        android:hint="@string/create_patient_account_first_name"
+                        android:lines="1"
+                        android:maxLength="49"
+                        android:maxLines="1"
+                        android:paddingLeft="@dimen/iMeisync_DP_010"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@color/setting_main_text_color"
+                        android:textColorHint="@color/color_a6bcd0"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewName"
+                        app:layout_constraintLeft_toRightOf="@+id/editText_user_last_name"
+                        app:layout_constraintTop_toBottomOf="@+id/textView_email"
+                        app:layout_constraintTop_toTopOf="@+id/textViewName" />
+
+                    <TextView
+                        android:id="@+id/textViewPhoneNumber"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_023"
+                        android:gravity="center"
+                        android:text="@string/create_patient_account_phone_num"
+                        android:textColor="@color/color_4e5d6a"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        android:textStyle="bold"
+                        app:layout_constraintBottom_toBottomOf="@+id/editTextUserFirstName"
+                        app:layout_constraintLeft_toRightOf="@+id/editTextUserFirstName"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewName"
+                        app:layout_constraintTop_toTopOf="@id/editTextUserFirstName" />
+
+                    <EditText
+                        android:id="@+id/editTextPhoneNumber"
+                        android:layout_width="@dimen/iMeisync_DP_315"
+                        android:layout_height="@dimen/iMeisync_DP_053"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_030"
+                        android:background="@drawable/selector_center_grey_10_button"
+                        android:gravity="center_vertical"
+                        android:hint="@string/create_phone_hint"
+                        android:inputType="number"
+                        android:lines="1"
+                        android:maxLength="15"
+                        android:maxLines="1"
+                        android:paddingLeft="@dimen/iMeisync_DP_010"
+                        android:singleLine="true"
+                        android:textColor="@color/setting_main_text_color"
+                        android:textColorHint="@color/color_a6bcd0"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewPhoneNumber"
+                        app:layout_constraintLeft_toRightOf="@+id/textViewPhoneNumber"
+                        app:layout_constraintTop_toTopOf="@+id/textViewPhoneNumber" />
+
+                    <TextView
+                        android:id="@+id/inputPhoneHint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_002"
+                        android:fontFamily="@font/notomedium"
+                        android:paddingLeft="@dimen/iMeisync_DP_020"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:textSize="@dimen/iMeisync_DP_014"
+                        app:layout_constraintLeft_toLeftOf="@+id/editTextPhoneNumber"
+                        app:layout_constraintTop_toBottomOf="@+id/editTextPhoneNumber" />
+
+
+                    <TextView
+                        android:id="@+id/textViewDivision"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/iMeisync_DP_056"
+                        android:gravity="center"
+                        android:text="@string/create_user_division_title"
+                        android:textColor="@color/color_4e5d6a"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        android:textStyle="bold"
+                        app:layout_constraintLeft_toLeftOf="@+id/textViewName"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewName" />
+
+                    <LinearLayout
+                        android:id="@+id/divisionLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewDivision"
+                        app:layout_constraintLeft_toLeftOf="@+id/departmentLayout"
+                        app:layout_constraintLeft_toRightOf="@+id/textViewDivision"
+                        app:layout_constraintTop_toTopOf="@+id/textViewDivision">
+
+                        <RelativeLayout
+                            android:id="@+id/dropdown_division"
+                            android:layout_width="320dp"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_gravity="center"
+                            android:layout_marginLeft="@dimen/iMeisync_DP_020"
+                            android:background="@drawable/selector_center_grey_10_button"
+                            android:clickable="true"
+                            android:gravity="center_vertical"
+                            android:onClick="@{fragment::dropDownDivision}"
+                            android:paddingLeft="@dimen/iMeisync_DP_010"
+                            android:textColor="@color/setting_main_text_color"
+                            android:textSize="@dimen/iMeisync_DP_022">
+
+                            <TextView
+                                android:id="@+id/spinner_division"
+                                android:layout_width="@dimen/iMeisync_DP_315"
+                                android:layout_height="@dimen/iMeisync_DP_053"
+                                android:gravity="center_vertical"
+                                android:hint="@string/dropdown_select_hint"
+                                android:text=""
+                                android:textColor="@color/setting_main_text_color"
+                                android:textColorHint="@color/color_a6bcd0"
+                                android:textSize="@dimen/iMeisync_DP_021" />
+
+                            <ImageView
+                                android:layout_width="@dimen/iMeisync_DP_012"
+                                android:layout_height="@dimen/iMeisync_DP_008"
+                                android:layout_alignRight="@+id/spinner_division"
+                                android:layout_marginTop="@dimen/iMeisync_DP_025"
+                                android:layout_marginRight="@dimen/iMeisync_DP_013"
+                                android:src="@drawable/tablet_drop_down" />
+                        </RelativeLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/textViewPosition"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/iMeisync_DP_023"
+                        android:layout_marginTop="@dimen/iMeisync_DP_056"
+                        android:gravity="center"
+                        android:text="@string/create_user_position_title"
+                        android:textColor="@color/color_4e5d6a"
+                        android:textSize="@dimen/iMeisync_DP_022"
+                        android:textStyle="bold"
+                        app:layout_constraintLeft_toRightOf="@+id/divisionLayout"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewName" />
+
+                    <LinearLayout
+                        android:id="@+id/positionLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewPosition"
+                        app:layout_constraintLeft_toLeftOf="@+id/editTextPhoneNumber"
+                        app:layout_constraintTop_toTopOf="@+id/textViewPosition">
+
+                        <RelativeLayout
+                            android:id="@+id/dropdown_position"
+                            android:layout_width="@dimen/iMeisync_DP_315"
+                            android:layout_height="@dimen/iMeisync_DP_053"
+                            android:layout_gravity="center"
+                            android:background="@drawable/selector_center_grey_10_button"
+                            android:clickable="true"
+                            android:gravity="center_vertical"
+                            android:onClick="@{fragment::dropDownPosition}"
+                            android:paddingLeft="@dimen/iMeisync_DP_010"
+                            android:textColor="@color/setting_main_text_color"
+                            android:textSize="@dimen/iMeisync_DP_022">
+
+                            <TextView
+                                android:id="@+id/spinner_position"
+                                android:layout_width="@dimen/iMeisync_DP_315"
+                                android:layout_height="@dimen/iMeisync_DP_053"
+                                android:gravity="center_vertical"
+                                android:hint="@string/dropdown_select_hint"
+                                android:text=""
+                                android:textColor="@color/setting_main_text_color"
+                                android:textColorHint="@color/color_a6bcd0"
+                                android:textSize="@dimen/iMeisync_DP_021" />
+
+                            <ImageView
+                                android:layout_width="@dimen/iMeisync_DP_012"
+                                android:layout_height="@dimen/iMeisync_DP_008"
+                                android:layout_alignRight="@+id/spinner_position"
+                                android:layout_marginTop="@dimen/iMeisync_DP_025"
+                                android:layout_marginRight="@dimen/iMeisync_DP_013"
+                                android:src="@drawable/tablet_drop_down" />
+                        </RelativeLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/add_user_button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/iMeisync_DP_067"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginTop="@dimen/iMeisync_DP_060"
+                        android:background="@drawable/selector_round_button"
+                        android:gravity="center"
+                        android:onClick="@{fragment::confirm}"
+                        android:paddingLeft="@dimen/iMeisync_DP_070"
+                        android:paddingRight="@dimen/iMeisync_DP_070"
+                        android:text="@string/add_user_button"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/iMeisync_DP_032"
+                        android:textStyle="bold"
+                        android:visibility="visible"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/divisionLayout" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </RelativeLayout>
+    </ScrollView>
+</layout>

@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+
+        <variable
+            name="fragment"
+            type="com.imedisync.isyncwave.view.bluetooth.eeg.BleEEGCheckV2Fragment" />
+
+        <variable
+            name="viewModel"
+            type="com.imedisync.isyncwave.view.bluetooth.eeg.BleEEGCheckViewModel" />
+
+    </data>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/eeg_check_bg_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/main_background_color"
+        android:clickable="true">
+
+        <LinearLayout
+            android:id="@+id/eegChartLayout"
+            android:layout_width="@dimen/iMeisync_DP_060"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="visible"
+            app:layout_constraintLeft_toLeftOf="parent">
+
+            <TextView
+                android:id="@+id/chart1_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="Fp1"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/chart2_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="Fp2"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart1_text" />
+
+            <TextView
+                android:id="@+id/chart3_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="F7"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart2_text" />
+
+            <TextView
+                android:id="@+id/chart4_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="F3"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart3_text" />
+
+            <TextView
+                android:id="@+id/chart5_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="Fz"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart4_text" />
+
+            <TextView
+                android:id="@+id/chart6_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="F4"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart5_text" />
+
+            <TextView
+                android:id="@+id/chart7_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="F8"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart6_text" />
+
+            <TextView
+                android:id="@+id/chart8_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="T3"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart7_text" />
+
+            <TextView
+                android:id="@+id/chart9_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="C3"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart8_text" />
+
+            <TextView
+                android:id="@+id/chart10_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="Cz"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart9_text" />
+
+            <TextView
+                android:id="@+id/chart11_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="C4"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart10_text" />
+
+            <TextView
+                android:id="@+id/chart12_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="T4"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart11_text" />
+
+            <TextView
+                android:id="@+id/chart13_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="T5"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart12_text" />
+
+            <TextView
+                android:id="@+id/chart14_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="P3"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart13_text" />
+
+            <TextView
+                android:id="@+id/chart15_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="Pz"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart14_text" />
+
+            <TextView
+                android:id="@+id/chart16_text"
+                android:layout_width="@dimen/iMeisync_DP_060"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="P4"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart15_text" />
+
+            <TextView
+                android:id="@+id/chart17_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="T6"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart16_text" />
+
+            <TextView
+                android:id="@+id/chart18_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="O1"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart17_text" />
+
+            <TextView
+                android:id="@+id/chart19_text"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center|center_horizontal"
+                android:text="O2"
+                android:textColor="@color/eeg_graph_line_color"
+                android:textSize="@dimen/iMeisync_DP_020"
+                android:textStyle="bold"
+                app:layout_constraintHeight_default="percent"
+                app:layout_constraintHeight_percent="0.052"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/chart18_text" />
+        </LinearLayout>
+
+        <!--eegChartLayout-->
+        <com.imedisync.isyncwave.signal.view.LineChartRealTimeView
+            android:id="@+id/realtime_chart_view"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            app:layout_constraintLeft_toRightOf="@id/eegChartLayout"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <!--ppgChart -->
+        <!--     ChartAdapterView.visibility="gone" 으로 설정하고 실행하면 ppg 차트가 그려지지 않는 버그가 있습니다   -->
+        <com.imedisync.isyncwave.signal.ChartAdapterView
+            android:id="@+id/ppgChart"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="#ffffff"
+            android:visibility="visible"
+            app:layout_constraintLeft_toRightOf="@id/eegChartLayout"
+            app:layout_constraintRight_toRightOf="parent" />
+
+        <ImageView
+            android:id="@+id/recFloating"
+            android:layout_width="@dimen/iMeisync_DP_055"
+            android:layout_height="@dimen/iMeisync_DP_055"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="@dimen/iMeisync_DP_044"
+            android:layout_marginRight="@dimen/iMeisync_DP_043"
+            android:background="@drawable/ic_rec_button"
+            android:elevation="@dimen/iMeisync_DP_005"
+            android:visibility="gone"
+            app:layout_constraintRight_toLeftOf="@id/text_box"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/notRecordingText"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:text="@string/not_recording"
+            android:textColor="#61A6BCD0"
+            android:textFontWeight="700"
+            android:textSize="@dimen/iMeisync_DP_120"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toRightOf="@id/eegChartLayout"
+            app:layout_constraintRight_toLeftOf="@id/text_box"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <RelativeLayout
+            android:id="@+id/main_menu_dropdown"
+            android:layout_width="@dimen/iMeisync_DP_034"
+            android:layout_height="@dimen/iMeisync_DP_070"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/m_bookmark"
+            app:layout_constraintRight_toLeftOf="@+id/text_box"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/arrow_image"
+                android:layout_width="@dimen/iMeisync_DP_020"
+                android:layout_height="@dimen/iMeisync_DP_020"
+                android:layout_centerInParent="true"
+                android:background="@{context.getDrawable(viewModel.flexibleLayoutGuide.arrowImage)}" />
+
+        </RelativeLayout>
+
+        <include
+            android:id="@+id/text_box"
+            layout="@layout/layout_eeg_menu"
+            android:layout_width="225dp"
+            android:layout_height="match_parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="20dp"
+            android:orientation="vertical"
+            app:layout_constraintLeft_toRightOf="@id/eegChartLayout"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <include
+                android:visibility="gone"
+                android:layout_width="102dp"
+                android:layout_height="102dp"
+                android:id="@+id/measure_bad_epoch_eeg"
+                android:layout_marginBottom="8dp"
+                layout="@layout/view_bad_quality" />
+
+            <include
+                android:visibility="gone"
+                android:layout_width="102dp"
+                android:layout_height="102dp"
+                android:id="@+id/measure_bad_epoch_ppg"
+                layout="@layout/view_bad_quality" />
+        </LinearLayout>
+        <!--testing 데이타 보여지는 부분-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            >
+            <LinearLayout
+                android:id="@+id/scrollView_test_data_value"
+                android:layout_width="500dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:id="@+id/textView_test_data_value"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:textColor="@android:color/holo_red_light"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/scrollView_test_data_value_hz"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                >
+                <TextView
+                    android:id="@+id/textView_test_data_value_hz"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textColor="@android:color/holo_red_light"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    />
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

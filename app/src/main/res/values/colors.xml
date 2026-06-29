@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#009688</color>
+    <color name="colorPrimaryDark">#3ebcbd</color>
+    <color name="colorAccent">#00B8D4</color>
+
+    <color name="main_background_color">#f0f4f8</color>
+
+    <color name="title_bar_background">#3ebcbd</color>
+    <color name="title_bar_setting_background">#f0f4f8</color>
+
+    <color name="common_white">#FFFFFF</color>
+    <color name="common_black">#000000</color>
+    <color name="common_red">#ef3b6e</color>
+    <color name="common_blue">#3ebcbd</color>
+    <color name="common_beige">#f8f9fa</color>
+
+    <color name="common_list_line">#dbe2ed</color>
+
+    <color name="accent">#00B8D4</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="splash_background">#3ebcbd</color>
+
+    <color name="tutorial_background">#748a9d</color>
+    <color name="tutorial_indicator_bg_non_color">#4e5d6a</color>
+
+    <color name="scan_list_title_color">#a6bcd0</color>
+    <color name="scan_list_press_color">#f0f4f8</color>
+    <color name="scan_list_name_text_color">#4e5d6a</color>
+    <color name="scan_list_address_text_color">#748a9d</color>
+
+    <color name="popup_scan_list_title_color">#404e5a</color>
+    <color name="popup_scan_list_description_color">#a6bcd0</color>
+
+    <color name="impedance_info_text_color">#748a9d</color>
+    <color name="impedance_info_measure_text_color">#a6bcd0</color>
+
+    <color name="community_doctor_search_button_background_color">#ffffff</color>
+
+    <color name="profile_info_title_color">#a6bcd0</color>
+    <color name="profile_info_list_devide_color">#dbe2ed</color>
+
+    <color name="popup_view_background_color">#ffffff</color>
+    <color name="popup_view_grey_button_color">#748a9d</color>
+    <color name="popup_view_grey_press_button_color">#748a9d</color>
+
+    <color name="eeg_background_color">#dbe2ed</color>
+    <color name="eeg_percent_background_color">#1affffff</color>
+    <color name="eeg_graph_line_color">#a6bcd0</color>
+
+    <color name="eeg_result_title_text_color">#a6bcd0</color>
+    <color name="eeg_result_score_side_text_color">#748a9d</color>
+    <color name="eeg_result_red_color">#ff6a6a</color>
+
+    <color name="eeg_check_end_info_text_color">#748a9d</color>
+
+    <color name="color_eeg_data_upload_popup_background">#99000000</color>
+
+
+    <color name="setting_main_title_background_color">#4e5d6a</color>
+    <color name="setting_main_background_color">#f0f4f8</color>
+    <color name="setting_main_text_color">#4e5d6a</color>
+    <color name="setting_main_text_sub_color">#a6bcd0</color>
+    <color name="setting_list_press_color">#DBE2ED</color>
+
+    <color name="login_sign_button_color">#3ebcbd</color>
+    <color name="login_sign_button_press_middle_color">#993ebcbd</color>
+    <color name="login_text_grey_color">#a6bcd0</color>
+    <color name="login_email_box_grey_color">#f0f4f8</color>
+
+    <color name="create_account_title_color">#748a9d</color>
+    <color name="create_account_description_color">#a6bcd0</color>
+    <color name="create_account_button_conner_color">#3ebcbd</color>
+    <color name="create_account_button_center_color">#ffffff</color>
+    <color name="create_account_button_grey_color">#f0f4f8</color>
+    <color name="create_account_button_text_color">#3ebcbd</color>
+
+    <color name="app_auth_title_color">#3ebcbd</color>
+
+    <color name="color_common_point">#3ebcbd</color>
+    <color name="color_message_popup_button">#4e5d6a</color>
+
+    <color name="color_seek_bar_background">#dbe2ed</color>
+    <color name="color_seek_bar_title">#748a9d</color>
+    <color name="color_seek_bar_sub_title">#3ebcbd</color>
+    <color name="color_seek_bar_description_text">#a6bcd0</color>
+    <color name="color_seek_bar_select_thumb_inner">#3ebcbd</color>
+    <color name="color_seek_bar_select_thumb_out">#ffffff</color>
+
+    <color name="common_1f1f1f">#1f1f1f</color>
+    <color name="color_dbe2ed">#dbe2ed</color>
+
+    <color name="color_button_deep_grey_select">#a6bcd0</color>
+
+    <color name="color_f0f4f8">#f0f4f8</color>
+    <color name="color_dce2ec">#dce2ec</color>
+    <color name="color_c4ebeb">#c4ebeb</color>
+    <color name="color_0aafb1">#0aafb1</color>
+    <color name="color_005c64">#005c64</color>
+    <color name="color_3dbbbc">#3dbbbc</color>
+    <color name="color_4e5d6a">#4e5d6a</color>
+    <color name="color_a6bcd0">#a6bcd0</color>
+    <color name="color_20a1a2">#20a1a2</color>
+    <color name="color_3d9bc6">#3d9bc6</color>
+    <color name="color_257172">#257172</color>
+    <color name="color_983f3f">#983f3f</color>
+    <color name="color_f0f6fc">#f0f6fc</color>
+    <color name="color_aabcce">#aabcce</color>
+    <color name="color_b0b6ba">#b0b6ba</color>
+    <color name="color_e2e6ea">#e2e6ea</color>
+    <color name="color_7ac4af">#7ac4af</color>
+    <color name="color_006cbc">#006cbc</color>
+    <color name="color_748a9d">#748a9d</color>
+    <color name="color_3c4b58">#3c4b58</color>
+    <color name="color_5f788c">#5f788c</color>
+    <color name="color_47a6d9">#47a6d9</color>
+    <color name="color_3ebcbd">#3ebcbd</color>
+    <color name="color_617180">#617180</color>
+    <color name="color_40a798">#40a798</color>
+    <color name="color_191a17">#191a17</color>
+    <color name="color_44a5a6">#44a5a6</color>
+    <color name="color_007c94">#007c94</color>
+    <color name="color_d33946">#d33946</color>
+    <color name="color_e98411">#e98411</color>
+    <color name="color_ffbf00">#ffbf00</color>
+    <color name="color_44a7a7">#44a7a7</color>
+    <color name="color_73bde7">#73bde7</color>
+    <color name="color_3087c1">#3087c1</color>
+    <color name="color_39508b">#39508b</color>
+    <color name="color_009380">#009380</color>
+    <color name="color_0061a5">#0061a5</color>
+    <color name="color_eb5158">#eb5158</color>
+    <color name="color_f8f9fa">#f8f9fa</color>
+    <color name="color_4d44a7a7">#4d44a7a7</color>
+    <color name="color_515d6c">#515d6c</color>
+    <color name="color_3b424b">#3b424b</color>
+    <color name="color_6ca848">#6ca848</color>
+    <color name="color_9cb148">#9cb148</color>
+    <color name="color_e7bb46">#e7bb46</color>
+    <color name="color_d9802e">#d9802e</color>
+    <color name="color_b92a26">#b92a26</color>
+    <color name="color_cca3c9d2">#cca3c9d2</color>
+    <color name="color_15b785">#15b785</color>
+    <color name="color_85ce74">#85ce74</color>
+    <color name="color_ebcd6a">#ebcd6a</color>
+    <color name="color_e67442">#e67442</color>
+    <color name="color_cb211a">#cb211a</color>
+    <color name="color_e6e5e5">#e6e5e5</color>
+    <color name="color_cc007c94">#cc007c94</color>
+    <color name="color_ccdbe2ed">#ccdbe2ed</color>
+    <color name="color_fafafa">#fafafa</color>
+    <color name="color_1c707070">#1c707070</color>
+    <color name="color_baeaea">#baeaea</color>
+    <color name="color_f4f5f6">#f4f5f6</color>
+    <color name="color_52606d">#52606d</color>
+    <color name="color_6187aa">#6187aa</color>
+    <color name="color_8f88a0b5">#8f88a0b5</color>
+    <color name="color_d5e1eb">#d5e1eb</color>
+    <color name="color_6f8ba5">#6f8ba5</color>
+    <color name="color_b5c5d2">#b5c5d2</color>
+    <color name="color_ff6a6a">#ff6a6a</color>
+    <color name="color_dbe6f0">#dbe6f0</color>
+    <color name="color_d1d8de">#d1d8de</color>
+    <color name="color_f7f8fa">#f7f8fa</color>
+    <color name="color_8c99a5">#8c99a5</color>
+    <color name="color_edf3fd">#edf3fd</color>
+    <color name="color_d2d2d2">#D2D2D2</color>
+    <color name="color_b4bfc8">#B4BFC8</color>
+    <color name="color_10cfc9">#10CFC9</color>
+    <color name="color_adadad">#ADADAD</color>
+
+    <color name="color_748B9D">#748B9D</color>
+    <color name="color_33FFCFCF">#33FFCFCF</color>
+    <color name="color_FFCFCF">#FFCFCF</color>
+    <color name="color_f1f1f1">#f1f1f1</color>
+    <color name="color_c5cfde">#c5cfde</color>
+    <color name="color_bcbcbc">#bcbcbc</color>
+    <color name="color_4F6B84">#4F6B84</color>
+    <color name="color_EFF4FD">#EFF4FD</color>
+    <color name="color_FFECEC">#FFECEC</color>
+    <color name="color_c3d1df">#c3d1df</color>
+    <color name="color_9EB0BF">#9EB0BF</color>
+    <color name="color_E6748B9D">#E6A48B9D</color>
+    <color name="color_CC10CFC9">#CC10CFC9</color>
+    <color name="color_97AEBF">#97AEBF</color>
+    <color name="color_4D307FC5">#4D307FC5</color>
+    <color name="color_216e99">#216E99</color>
+    <color name="color_B8BDC2">#B8BDC2</color>
+    <color name="color_d2d1d1">#d2d1d1</color>
+    <color name="color_dcdcdc">#dcdcdc</color>
+    <color name="color_1AE5E5E6">#1AE5E5E6</color>
+    <color name="color_E4E4E4">#E4E4E4</color>
+    <color name="color_E3EAF1">#E3EAF1</color>
+    <color name="color_C4CEDB">#C4CEDB</color>
+    <color name="color_EAE8EA">#EAE8EA</color>
+
+
+    <color name="color_signal_test_text">#26748a9d</color>
+    <color name="color_common_bg3_dim_0_8">#CC000000</color>
+
+    <color name="common_b3b3b4">#b3b3b4</color>
+    <color name="color_common_list_title">#748a9d</color>
+    <color name="color_common_list_description">#a6bcd0</color>
+
+    <color name="color_common_login_button_text">#4986da</color>
+    <color name="color_common_login_email_text">#b2ffffff</color>
+
+    <color name="color_wave_battery_eeg_backgraound">#58c5c6</color>
+
+    <color name="common_white_background">#CCFFFFFF</color>
+    <color name="color_searched_email_background">#f7fdfd</color>
+
+    <color name="color_delete_button">#FC5157</color>
+    <color name="color_bg_raw_item_selected">#F1FCFC</color>
+
+</resources>
